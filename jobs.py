@@ -1,0 +1,777 @@
+#!/usr/bin/env python3
+"""Job tracker: fetch job boards, track state in jobs.json, render output.md.
+
+Supported: Greenhouse, Lever, Ashby, Workday, Oracle Cloud HCM, SmartRecruiters, Workable, Eightfold, Darwinbox,
+MyNextHire, Radancy and Jibe career sites, Apple, Amazon, Atlassian, IBM.
+Workday, Oracle, SmartRecruiters, Eightfold, Jibe, Apple, Amazon and IBM are fetched India-only. Anything else is a 'manual' board.
+
+Usage:
+  python jobs.py fetch                  # fetch boards, mark new jobs, expire missing ones
+  python jobs.py review [--all]         # print condensed descriptions of 'new' jobs
+  python jobs.py set ID key=value ...   # update fields (tier, status, exp, salary, referral, why, notes, title, loc, url, company)
+  python jobs.py add key=value ...      # add a manual job (company, title, loc, url required)
+  python jobs.py list [status]          # list jobs, optionally by status
+  python jobs.py render                 # regenerate output.md
+"""
+import html
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+STATE = ROOT / "jobs.json"
+CACHE = ROOT / ".jobs_cache"
+TODAY = date.today().isoformat()
+
+ACTIVE = ("active",)
+TRACKED = ("applied", "interviewing", "offer")
+STATUSES = ("new", "active", "skip", "applied", "interviewing", "offer", "rejected", "archived")
+TIER_ORDER = {"Strong": 0, "Good": 1, "Stretch": 2}
+
+
+# ---------- state ----------
+
+def load():
+    if STATE.exists():
+        return json.loads(STATE.read_text())
+    return {"jobs": {}, "boards": {}, "last_run": None, "last_changes": {}}
+
+
+def save(st):
+    STATE.write_text(json.dumps(st, indent=1, sort_keys=True))
+
+
+# ---------- config ----------
+
+def parse_companies():
+    boards = []
+    for line in (ROOT / "companies.md").read_text().splitlines():
+        m = re.match(r"\s*-\s*(.+?):\s*(https?://\S+)", line)
+        if not m:
+            continue
+        name, url = m.group(1).strip(), m.group(2).rstrip("/")
+        if g := re.search(r"greenhouse\.io/(?:embed/job_board\?for=)?([^/?#]+)", url):
+            boards.append((name, "greenhouse", g.group(1), url))
+        elif g := re.search(r"jobs\.lever\.co/([^/?#]+)", url):
+            boards.append((name, "lever", g.group(1), url))
+        elif g := re.search(r"jobs\.ashbyhq\.com/([^/?#]+)", url):
+            boards.append((name, "ashby", g.group(1), url))
+        elif g := re.search(r"([\w-]+\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([\w-]+)", url):
+            host = g.group(1)
+            boards.append((name, "workday", f"{host}|{host.split('.')[0]}|{g.group(2)}", url))
+        elif g := re.search(r"(wd\d+\.myworkdaysite\.com)/recruiting/([\w-]+)/([\w-]+)", url):
+            host, ten, site = g.groups()
+            boards.append((name, "workday", f"{host}|{ten}|{site}", url))
+        elif g := re.search(r"([\w.-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/\w+/sites/([\w-]+)", url):
+            boards.append((name, "oracle", f"{g.group(1)}|{g.group(2)}", url))
+        elif g := re.search(r"smartrecruiters\.com/([\w-]+)", url):
+            boards.append((name, "smartrecruiters", g.group(1), url))
+        elif g := re.search(r"apply\.workable\.com/([\w-]+)", url):
+            boards.append((name, "workable", g.group(1), url))
+        elif g := re.search(r"https?://([\w.-]+)/careers\?(?:.*&)?domain=([\w.-]+)", url):  # Eightfold URL scheme
+            boards.append((name, "eightfold", f"{g.group(1)}|{g.group(2)}", url))
+        elif g := re.search(r"([\w-]+\.darwinbox\.in)", url):
+            boards.append((name, "darwinbox", g.group(1), url))
+        elif g := re.search(r"([\w-]+\.mynexthire\.com)", url):
+            boards.append((name, "mynexthire", g.group(1), url))
+        elif "ibm.com" in url and "careers" in url:
+            boards.append((name, "ibm", "ibm", url))
+        elif g := re.search(r"https?://([\w.-]+)/careers-home", url):  # Jibe (iCIMS) career site
+            boards.append((name, "jibe", g.group(1), url))
+        elif "/search-jobs/" in url:
+            boards.append((name, "radancy", url, url))
+        elif "jobs.apple.com" in url:
+            boards.append((name, "apple", "apple", url))
+        elif "amazon.jobs" in url:
+            boards.append((name, "amazon", "amazon", url))
+        elif "atlassian.com/company/careers" in url:
+            boards.append((name, "atlassian", "atlassian", url))
+        else:
+            boards.append((name, "manual", None, url))
+    return boards
+
+
+def parse_prefilter():
+    text = (ROOT / "criteria.md").read_text()
+    block = re.search(r"```prefilter\n(.*?)```", text, re.S).group(1)
+    cfg = {}
+    for line in block.splitlines():
+        if ":" in line:
+            k, v = line.split(":", 1)
+            k, v = k.strip(), v.strip()
+            cfg[k] = float(v) if k == "max_years" else re.compile(v, re.I)
+    return cfg
+
+
+YR = r"(?:years?|yrs?)"
+NUM = r"(\d{1,2}(?:\.\d)?)"
+YEAR_PATTERNS = [
+    NUM + r"\s*\+?\s*(?:-|–|—|to)\s*\d{1,2}(?:\.\d)?\s*\+?\s*" + YR,   # 2-4 years, 5 - 10yrs
+    NUM + r"\s*(?:\+|plus)\s*" + YR,                                    # 3+ years
+    r"(?:at least|minimum(?: of)?|min\.?|over)\s*" + NUM + r"\s*" + YR,  # at least 2 years
+    NUM + r"\s*" + YR + r"\s+(?:of\s+)?(?:[\w/-]+\s+){0,4}experience",  # 2 years of backend experience
+    r"\bexp(?:erience)?\s*:\s*" + NUM,                                  # Exp: 5 - 10yrs
+]
+
+
+EXP_CONTEXT = re.compile(r"experience|\bexp\b|exp:|building|working|developing|development|professional|industry|"
+                         r"hands.on|\brole\b|programming|engineering|background", re.I)
+
+
+TIMEFRAME = re.compile(r"\b(?:next|past|last|within|in the coming|for over|more than a|over the)\s*$", re.I)
+
+
+def required_years(desc):
+    """Largest minimum-years requirement stated in the description, or None if none is stated."""
+    found = []
+    for i, pat in enumerate(YEAR_PATTERNS):
+        for m in re.finditer(pat, desc, re.I):
+            window = desc[max(0, m.start() - 80): m.end() + 80]
+            before = desc[max(0, m.start() - 25): m.start()]
+            # ranges, "N+ years" and "at least N years" are requirements on their own; bare "N years" needs context
+            if (i <= 2 or EXP_CONTEXT.search(window)) and not TIMEFRAME.search(before):
+                n = float(m.group(1))
+                if n <= 15:
+                    found.append(n)
+        if i == 0:  # blank out ranges so later patterns don't read "2-4 years" as 4
+            desc = re.sub(pat, lambda m: " " * len(m.group(0)), desc, flags=re.I)
+    return max(found) if found else None
+
+
+def passes_basic(cfg, title, loc):
+    return bool(cfg["title_include"].search(title)
+                and not cfg["title_exclude"].search(title)
+                and any(cfg["location_include"].search(p.strip()) for p in re.split(r"[;/]", loc) + [loc]))
+
+
+def passes_years(cfg, desc):
+    yrs = required_years(desc)
+    return yrs is None or yrs <= cfg.get("max_years", 99)
+
+
+def passes(cfg, title, loc, desc=""):
+    return passes_basic(cfg, title, loc) and passes_years(cfg, desc)
+
+
+# ---------- fetch ----------
+
+def get_json(url, body=None):
+    headers = {"User-Agent": "Mozilla/5.0 job-tracker", "Accept": "application/json"}
+    data = None
+    if body is not None:
+        headers["Content-Type"] = "application/json"
+        data = json.dumps(body).encode()
+    req = urllib.request.Request(url, data=data, headers=headers)
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 4:
+                raise
+            time.sleep(int(e.headers.get("Retry-After") or 0) or 5 * 2 ** attempt)  # rate limited: back off
+
+
+INDIA = re.compile(r"india|bengal|bangalore|hyderabad|pune|mumbai|chennai|gurgaon|gurugram|noida|delhi", re.I)
+MAX_POSTINGS = 3000  # safety cap per board
+
+
+def lazy(fn):
+    """Mark a description as fetched on demand (only for new jobs that pass the title/location prefilter)."""
+    return {"desc_fn": fn}
+
+
+def workday_facets(facets, param=None, out=None):
+    out = [] if out is None else out
+    for f in facets:
+        p = f.get("facetParameter", param)
+        if "values" in f:
+            workday_facets(f["values"], p, out)
+        elif "descriptor" in f:
+            out.append((p, f["descriptor"], f.get("id")))
+    return out
+
+
+def fetch_workday(token):
+    host, tenant, site = token.split("|")
+    public = f"https://{host}/recruiting/{tenant}/{site}" if "myworkdaysite" in host else f"https://{host}/{site}"
+    api = f"https://{host}/wday/cxs/{tenant}/{site}"
+    body = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": ""}
+    vals = workday_facets(get_json(api + "/jobs", body).get("facets", []))
+    country = [(p, i) for p, d, i in vals if d.strip().lower() == "india"]
+    if country:
+        body["appliedFacets"] = {country[0][0]: [country[0][1]]}
+    else:
+        cities = [(p, i) for p, d, i in vals if p == "locations" and INDIA.search(d)]
+        if cities:
+            body["appliedFacets"] = {"locations": [i for _, i in cities]}
+    india_only = bool(body["appliedFacets"])
+    total, offset = None, 0
+    while offset < MAX_POSTINGS:
+        d = get_json(api + "/jobs", dict(body, offset=offset))
+        total = d.get("total") or total or 0
+        posts = d.get("jobPostings", [])
+        for p in posts:
+            path = p.get("externalPath", "")
+            if not path:
+                continue
+            loc = p.get("locationsText", "")
+            if india_only and not INDIA.search(loc):
+                loc = f"{loc}; India"
+            yield dict(id=path.rsplit("_", 1)[-1], title=p.get("title", ""), loc=loc, url=public + path,
+                       **lazy(lambda path=path: clean(get_json(api + path)["jobPostingInfo"].get("jobDescription"))))
+        offset += 20
+        if not posts or offset >= total:
+            break
+
+
+def fetch_oracle(token):
+    host, site = token.split("|")
+    api = f"https://{host}/hcmRestApi/resources/latest"
+    f = get_json(f"{api}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList,locationsFacet"
+                 f"&finder=findReqs;siteNumber={site},facetsList=LOCATIONS,limit=1")
+    india = [l["Id"] for l in f["items"][0].get("locationsFacet", []) if l.get("Name") == "India"]
+    loc_param = f",selectedLocationsFacet={india[0]}" if india else ""
+    offset = 0
+    while offset < MAX_POSTINGS:
+        d = get_json(f"{api}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList"
+                     f"&finder=findReqs;siteNumber={site},limit=25,offset={offset}{loc_param},sortBy=POSTING_DATES_DESC")
+        item = d["items"][0]
+        reqs = item.get("requisitionList", [])
+        for r in reqs:
+            rid = r["Id"]
+
+            def desc(rid=rid):
+                x = get_json(f"{api}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true"
+                             f"&finder=ById;Id=%22{rid}%22,siteNumber={site}")["items"][0]
+                return clean(" ".join(x.get(k) or "" for k in (
+                    "ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr")))
+            yield dict(id=str(rid), title=r.get("Title", ""), loc=r.get("PrimaryLocation", ""),
+                       url=f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{rid}", **lazy(desc))
+        offset += 25
+        if not reqs or offset >= item.get("TotalJobsCount", 0):
+            break
+
+
+def fetch_smartrecruiters(company):
+    api = f"https://api.smartrecruiters.com/v1/companies/{company}/postings"
+    offset = 0
+    while offset < MAX_POSTINGS:
+        d = get_json(f"{api}?limit=100&offset={offset}&country=in")
+        for p in d.get("content", []):
+            l = p.get("location") or {}
+            loc = ", ".join(x for x in (l.get("city"), l.get("country", "").upper()) if x).replace(", IN", ", India")
+            if l.get("remote"):
+                loc += " (remote)"
+
+            def desc(pid=p["id"]):
+                s = get_json(f"{api}/{pid}").get("jobAd", {}).get("sections", {})
+                return clean(" ".join((v or {}).get("text", "") for v in s.values()))
+            yield dict(id=p["id"], title=p.get("name", ""), loc=loc,
+                       url=f"https://jobs.smartrecruiters.com/{company}/{p['id']}", **lazy(desc))
+        offset += 100
+        if offset >= d.get("totalFound", 0):
+            break
+
+
+def fetch_workable(account):
+    d = get_json(f"https://apply.workable.com/api/v1/widget/accounts/{account}?details=true")
+    for j in d.get("jobs", []):
+        loc = ", ".join(x for x in (j.get("city"), j.get("country")) if x) + (" (remote)" if j.get("telecommuting") else "")
+        yield dict(id=j["shortcode"], title=j["title"], loc=loc, url=j.get("url") or j.get("application_url", ""),
+                   desc=clean(j.get("description", "") + " " + j.get("requirements", "")))
+
+
+def fetch_amazon():
+    offset = 0
+    while offset < MAX_POSTINGS:
+        d = get_json("https://www.amazon.jobs/en/search.json?country=IND&category%5B%5D=software-development"
+                     f"&result_limit=100&offset={offset}&sort=recent")
+        for j in d.get("jobs", []):
+            yield dict(id=str(j["id_icims"]), title=j["title"], loc=j.get("normalized_location") or j.get("location", ""),
+                       url="https://www.amazon.jobs" + j["job_path"],
+                       desc=clean(j.get("description", "") + " " + j.get("basic_qualifications", "")))
+        offset += 100
+        if offset >= d.get("hits", 0):
+            break
+
+
+def fetch_eightfold(token):
+    host, domain = token.split("|")
+    start = 0
+    while start < MAX_POSTINGS:
+        d = get_json(f"https://{host}/api/pcsx/search?domain={domain}&query=&location=India&start={start}")["data"]
+        posts = d.get("positions", [])
+        for p in posts:
+            def desc(pid=p["id"]):
+                time.sleep(1)  # Eightfold rate-limits bursts
+                x = get_json(f"https://{host}/api/pcsx/position_details?position_id={pid}&domain={domain}&hl=en")
+                return clean(x["data"].get("jobDescription"))
+            yield dict(id=str(p["id"]), title=p["name"], loc="; ".join(p.get("locations") or []),
+                       url=f"https://{host}{p.get('positionUrl') or '/careers/job/' + str(p['id'])}", **lazy(desc))
+        start += len(posts)
+        if not posts or start >= d.get("count", 0):
+            break
+
+
+def fetch_darwinbox(host):
+    page = 1
+    while page < 50:
+        m = get_json(f"https://{host}/ms/candidateapi/job?page={page}&limit=50")["message"]
+        jobs = m.get("jobs", [])
+        for j in jobs:
+            lo, hi = j.get("experience_from_num"), j.get("experience_to_num")
+            loc = "; ".join(j.get("officelocation_show_arr") or j.get("officelocation_arr") or []) or "India"
+            yield dict(id=j["id"], title=j.get("designation_display_name") or j.get("title", ""), loc=f"{loc}; India",
+                       url=f"https://{host}/ms/candidate/careers/{j['id']}",
+                       desc=f"Experience: {lo}-{hi} years" if lo not in (None, "") else "")
+        if len(jobs) < 50:
+            break
+        page += 1
+
+
+def fetch_mynexthire(host):
+    d = get_json(f"https://{host}/employer/careers/reqlist/get", {"source": "careers", "code": "", "filterByBuId": -1})
+    for r in d.get("reqDetailsBOList", []):
+        lo, hi = r.get("expMin"), r.get("expMax")
+        exp = f"Experience: {lo:g}-{hi:g} years. " if isinstance(lo, (int, float)) and isinstance(hi, (int, float)) else ""
+        yield dict(id=str(r["reqId"]), title=r.get("reqTitle", ""), loc=r.get("location", ""),
+                   url=f"https://{host}/employer/jobs?src=careers&reqId={r['reqId']}",
+                   desc=exp + clean(r.get("jdDisplay")))
+
+
+def fetch_ibm():
+    offset = 0
+    while offset < MAX_POSTINGS:
+        d = get_json("https://www-api.ibm.com/search/api/v2", {
+            "appId": "careers", "scopes": ["careers2"], "query": {"bool": {"must": []}},
+            "post_filter": {"term": {"field_keyword_05": "India"}}, "size": 100, "from": offset,
+            "lang": "zz", "sm": {"query": "", "lang": "zz"},
+            "_source": ["url", "title", "description", "field_keyword_18", "field_keyword_19"]})
+        hits = d["hits"]["hits"]
+        for h in hits:
+            s = h["_source"]
+            level = s.get("field_keyword_18", "")
+            # IBM's level field is the only seniority signal: detail pages block scripts (HTTP 202, empty body).
+            # "Professional" roles are mostly 3+ years, so under the strict experience rule only Entry Level is kept.
+            if level != "Entry Level":
+                continue
+            yield dict(id=s["url"].rsplit("=", 1)[-1], title=s["title"], loc=s.get("field_keyword_19", "") + "; India",
+                       url=s["url"], desc=f"IBM level: {level}. " + clean(s.get("description", "")))
+        offset += len(hits)
+        if not hits or offset >= d["hits"]["total"]["value"]:
+            break
+
+
+def get_html(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 job-tracker"})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def fetch_radancy(search_url):
+    # Radancy (TMP) career sites: server-rendered search results, 15 per page (?p=N).
+    # The URL in companies.md is a country-filtered search, e.g. /search-jobs/India/{companyId}/2/1269750/...
+    base = re.match(r"https?://[^/]+", search_url).group(0)
+    page, pages = 1, 1
+    while page <= min(pages, 200):
+        t = get_html(f"{search_url}{'&' if '?' in search_url else '?'}p={page}")
+        pages = int((re.search(r'data-total-pages="(\d+)"', t) or [0, 1])[1])
+        for m in re.finditer(r'<a[^>]+href="(/job/[^"]+)"[^>]*>(.*?)</a>', t, re.S):
+            path, block = m.group(1), m.group(2)
+            tm = re.search(r"<h2[^>]*>(.*?)</h2>", block, re.S)
+            if not tm:
+                continue
+            title = clean(tm.group(1))
+            # location markup differs per site: <span class="job-location">X</span> or nested "Location:" spans
+            lm = re.search(r'class="[^"]*job-location[^"]*"[^>]*>(.*?)(?=<span class="job-|$)', block, re.S)
+            loc = re.sub(r"^Location:\s*", "", clean(lm.group(1))) if lm else ""
+
+            def desc(u=base + path):
+                page_html = re.sub(r"<script.*?</script>|<style.*?</style>", " ", get_html(u), flags=re.S)
+                m2 = re.search(r'<div class="ats-description[^"]*">(.*?)</div>\s*</section>', page_html, re.S)
+                return clean(m2.group(1) if m2 else page_html)
+            yield dict(id=path.rstrip("/").rsplit("/", 1)[-1], title=title, loc=loc or "India", url=base + path, **lazy(desc))
+        page += 1
+
+
+def fetch_jibe(host):
+    # Jibe (iCIMS) career sites: public JSON at /api/jobs, filtered to India, 100 per page.
+    page = 1
+    while page <= 50:
+        d = get_json(f"https://{host}/api/jobs?location=India&page={page}&limit=100")
+        jobs = d.get("jobs", [])
+        for x in jobs:
+            j = x.get("data", {})
+            yield dict(id=str(j.get("req_id") or j.get("slug")), title=j.get("title", ""),
+                       loc=j.get("full_location") or j.get("location_name") or "India",
+                       url=j.get("apply_url") or f"https://{host}/careers-home/jobs/{j.get('slug')}",
+                       desc=clean(" ".join(j.get(k) or "" for k in ("description", "qualifications", "responsibilities"))))
+        if len(jobs) < 100 or page * 100 >= d.get("totalCount", 0):
+            break
+        page += 1
+
+
+def fetch_apple():
+    # jobs.apple.com search pages embed results as JSON (window.__staticRouterHydrationData); India only, 20/page.
+    base = "https://jobs.apple.com/en-in"
+    page, seen = 1, 0
+    while page <= 60:
+        t = get_html(f"{base}/search?location=india-INDC&page={page}")
+        m = re.search(r'window\.__staticRouterHydrationData\s*=\s*JSON\.parse\("(.*?)"\);', t, re.S)
+        if not m:
+            raise ValueError("Apple jobs page format changed")
+        sr = json.loads(json.loads('"' + m.group(1) + '"'))["loaderData"]["search"]
+        res = sr.get("searchResults") or []
+        for r in res:
+            loc = "; ".join(l.get("name", "") for l in r.get("locations") or []) or "India"
+            url = f"{base}/details/{r['positionId']}/{r.get('transformedPostingTitle', '')}"
+
+            def desc(u=url, summary=r.get("jobSummary", "")):
+                page_html = re.sub(r"<script.*?</script>|<style.*?</style>", " ", get_html(u), flags=re.S)
+                return clean(summary) + " " + clean(page_html)
+            yield dict(id=str(r["positionId"]), title=r.get("postingTitle", ""), loc=loc, url=url, **lazy(desc))
+        seen += len(res)
+        if not res or seen >= sr.get("totalRecords", 0):
+            break
+        page += 1
+
+
+def fetch_atlassian():
+    for j in get_json("https://www.atlassian.com/endpoint/careers/listings"):
+        yield dict(id=str(j["id"]), title=j["title"], loc="; ".join(j.get("locations") or []),
+                   url=f"https://www.atlassian.com/company/careers/details/{j['id']}",
+                   desc=clean(" ".join(j.get(k) or "" for k in ("overview", "responsibilities", "qualifications"))))
+
+
+def clean(s):
+    s = re.sub(r"<[^>]+>", " ", html.unescape(html.unescape(s or "")))
+    s = re.sub(r"[\u200b\u200c\u200d\u2060\ufeff]", "", s)  # zero-width chars break "2+\u200b years"
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def fetch_board(board):
+    name, ats, token, _ = board
+    if ats == "greenhouse":
+        d = get_json(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true")
+        for j in d.get("jobs", []):
+            loc = (j.get("location") or {}).get("name", "")
+            parts = [loc] + [o["name"] for o in j.get("offices", [])]
+            seen = {}
+            for p in parts:
+                if p:
+                    seen.setdefault(p.lower(), p)
+            yield dict(id=str(j["id"]), title=j["title"], loc="; ".join(seen.values()),
+                       url=j["absolute_url"], desc=clean(j.get("content")))
+    elif ats == "lever":
+        for j in get_json(f"https://api.lever.co/v0/postings/{token}?mode=json"):
+            cat = j.get("categories") or {}
+            locs = cat.get("allLocations") or [cat.get("location", "")]
+            desc = j.get("descriptionPlain", "") + " " + " ".join(
+                l.get("text", "") + " " + clean(l.get("content")) for l in j.get("lists", []))
+            yield dict(id=j["id"], title=j["text"], loc="; ".join(locs) + f" ({j.get('workplaceType', '')})",
+                       url=j["hostedUrl"], desc=clean(desc))
+    elif ats == "ashby":
+        d = get_json(f"https://api.ashbyhq.com/posting-api/job-board/{token}")
+        for j in d.get("jobs", []):
+            if not j.get("isListed", True):
+                continue
+            locs = [j.get("location", "")] + [s.get("location", "") for s in j.get("secondaryLocations", [])]
+            loc = "; ".join(l for l in locs if l) + (" (remote)" if j.get("isRemote") else "")
+            yield dict(id=j["id"], title=j["title"], loc=loc, url=j["jobUrl"],
+                       desc=clean(j.get("descriptionPlain") or j.get("descriptionHtml")))
+    elif ats == "workday":
+        yield from fetch_workday(token)
+    elif ats == "oracle":
+        yield from fetch_oracle(token)
+    elif ats == "smartrecruiters":
+        yield from fetch_smartrecruiters(token)
+    elif ats == "workable":
+        yield from fetch_workable(token)
+    elif ats == "amazon":
+        yield from fetch_amazon()
+    elif ats == "atlassian":
+        yield from fetch_atlassian()
+    elif ats == "radancy":
+        yield from fetch_radancy(token)
+    elif ats == "jibe":
+        yield from fetch_jibe(token)
+    elif ats == "apple":
+        yield from fetch_apple()
+
+    elif ats == "eightfold":
+        yield from fetch_eightfold(token)
+    elif ats == "darwinbox":
+        yield from fetch_darwinbox(token)
+    elif ats == "mynexthire":
+        yield from fetch_mynexthire(token)
+    elif ats == "ibm":
+        yield from fetch_ibm()
+
+
+def cmd_fetch():
+    st = load()
+    cfg = parse_prefilter()
+    boards = parse_companies()
+    CACHE.mkdir(exist_ok=True)
+    known = set(st["jobs"])
+
+    def run(b):
+        try:
+            jobs = list(fetch_board(b))
+        except Exception as e:  # network/HTTP errors: board reported, its jobs left untouched
+            return b, None, f"{type(e).__name__}: {e}"
+        # new jobs: title/location prefilter first, then (lazily fetched) description for the years check
+        key = f"{b[1]}:{b[2]}"
+        for j in jobs:
+            fn = j.pop("desc_fn", None)
+            j["keep"] = False
+            if f"{key}:{j['id']}" in known or not passes_basic(cfg, j["title"], j["loc"]):
+                continue
+            if fn:
+                try:
+                    j["desc"] = fn()
+                except Exception:
+                    j["desc"] = ""
+            j["keep"] = passes_years(cfg, j.get("desc", ""))
+        return b, jobs, None
+
+    api_boards = [b for b in boards if b[1] != "manual"]
+    with ThreadPoolExecutor(8) as ex:
+        results = list(ex.map(run, api_boards))
+
+    new, expired, archived, board_status = [], [], [], {}
+    for (name, ats, token, url), jobs, err in results:
+        key = f"{ats}:{token}"
+        if err:
+            board_status[name] = {"url": url, "status": "error", "detail": err}
+            continue
+        board_status[name] = {"url": url, "status": "ok" if jobs else "empty",
+                              "detail": f"{len(jobs)} postings"}
+        live = {}
+        for j in jobs:
+            jid = f"{key}:{j['id']}"
+            live[jid] = j
+        # expire jobs from this board that are no longer listed
+        for jid, rec in list(st["jobs"].items()):
+            if rec.get("board") != key or jid in live:
+                continue
+            if rec["status"] in TRACKED:
+                rec["status"], rec["expired_on"] = "archived", TODAY
+                archived.append(jid)
+            elif rec["status"] != "archived" and rec["status"] != "rejected":
+                expired.append(f"{rec['company']} | {rec['title']}")
+                del st["jobs"][jid]
+                (CACHE / f"{safe(jid)}.txt").unlink(missing_ok=True)
+        # update existing, add new prefiltered jobs
+        for jid, j in live.items():
+            if jid in st["jobs"]:
+                st["jobs"][jid].update(title=j["title"], loc=j["loc"], url=j["url"], last_seen=TODAY)
+            elif j["keep"]:
+                st["jobs"][jid] = dict(board=key, company=name, title=j["title"], loc=j["loc"], url=j["url"],
+                                       status="new", tier="", exp="", why="",
+                                       first_seen=TODAY, last_seen=TODAY)
+                (CACHE / f"{safe(jid)}.txt").write_text(j["desc"])
+                new.append(jid)
+
+    for name, ats, _, url in boards:
+        if ats == "manual":
+            board_status[name] = {"url": url, "status": "manual", "detail": "read by Claude"}
+
+    st["boards"] = board_status
+    st["last_run"] = TODAY
+    st["last_changes"] = {"new": new, "expired": expired, "archived": archived}
+    save(st)
+    render(st)
+
+    print(f"Boards: {sum(v['status'] == 'ok' for v in board_status.values())} ok, "
+          f"{sum(v['status'] == 'empty' for v in board_status.values())} empty, "
+          f"{sum(v['status'] == 'error' for v in board_status.values())} error, "
+          f"{sum(v['status'] == 'manual' for v in board_status.values())} manual")
+    for n, v in board_status.items():
+        if v["status"] in ("error", "manual"):
+            print(f"  [{v['status']}] {n}: {v['url']} {v['detail'] if v['status'] == 'error' else ''}")
+    print(f"New (need review): {len(new)}")
+    print(f"Expired & removed: {len(expired)}")
+    for e in expired[:15]:
+        print(f"  - {e}")
+    if len(expired) > 15:
+        print(f"  ... and {len(expired) - 15} more")
+    print(f"Archived (applied but closed): {len(archived)}")
+
+
+def safe(jid):
+    return re.sub(r"[^A-Za-z0-9_.-]", "_", jid)
+
+
+# ---------- review / edit ----------
+
+KW = ["Java", "Spring", "Kafka", "Go", "Golang", "Python", "Kubernetes", "PostgreSQL", "TypeScript", "Node",
+      "Rust", "Ruby", "Rails", "C\\+\\+", "AWS", "GCP", "Redis", "gRPC", "microservices", "LLM", "MCP", "agent"]
+
+
+def summarize(desc):
+    yrs = re.findall(r"[^.]{0,60}\b\d+\s*(?:\+|-\s*\d+|–\s*\d+)?\s*\+?\s*years?[^.]{0,60}", desc, re.I)[:3]
+    flags = re.findall(r"[^.]{0,60}(?:graduate|junior|early.career|new grad|work authori[sz]ation|"
+                       r"must be (?:located|based)|eligible to work)[^.]{0,60}", desc, re.I)[:3]
+    tech = [k.replace("\\", "") for k in KW if re.search(r"\b" + k + r"\b", desc)]
+    return yrs, flags, tech
+
+
+def cmd_review(show_all=False):
+    st = load()
+    rows = [(k, v) for k, v in st["jobs"].items() if v["status"] == "new"]
+    print(f"{len(rows)} jobs awaiting review\n")
+    for jid, j in sorted(rows, key=lambda x: (x[1]["company"], x[1]["title"])):
+        p = CACHE / f"{safe(jid)}.txt"
+        desc = p.read_text() if p.exists() else ""
+        yrs, flags, tech = summarize(desc)
+        print(f"== {jid}\n   {j['company']} | {j['title']} | {j['loc'][:80]}\n   {j['url']}")
+        print(f"   tech: {', '.join(tech)}")
+        for s in yrs + flags:
+            print(f"   - {s.strip()[:160]}")
+        if show_all:
+            print("   " + desc[:3000])
+        print()
+
+
+def parse_kv(args):
+    out = {}
+    for a in args:
+        k, v = a.split("=", 1)
+        out[k] = v
+    return out
+
+
+def cmd_set(jid, args):
+    st = load()
+    matches = [k for k in st["jobs"] if k == jid or k.endswith(":" + jid)]
+    if len(matches) != 1:
+        sys.exit(f"ID {jid!r} matched {len(matches)} jobs")
+    kv = parse_kv(args)
+    if "status" in kv and kv["status"] not in STATUSES:
+        sys.exit(f"status must be one of {STATUSES}")
+    st["jobs"][matches[0]].update(kv)
+    save(st)
+    render(st)
+    print(f"updated {matches[0]}: {kv}")
+
+
+def cmd_add(args):
+    st = load()
+    kv = parse_kv(args)
+    for req in ("company", "title", "loc", "url"):
+        if req not in kv:
+            sys.exit(f"missing {req}=")
+    jid = "manual:" + safe(kv["url"])[-60:]
+    rec = dict(board="manual", status="active", tier="", exp="", why="", first_seen=TODAY, last_seen=TODAY)
+    rec.update(kv)
+    st["jobs"][jid] = rec
+    save(st)
+    render(st)
+    print(f"added {jid}")
+
+
+def cmd_list(status=None):
+    st = load()
+    for jid, j in sorted(st["jobs"].items(), key=lambda x: (x[1]["status"], x[1]["company"])):
+        if status and j["status"] != status:
+            continue
+        print(f"{j['status']:12} {j.get('tier', ''):8} {j['company'][:18]:18} {j['title'][:60]:60} {jid}")
+
+
+# ---------- render ----------
+
+def esc(s):
+    return str(s or "").replace("|", "\\|").replace("\n", " ")
+
+
+def table(rows, cols):
+    head = "| " + " | ".join(c for c, _ in cols) + " |\n|" + "---|" * len(cols) + "\n"
+    return head + "".join("| " + " | ".join(esc(f(r)) if c != "Link" else f(r) for c, f in cols) + " |\n"
+                          for r in rows)
+
+
+def render(st=None):
+    st = st or load()
+    jobs = st["jobs"]
+    new_ids = set(st.get("last_changes", {}).get("new", []))
+    tier_key = lambda j: (TIER_ORDER.get(j.get("tier"), 9), j["company"], j["title"])
+    link = lambda j: f"[Apply]({j['url']})"
+    cols = [("Tier", lambda j: j.get("tier")), ("Company", lambda j: j["company"]),
+            ("Role", lambda j: j["title"]), ("Referral importance", lambda j: j.get("referral")),
+            ("Location", lambda j: j["loc"][:60]),
+            ("Experience asked", lambda j: j.get("exp")), ("Est. salary (LPA)", lambda j: j.get("salary")),
+            ("Why it fits", lambda j: j.get("why")),
+            ("First seen", lambda j: j.get("first_seen")), ("Link", link)]
+
+    out = ["# Relevant Job Openings for Aniket Kolte\n",
+           f"Last refreshed: {st.get('last_run') or TODAY}. Generated by `jobs.py` from `jobs.json`. "
+           "Edit statuses with `python jobs.py set` (or ask Claude), not by hand.\n",
+           "\n_Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India, estimated by Claude from "
+           "general market knowledge and the CTC figures in `companies.md`. Not from the postings; verify on "
+           "Glassdoor/AmbitionBox/Levels.fyi before negotiating._\n"]
+
+    active = [j for j in jobs.values() if j["status"] in ACTIVE]
+    fresh = sorted([jobs[i] for i in new_ids if i in jobs and jobs[i]["status"] in ACTIVE], key=tier_key)
+    if fresh:
+        out += [f"\n## New since last run ({len(fresh)})\n", table(fresh, cols)]
+    out += [f"\n## Active jobs ({len(active)})\n", table(sorted(active, key=tier_key), cols)]
+
+    pending = [j for j in jobs.values() if j["status"] == "new"]
+    if pending:
+        out.append(f"\n> {len(pending)} new jobs not yet reviewed by Claude.\n")
+
+    tracked = sorted([j for j in jobs.values() if j["status"] in TRACKED + ("rejected",)],
+                     key=lambda j: (j["status"], j["company"]))
+    out += [f"\n## Applied / Interviewing ({len(tracked)})\n",
+            table(tracked, [("Status", lambda j: j["status"]), ("Company", lambda j: j["company"]),
+                            ("Role", lambda j: j["title"]), ("Referral importance", lambda j: j.get("referral")),
+                            ("Tier", lambda j: j.get("tier")),
+                            ("Est. salary (LPA)", lambda j: j.get("salary")),
+                            ("Notes", lambda j: j.get("notes", "")), ("Link", link)])
+            if tracked else "_None yet._\n"]
+
+    arch = sorted([j for j in jobs.values() if j["status"] == "archived"], key=lambda j: j["company"])
+    out += [f"\n## Archive: applied, posting closed ({len(arch)})\n",
+            table(arch, [("Company", lambda j: j["company"]), ("Role", lambda j: j["title"]),
+                         ("Closed on", lambda j: j.get("expired_on")), ("Notes", lambda j: j.get("notes", "")),
+                         ("Link", link)]) if arch else "_None._\n"]
+
+    bad = {n: v for n, v in st.get("boards", {}).items() if v["status"] in ("error", "empty", "manual")}
+    if bad:
+        out += ["\n## Boards needing attention\n",
+                table(sorted(bad.items()), [("Company", lambda x: x[0]), ("Status", lambda x: x[1]["status"]),
+                                            ("Detail", lambda x: x[1]["detail"][:80]),
+                                            ("Link", lambda x: x[1]["url"])])]
+
+    (ROOT / "output.md").write_text("".join(out))
+
+
+# ---------- main ----------
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if not a:
+        sys.exit(__doc__)
+    cmd, rest = a[0], a[1:]
+    if cmd == "fetch":
+        cmd_fetch()
+    elif cmd == "review":
+        cmd_review("--all" in rest)
+    elif cmd == "set":
+        cmd_set(rest[0], rest[1:])
+    elif cmd == "add":
+        cmd_add(rest)
+    elif cmd == "list":
+        cmd_list(rest[0] if rest else None)
+    elif cmd == "render":
+        render()
+    else:
+        sys.exit(__doc__)

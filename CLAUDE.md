@@ -1,0 +1,35 @@
+# Job Hunt Harness
+
+The user (Aniket) runs this manually from Claude CLI. There is no cron, no headless `claude -p`, and no API keys.
+
+## Files
+- `companies.md`: career page URLs, one per line as `- Name: url`. The user adds these.
+- `Aniket_Kolte.pdf`: resume.
+- `criteria.md`: the `prefilter` block (used by the script) plus the profile, tiers and preferences (used for Claude's judgment).
+- `jobs.py`: fetches public job APIs (Greenhouse, Lever, Ashby, Workday, Oracle Cloud HCM, SmartRecruiters, Workable, Eightfold, Darwinbox, MyNextHire, Radancy, Amazon, Atlassian, IBM), tracks state, renders the output. Run `python3 jobs.py` for usage. A full fetch takes about 5 minutes.
+- `steps.md`: how a run works, step by step.
+- `apis.md`: append-only log of every API, endpoint, tool or technique used for fetching or detecting jobs. **Whenever anything new is used (new platform adapter, endpoint, WebFetch of a manual site, probing trick), append it there: to the relevant table and as a dated row in the Log.**
+- `jobs.json`: state. Never hand-edit job records when a `jobs.py set` will do.
+- `.jobs_cache/`: job descriptions for review.
+- `output.md`: generated. Never edit by hand; run `python3 jobs.py render`.
+
+Statuses: `new` (needs review), `active`, `skip`, `applied`, `interviewing`, `offer`, `rejected`, `archived` (applied, posting closed).
+
+## "update jobs"
+1. `python3 jobs.py fetch`. It removes expired jobs, archives expired jobs the user applied to, and adds prefiltered new jobs as `new`. A board that errors keeps its jobs untouched.
+2. `python3 jobs.py review` (add `--all` for full descriptions, or read `.jobs_cache/<id>.txt`). Judge each `new` job against `criteria.md`:
+   - Relevant: `python3 jobs.py set <id> status=active tier=Strong|Good|Stretch exp="..." salary="..." why="..."`
+     (`salary` = estimated total comp in LPA for ~1 yr experience in India, e.g. `"12–18"`; use the posting's figure if it states one.)
+     Also set `referral="High|Medium|Low|Very high: <one-line reason>"`: how much a referral helps at that company (big tech / large MNC → High; mid-size → Medium; small startup where founders read applications → Low).
+   - Not relevant: `python3 jobs.py set <id> status=skip`
+   - IDs can be the numeric/uuid suffix only.
+3. Boards with status `manual` (no supported platform, about 45 of them; see `output.md` → Boards needing attention): read the page with WebFetch only when the user asks, since many are JavaScript apps or block scripts (see `steps.md`). Before treating a new URL as manual, curl it and grep for an embedded supported platform; if one is found, rewrite the URL in `companies.md`.
+   - Add relevant jobs: `python3 jobs.py add company=.. title=.. loc=.. url=.. tier=.. exp=.. why=..`
+   - Re-check existing `manual:` jobs' URLs; if a posting is gone, set `status=skip` (or `archived` if applied).
+4. Boards with status `error`/`empty`: if it's a 404, look for the company's new board URL and fix `companies.md`.
+5. Report briefly: new relevant jobs (with tier), expired/archived, and board problems.
+
+## Other requests
+- "add <url>": detect the job platform, append to `companies.md` under the right name, then run the update flow.
+- "applied to X", "skip X", "interviewing at X": `set status=...` (`notes="..."` is optional).
+- Changing what counts as relevant: edit `criteria.md` (prefilter regexes or judgment rules).

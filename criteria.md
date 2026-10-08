@@ -1,0 +1,35 @@
+# Job Criteria
+
+Two layers:
+1. **Prefilter** (the `prefilter` block below): `jobs.py` applies it automatically. Python regexes, case-insensitive. A job is kept only if it matches `title_include`, does not match `title_exclude`, and its location matches `location_include`. Jobs whose description states a minimum of more than `max_years` years are also dropped.
+2. **Judgment** (everything else here): Claude applies it when reviewing new jobs.
+
+```prefilter
+max_years: 1.5
+title_include: engineer|developer|\bsde\b|software|backend|platform|infrastructure|graduate|\bintern\b
+title_exclude: sales|solutions|support|account|manager|director|head of|\bvp\b|principal|staff|lead|architect|senior|\bsr\.?\b|distinguished|designer|hardware|silicon|firmware|embedded|\bios\b|android|professional services|customer|field|recruit|\bhr\b|data scientist|forward deployed|intermediate|mid.level|\bii\b|\biii\b|\biv\b|engineer [234]\b|vice president|\bavp\b|\bsre\b|site reliability|reliability engineer
+location_include: india|bengal|bangalore|pune|mumbai|hyderabad|delhi|gurgaon|gurugram|noida|chennai|apac|asia|anywhere|worldwide|global|^remote$|^remote remote$
+```
+
+## Profile
+- Based in Pune, India. 2025 B.E. Computer Engineering grad.
+- ~1 yr full-time backend (Java, Spring WebFlux, Kafka, Liquibase, microservices) + ~1 yr internships (Spring Boot, Kubernetes, AWS, Redis, Node.js).
+- Projects: Provena (MCP memory layer for AI agents: FastAPI, Postgres/pgvector, Docker), CollabBoard (WebRTC, WebSockets).
+- Competitive programming: ICPC regionalist x2, Codeforces Expert, CodeChef 5*.
+
+## Experience rule (strict)
+Only jobs open to **≤ 1–1.5 years** of experience. Skip anything asking 2+ years, even with a perfect stack match.
+- When no number is stated, skip it if the role signals seniority: "Intermediate"/"II"/mid-level titles, "mentor junior engineers", "lead technical projects", "proven track record", "extensive experience". Read the whole description, since requirements like "Exp: 5 - 10yrs" can sit in the header.
+
+## Tiers
+- **Strong**: explicitly new-grad, junior or early-career (or a range starting at 0–1 years), with backend/platform/infra/AI-agents stack overlap.
+- **Good**: no years stated and no seniority signals, with backend/platform/infra overlap.
+- **Stretch**: new-grad friendly but a different area (kernel, systems C/C++, frontend-heavy).
+- **Skip**: 2+ years asked, seniority signals, US/EU-only work authorization, ML research, ops/IT, non-engineering.
+
+## Preferences
+- Excluded companies (user, 2026-10-06): Barclays, Canonical. Their boards are under "Excluded by user" in companies.md and aren't fetched; never add their jobs.
+- No SRE / site-reliability roles (user, 2026-10-07); excluded by the title prefilter.
+- Minimum pay (user, 2026-10-06): skip roles whose estimated salary range starts below 15 LPA.
+- Prefer backend, distributed systems, platform, and AI-agent/MCP tooling roles.
+- Remote-worldwide roles must actually allow India (check the description for country restrictions).
