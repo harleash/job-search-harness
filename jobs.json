@@ -1,7 +1,7 @@
 {
  "boards": {
   "AMD": {
-   "detail": "220 postings",
+   "detail": "221 postings",
    "status": "ok",
    "url": "https://careers.amd.com/careers-home/jobs"
   },
@@ -20,6 +20,11 @@
    "status": "manual",
    "url": "https://acko.com/careers"
   },
+  "Addepar": {
+   "detail": "112 postings",
+   "status": "ok",
+   "url": "https://boards.greenhouse.io/addepar1"
+  },
   "Adobe": {
    "detail": "64 postings",
    "status": "ok",
@@ -29,6 +34,11 @@
    "detail": "319 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/agoda"
+  },
+  "AiPrise": {
+   "detail": "16 postings",
+   "status": "ok",
+   "url": "https://jobs.ashbyhq.com/aiprise"
   },
   "AirAsia": {
    "detail": "3 postings",
@@ -100,13 +110,18 @@
    "status": "ok",
    "url": "https://careers.smartrecruiters.com/aristanetworks"
   },
+  "Articul8": {
+   "detail": "20 postings",
+   "status": "ok",
+   "url": "https://jobs.ashbyhq.com/articul8"
+  },
   "Atlan": {
    "detail": "7 postings",
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/atlan"
   },
   "Atlassian": {
-   "detail": "355 postings",
+   "detail": "354 postings",
    "status": "ok",
    "url": "https://www.atlassian.com/company/careers/all-jobs?team=Engineering"
   },
@@ -160,6 +175,16 @@
    "status": "ok",
    "url": "https://boards.greenhouse.io/bloomreach"
   },
+  "Bolna AI": {
+   "detail": "5 postings",
+   "status": "ok",
+   "url": "https://jobs.ashbyhq.com/bolna"
+  },
+  "Bolster": {
+   "detail": "4 postings",
+   "status": "ok",
+   "url": "https://jobs.lever.co/bolster"
+  },
   "Booking.com": {
    "detail": "read by Claude",
    "status": "manual",
@@ -169,6 +194,11 @@
    "detail": "588 postings",
    "status": "ok",
    "url": "https://careers.smartrecruiters.com/BoschGroup"
+  },
+  "Broccoli AI": {
+   "detail": "33 postings",
+   "status": "ok",
+   "url": "https://jobs.ashbyhq.com/broccoli"
   },
   "BrowserStack": {
    "detail": "32 postings",
@@ -231,7 +261,7 @@
    "url": "https://citadel.com/careers"
   },
   "Citi (CISPL)": {
-   "detail": "933 postings",
+   "detail": "935 postings",
    "status": "ok",
    "url": "https://citi.wd5.myworkdayjobs.com/2"
   },
@@ -290,6 +320,11 @@
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/confluent"
   },
+  "ConnectWise": {
+   "detail": "45 postings",
+   "status": "ok",
+   "url": "https://boards.greenhouse.io/connectwise"
+  },
   "Constructor": {
    "detail": "43 postings",
    "status": "ok",
@@ -335,6 +370,11 @@
    "status": "ok",
    "url": "https://boards.greenhouse.io/datadog"
   },
+  "Dialpad": {
+   "detail": "58 postings",
+   "status": "ok",
+   "url": "https://boards.greenhouse.io/dialpad"
+  },
   "DigitalOcean": {
    "detail": "190 postings",
    "status": "ok",
@@ -360,6 +400,11 @@
    "status": "manual",
    "url": "https://dream11.com/careers"
   },
+  "Drivetrain": {
+   "detail": "33 postings",
+   "status": "ok",
+   "url": "https://jobs.lever.co/drivetrain"
+  },
   "Druva": {
    "detail": "35 postings",
    "status": "ok",
@@ -369,6 +414,11 @@
    "detail": "read by Claude",
    "status": "manual",
    "url": "https://careers.dynatrace.com"
+  },
+  "EarnIn": {
+   "detail": "19 postings",
+   "status": "ok",
+   "url": "https://boards.greenhouse.io/earnin"
   },
   "Elastic": {
    "detail": "409 postings",
@@ -440,6 +490,11 @@
    "status": "ok",
    "url": "https://boards.greenhouse.io/fundedclub"
   },
+  "GHX": {
+   "detail": "51 postings",
+   "status": "ok",
+   "url": "https://boards.greenhouse.io/globalhealthcareexchangeinc"
+  },
   "Gainsight": {
    "detail": "16 postings",
    "status": "ok",
@@ -454,6 +509,11 @@
    "detail": "read by Claude",
    "status": "manual",
    "url": "https://gameskraft.com/careers"
+  },
+  "Genera": {
+   "detail": "4 postings",
+   "status": "ok",
+   "url": "https://jobs.ashbyhq.com/genera"
   },
   "GitLab": {
    "detail": "221 postings",
@@ -489,6 +549,11 @@
    "detail": "12 postings",
    "status": "ok",
    "url": "https://jobs.lever.co/gushwork"
+  },
+  "H1": {
+   "detail": "18 postings",
+   "status": "ok",
+   "url": "https://jobs.lever.co/h1"
   },
   "Hacker News Who is hiring": {
    "detail": "9 postings",
@@ -530,6 +595,11 @@
    "status": "ok",
    "url": "https://boards.greenhouse.io/highradius"
   },
+  "Himalayas (remote, India, entry-level)": {
+   "detail": "119 postings",
+   "status": "ok",
+   "url": "https://himalayas.app/jobs/countries/india"
+  },
   "HubSpot": {
    "detail": "read by Claude",
    "status": "manual",
@@ -564,6 +634,11 @@
    "detail": "read by Claude",
    "status": "manual",
    "url": "https://innovaccer.com/careers"
+  },
+  "Instawork": {
+   "detail": "59 postings",
+   "status": "ok",
+   "url": "https://boards.greenhouse.io/instawork"
   },
   "Intel": {
    "detail": "read by Claude",
@@ -716,8 +791,8 @@
    "url": "https://micron.eightfold.ai/careers?domain=micron.com"
   },
   "Microsoft India": {
-   "detail": "227 postings",
-   "status": "ok",
+   "detail": "HTTPError: HTTP Error 429: Too Many Requests",
+   "status": "error",
    "url": "https://apply.careers.microsoft.com/careers?domain=microsoft.com"
   },
   "Millennium": {
@@ -841,7 +916,7 @@
    "url": "https://optiver.com/careers"
   },
   "Oracle": {
-   "detail": "2333 postings",
+   "detail": "2330 postings",
    "status": "ok",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001"
   },
@@ -866,7 +941,7 @@
    "url": "https://corporate.payu.com/job-board"
   },
   "Paytm": {
-   "detail": "181 postings",
+   "detail": "180 postings",
    "status": "ok",
    "url": "https://jobs.lever.co/paytm"
   },
@@ -940,6 +1015,16 @@
    "status": "ok",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited"
   },
+  "Remotive (remote software-dev)": {
+   "detail": "18 postings",
+   "status": "ok",
+   "url": "https://remotive.com/remote-jobs/software-dev"
+  },
+  "Revefi": {
+   "detail": "4 postings",
+   "status": "ok",
+   "url": "https://jobs.lever.co/revefi"
+  },
   "Rippling": {
    "detail": "read by Claude",
    "status": "manual",
@@ -986,7 +1071,7 @@
    "url": "https://jobs.ashbyhq.com/sarvam"
   },
   "Scale AI": {
-   "detail": "183 postings",
+   "detail": "182 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/scaleai"
   },
@@ -1060,6 +1145,11 @@
    "status": "manual",
    "url": "https://soroco.com/careers"
   },
+  "Spector.ai": {
+   "detail": "7 postings",
+   "status": "ok",
+   "url": "https://jobs.ashbyhq.com/spector-ai"
+  },
   "Sprinklr": {
    "detail": "19 postings",
    "status": "ok",
@@ -1085,10 +1175,20 @@
    "status": "ok",
    "url": "https://careers.smartrecruiters.com/RenesasElectronics"
   },
+  "Strata Information Group": {
+   "detail": "14 postings",
+   "status": "ok",
+   "url": "https://boards.greenhouse.io/stratainformationgroup"
+  },
   "Stripe": {
    "detail": "728 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/stripe"
+  },
+  "Supa Health": {
+   "detail": "3 postings",
+   "status": "ok",
+   "url": "https://jobs.ashbyhq.com/supa"
   },
   "Susquehanna (SIG)": {
    "detail": "read by Claude",
@@ -1220,6 +1320,11 @@
    "status": "manual",
    "url": "https://careers.walmart.com/results?q=&page=1&jobCareerArea=0000015e-b97d-d143-af5e-bd7da8ca0000"
   },
+  "Warner Music Group": {
+   "detail": "32 postings",
+   "status": "ok",
+   "url": "https://jobs.lever.co/wmg"
+  },
   "Wayfair": {
    "detail": "read by Claude",
    "status": "manual",
@@ -1279,6 +1384,11 @@
    "detail": "24 postings",
    "status": "ok",
    "url": "https://jobs.lever.co/zeta"
+  },
+  "Zimperium": {
+   "detail": "17 postings",
+   "status": "ok",
+   "url": "https://jobs.lever.co/zimperium"
   },
   "Zoom": {
    "detail": "read by Claude",
@@ -2436,6 +2546,19 @@
    "url": "https://jobs.apple.com/en-in/details/200686075/software-engineer-digital-asset-management",
    "why": ""
   },
+  "ashby:aiprise:3763c791-a387-4078-9ca4-00cbfbf9b1a6": {
+   "board": "ashby:aiprise",
+   "company": "AiPrise",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "Bengaluru",
+   "status": "new",
+   "tier": "",
+   "title": "Software Engineer I (Bangalore, India)",
+   "url": "https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6",
+   "why": ""
+  },
   "ashby:composio:74cf1b48-86e9-4454-8c4e-cb2038ed0049": {
    "board": "ashby:composio",
    "company": "Composio",
@@ -2643,13 +2766,14 @@
    "board": "eightfold:careers.qualcomm.com|qualcomm.com",
    "company": "Qualcomm",
    "exp": "1+ years (early-career role)",
+   "expired_on": "2026-10-10",
    "first_seen": "2026-10-02",
    "last_seen": "2026-10-10",
    "loc": "Bangalore, India",
    "notes": "Applied 2026-10-06",
    "referral": "High: very large applicant volume; referrals are a main route to interviews",
    "salary": "18\u201330",
-   "status": "applied",
+   "status": "archived",
    "tier": "Good",
    "title": "Engineer - AI Orchestration (Windows)",
    "url": "https://careers.qualcomm.com/careers/job/446717035100",
@@ -4235,6 +4359,45 @@
    "url": "https://job-boards.greenhouse.io/inmobi/jobs/8207429",
    "why": ""
   },
+  "greenhouse:instawork:4618554006": {
+   "board": "greenhouse:instawork",
+   "company": "Instawork",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "Bengaluru, Karnataka, India; Bangalore",
+   "status": "new",
+   "tier": "",
+   "title": "Operations Management Intern",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4618554006",
+   "why": ""
+  },
+  "greenhouse:instawork:4646658006": {
+   "board": "greenhouse:instawork",
+   "company": "Instawork",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "Bengaluru, Karnataka, India; Bangalore",
+   "status": "new",
+   "tier": "",
+   "title": "Inventory Management Intern",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4646658006",
+   "why": ""
+  },
+  "greenhouse:instawork:4651150006": {
+   "board": "greenhouse:instawork",
+   "company": "Instawork",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "Bengaluru, Karnataka, India; Bangalore",
+   "status": "new",
+   "tier": "",
+   "title": "Trainer Intern",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4651150006",
+   "why": ""
+  },
   "greenhouse:observeai:5432596008": {
    "board": "greenhouse:observeai",
    "company": "Observe.AI",
@@ -4510,6 +4673,513 @@
    "tier": "",
    "title": "Intern",
    "url": "https://www.tower-research.com/open-positions/?gh_jid=8184771",
+   "why": ""
+  },
+  "himalayas:india-entry:aapkapainter:software-intern-3428279615": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "AapKaPainter: Software Intern",
+   "url": "https://himalayas.app/companies/aapkapainter/jobs/software-intern-3428279615",
+   "why": ""
+  },
+  "himalayas:india-entry:alu:wcn-alu-curriculum-development-intern": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "ALU: WCN-ALU Curriculum Development Intern",
+   "url": "https://himalayas.app/companies/alu/jobs/wcn-alu-curriculum-development-intern",
+   "why": ""
+  },
+  "himalayas:india-entry:appetiser-apps:junior-full-stack-developer": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Appetiser Apps: Junior Full-Stack Developer",
+   "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer",
+   "why": ""
+  },
+  "himalayas:india-entry:black-coffee-robotics:robotics-engineering-intern": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Black Coffee Robotics: Robotics Engineering Intern",
+   "url": "https://himalayas.app/companies/black-coffee-robotics/jobs/robotics-engineering-intern",
+   "why": ""
+  },
+  "himalayas:india-entry:cloudcops-gmbh:junior-devops-cloud-engineer": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "CloudCops GmbH: Junior DevOps / Cloud Engineer",
+   "url": "https://himalayas.app/companies/cloudcops-gmbh/jobs/junior-devops-cloud-engineer",
+   "why": ""
+  },
+  "himalayas:india-entry:cloudcops:junior-devops-cloud-engineer": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "CloudCops: Junior DevOps / Cloud Engineer",
+   "url": "https://himalayas.app/companies/cloudcops/jobs/junior-devops-cloud-engineer",
+   "why": ""
+  },
+  "himalayas:india-entry:cryptoxpress:software-developer-cx-9th-may": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Cryptoxpress: Software Developer CX -9th May",
+   "url": "https://himalayas.app/companies/cryptoxpress/jobs/software-developer-cx-9th-may",
+   "why": ""
+  },
+  "himalayas:india-entry:drivetrain:engineering-intern-gen-ai-for-fp-a-platform": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Drivetrain: Engineering Intern \u2013 Gen AI for FP&A Platform",
+   "url": "https://himalayas.app/companies/drivetrain/jobs/engineering-intern-gen-ai-for-fp-a-platform",
+   "why": ""
+  },
+  "himalayas:india-entry:emr-metal-recycling:careers-in-engineering": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "EMR Metal Recycling: Careers in Engineering",
+   "url": "https://himalayas.app/companies/emr-metal-recycling/jobs/careers-in-engineering",
+   "why": ""
+  },
+  "himalayas:india-entry:gitlab-com:backend-frontend-and-fullstack-engineering-expression-of-interest-form": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "GitLab: Backend, Frontend, and Fullstack Engineering Expression of Interest Form",
+   "url": "https://himalayas.app/companies/gitlab-com/jobs/backend-frontend-and-fullstack-engineering-expression-of-interest-form",
+   "why": ""
+  },
+  "himalayas:india-entry:gitlab-com:security-engineer-expression-of-interest-form": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "GitLab: Security Engineer Expression of Interest Form",
+   "url": "https://himalayas.app/companies/gitlab-com/jobs/security-engineer-expression-of-interest-form",
+   "why": ""
+  },
+  "himalayas:india-entry:google-fiber:future-opportunities-with-engineering-technology": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Google Fiber: Future Opportunities with Engineering & Technology",
+   "url": "https://himalayas.app/companies/google-fiber/jobs/future-opportunities-with-engineering-technology",
+   "why": ""
+  },
+  "himalayas:india-entry:gruve:junior-network-engineer": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Gruve: Junior Network Engineer",
+   "url": "https://himalayas.app/companies/gruve/jobs/junior-network-engineer",
+   "why": ""
+  },
+  "himalayas:india-entry:h1-insights:software-engineer-i": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "H1 Insights: Software Engineer - I",
+   "url": "https://himalayas.app/companies/h1-insights/jobs/software-engineer-i",
+   "why": ""
+  },
+  "himalayas:india-entry:internshiphub:web-developer-intern": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Internshiphub: Web Developer Intern",
+   "url": "https://himalayas.app/companies/internshiphub/jobs/web-developer-intern",
+   "why": ""
+  },
+  "himalayas:india-entry:mactores:cloud-engineer-intern-8260293304": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Mactores: Cloud Engineer (Intern)",
+   "url": "https://himalayas.app/companies/mactores/jobs/cloud-engineer-intern-8260293304",
+   "why": ""
+  },
+  "himalayas:india-entry:mactores:data-engineer-intern": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Mactores: Data Engineer (Intern)",
+   "url": "https://himalayas.app/companies/mactores/jobs/data-engineer-intern",
+   "why": ""
+  },
+  "himalayas:india-entry:mactores:devops-engineer-intern-1180605609": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Mactores: DevOps Engineer (Intern)",
+   "url": "https://himalayas.app/companies/mactores/jobs/devops-engineer-intern-1180605609",
+   "why": ""
+  },
+  "himalayas:india-entry:netomi:sde-i-backend-3755639645": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Netomi: SDE I - Backend",
+   "url": "https://himalayas.app/companies/netomi/jobs/sde-i-backend-3755639645",
+   "why": ""
+  },
+  "himalayas:india-entry:netomi:sde-i-frontend-analytics-team": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Netomi: SDE I - Frontend (Analytics team)",
+   "url": "https://himalayas.app/companies/netomi/jobs/sde-i-frontend-analytics-team",
+   "why": ""
+  },
+  "himalayas:india-entry:nightowl-consulting:crm-developer": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "NightOwl Consulting: CRM Developer",
+   "url": "https://himalayas.app/companies/nightowl-consulting/jobs/crm-developer",
+   "why": ""
+  },
+  "himalayas:india-entry:noct:ai-tinkerer-intern": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "NOCT: AI Tinkerer Intern",
+   "url": "https://himalayas.app/companies/noct/jobs/ai-tinkerer-intern",
+   "why": ""
+  },
+  "himalayas:india-entry:partner-one-capital:associate-automation-engineer": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Partner One Capital: Associate Automation Engineer",
+   "url": "https://himalayas.app/companies/partner-one-capital/jobs/associate-automation-engineer",
+   "why": ""
+  },
+  "himalayas:india-entry:pixibo:junior-frontend-engineer-remote-6296108737": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Pixibo: Junior Frontend Engineer - Remote",
+   "url": "https://himalayas.app/companies/pixibo/jobs/junior-frontend-engineer-remote-6296108737",
+   "why": ""
+  },
+  "himalayas:india-entry:productiv-team:junior-full-stack-developer-ai-assisted": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Productiv Team: Junior Full-Stack Developer (AI-Assisted)",
+   "url": "https://himalayas.app/companies/productiv-team/jobs/junior-full-stack-developer-ai-assisted",
+   "why": ""
+  },
+  "himalayas:india-entry:rackspace-us-inc:network-engineer-i-in": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Rackspace US, Inc.: Network Engineer I - IN",
+   "url": "https://himalayas.app/companies/rackspace-us-inc/jobs/network-engineer-i-in",
+   "why": ""
+  },
+  "himalayas:india-entry:ritual-net:software-engineer-intern-9031169445": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Ritual: Software Engineer Intern",
+   "url": "https://himalayas.app/companies/ritual-net/jobs/software-engineer-intern-9031169445",
+   "why": ""
+  },
+  "himalayas:india-entry:sarvify:intern-html-css-js-python": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Sarvify: Intern - HTML/CSS JS Python",
+   "url": "https://himalayas.app/companies/sarvify/jobs/intern-html-css-js-python",
+   "why": ""
+  },
+  "himalayas:india-entry:sarvify:intern-mern-stack": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Sarvify: Intern - MERN stack",
+   "url": "https://himalayas.app/companies/sarvify/jobs/intern-mern-stack",
+   "why": ""
+  },
+  "himalayas:india-entry:simr:general-application-engineering": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Simr: General Application - Engineering",
+   "url": "https://himalayas.app/companies/simr/jobs/general-application-engineering",
+   "why": ""
+  },
+  "himalayas:india-entry:speedcast:edge-network-engineering-internship": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Speedcast: Edge Network Engineering Internship",
+   "url": "https://himalayas.app/companies/speedcast/jobs/edge-network-engineering-internship",
+   "why": ""
+  },
+  "himalayas:india-entry:sprinto:ai-implementation-intern": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Sprinto: AI Implementation Intern",
+   "url": "https://himalayas.app/companies/sprinto/jobs/ai-implementation-intern",
+   "why": ""
+  },
+  "himalayas:india-entry:sun-king:sde-i-backend": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Sun King: SDE I - Backend",
+   "url": "https://himalayas.app/companies/sun-king/jobs/sde-i-backend",
+   "why": ""
+  },
+  "himalayas:india-entry:talent-journey:junior-backend-developer-future-position": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Talent Journey: Junior Backend Developer - Future Position",
+   "url": "https://himalayas.app/companies/talent-journey/jobs/junior-backend-developer-future-position",
+   "why": ""
+  },
+  "himalayas:india-entry:talent-journey:junior-frontend-developer-future-position": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Talent Journey: Junior Frontend Developer - Future Position",
+   "url": "https://himalayas.app/companies/talent-journey/jobs/junior-frontend-developer-future-position",
+   "why": ""
+  },
+  "himalayas:india-entry:talent-sam:back-end-developer-7915206276": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Talent Sam: Back-End Developer",
+   "url": "https://himalayas.app/companies/talent-sam/jobs/back-end-developer-7915206276",
+   "why": ""
+  },
+  "himalayas:india-entry:terac:south-asian-software-engineers-coding-tasks-for-ai-evaluation": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Terac: South Asian Software Engineers: Coding Tasks for AI Evaluation",
+   "url": "https://himalayas.app/companies/terac/jobs/south-asian-software-engineers-coding-tasks-for-ai-evaluation",
+   "why": ""
+  },
+  "himalayas:india-entry:tether-operations-limited:research-engineer-intern-video-multimodal-llm": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (worldwide)",
+   "status": "new",
+   "tier": "",
+   "title": "Tether Operations Limited: Research Engineer Intern (Video/Multimodal LLM)",
+   "url": "https://himalayas.app/companies/tether-operations-limited/jobs/research-engineer-intern-video-multimodal-llm",
+   "why": ""
+  },
+  "himalayas:india-entry:workstreet:grc-engineer-i-special-programs-6959860011": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (India)",
+   "status": "new",
+   "tier": "",
+   "title": "Workstreet: GRC Engineer I (Special Programs)",
+   "url": "https://himalayas.app/companies/workstreet/jobs/grc-engineer-i-special-programs-6959860011",
    "why": ""
   },
   "hn:whoishiring:49924581-ai-harness-engineer": {
@@ -4853,6 +5523,58 @@
    "url": "https://global-external-amd.icims.com/jobs/93026/login",
    "why": ""
   },
+  "lever:drivetrain:6a56a48c-32e0-43ee-ac4b-b6638c83f81f": {
+   "board": "lever:drivetrain",
+   "company": "Drivetrain",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "India (remote)",
+   "status": "new",
+   "tier": "",
+   "title": "SDE (Automation & Quality Focus)",
+   "url": "https://jobs.lever.co/drivetrain/6a56a48c-32e0-43ee-ac4b-b6638c83f81f",
+   "why": ""
+  },
+  "lever:drivetrain:bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc": {
+   "board": "lever:drivetrain",
+   "company": "Drivetrain",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "India (remote)",
+   "status": "new",
+   "tier": "",
+   "title": "Engineering Intern \u2013 Gen AI for FP&A Platform",
+   "url": "https://jobs.lever.co/drivetrain/bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc",
+   "why": ""
+  },
+  "lever:drivetrain:c677fe8d-8f9d-483e-b523-62c77e1a0fb7": {
+   "board": "lever:drivetrain",
+   "company": "Drivetrain",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "India (remote)",
+   "status": "new",
+   "tier": "",
+   "title": "Software Engineer (Data Engineering)",
+   "url": "https://jobs.lever.co/drivetrain/c677fe8d-8f9d-483e-b523-62c77e1a0fb7",
+   "why": ""
+  },
+  "lever:drivetrain:cd39cc4e-056e-444c-8c17-9f97e34ddbce": {
+   "board": "lever:drivetrain",
+   "company": "Drivetrain",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "India (remote)",
+   "status": "new",
+   "tier": "",
+   "title": "Frontend Engineer",
+   "url": "https://jobs.lever.co/drivetrain/cd39cc4e-056e-444c-8c17-9f97e34ddbce",
+   "why": ""
+  },
   "lever:epifi:08fc1577-4593-4b94-b66b-08e638d29f37": {
    "board": "lever:epifi",
    "company": "Fi Money",
@@ -5042,6 +5764,32 @@
    "title": "Software Development Engineer I",
    "url": "https://jobs.lever.co/safe/91e23536-2a94-496c-9c74-9dbfd815923f",
    "why": "Backend SDE I at SAFE Security: Go/Python/Node services, Kubernetes, AWS, LLM features; Bengaluru"
+  },
+  "lever:wmg:cc5124f5-1380-474e-95a5-611dad0654fe": {
+   "board": "lever:wmg",
+   "company": "Warner Music Group",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "Bangalore (hybrid)",
+   "status": "new",
+   "tier": "",
+   "title": "Infrastructure Engineer - Oracle DBA",
+   "url": "https://jobs.lever.co/wmg/cc5124f5-1380-474e-95a5-611dad0654fe",
+   "why": ""
+  },
+  "lever:zimperium:5b35759a-d445-4fcb-b255-d719330af055": {
+   "board": "lever:zimperium",
+   "company": "Zimperium",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "India (Remote); Bangalore, India (remote)",
+   "status": "new",
+   "tier": "",
+   "title": "AI Software Engineer (DevOps) - Bangalore, India",
+   "url": "https://jobs.lever.co/zimperium/5b35759a-d445-4fcb-b255-d719330af055",
+   "why": ""
   },
   "manual:ons_jobs_results_122710813273137862-software-engineer-search": {
    "board": "manual",
@@ -5509,6 +6257,19 @@
    "tier": "",
    "title": "Research Engineer, Portfolio Management Group (PMG Tech), Associate",
    "url": "https://careers.blackrock.com/job/mumbai/research-engineer-portfolio-management-group-pmg-tech-associate/45831/99171331248",
+   "why": ""
+  },
+  "remotive:software-dev:2091149": {
+   "board": "remotive:software-dev",
+   "company": "Remotive (remote software-dev)",
+   "exp": "",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "remote (USA, UK, India, Australia, Ireland, New Zealand, Philippines, Pakistan, Singapore, Mexico)",
+   "status": "new",
+   "tier": "",
+   "title": "CodeForAI: Software Engineer / AI Code Trainer (Python, Web, Full Stack)",
+   "url": "https://remotive.com/remote-jobs/software-development/software-engineer-ai-code-trainer-python-web-full-stack-2091149",
    "why": ""
   },
   "smartrecruiters:BoschGroup:744000127855103": {
@@ -7755,10 +8516,61 @@
   }
  },
  "last_changes": {
-  "archived": [],
+  "archived": [
+   "eightfold:careers.qualcomm.com|qualcomm.com:446717035100"
+  ],
   "expired": [],
   "new": [
-   "ashby:composio:74cf1b48-86e9-4454-8c4e-cb2038ed0049"
+   "himalayas:india-entry:ritual-net:software-engineer-intern-9031169445",
+   "himalayas:india-entry:terac:south-asian-software-engineers-coding-tasks-for-ai-evaluation",
+   "himalayas:india-entry:h1-insights:software-engineer-i",
+   "himalayas:india-entry:sprinto:ai-implementation-intern",
+   "himalayas:india-entry:aapkapainter:software-intern-3428279615",
+   "himalayas:india-entry:partner-one-capital:associate-automation-engineer",
+   "himalayas:india-entry:gitlab-com:backend-frontend-and-fullstack-engineering-expression-of-interest-form",
+   "himalayas:india-entry:drivetrain:engineering-intern-gen-ai-for-fp-a-platform",
+   "himalayas:india-entry:simr:general-application-engineering",
+   "himalayas:india-entry:google-fiber:future-opportunities-with-engineering-technology",
+   "himalayas:india-entry:pixibo:junior-frontend-engineer-remote-6296108737",
+   "himalayas:india-entry:cryptoxpress:software-developer-cx-9th-may",
+   "himalayas:india-entry:netomi:sde-i-frontend-analytics-team",
+   "himalayas:india-entry:sun-king:sde-i-backend",
+   "himalayas:india-entry:netomi:sde-i-backend-3755639645",
+   "himalayas:india-entry:talent-sam:back-end-developer-7915206276",
+   "himalayas:india-entry:productiv-team:junior-full-stack-developer-ai-assisted",
+   "himalayas:india-entry:appetiser-apps:junior-full-stack-developer",
+   "himalayas:india-entry:sarvify:intern-mern-stack",
+   "himalayas:india-entry:talent-journey:junior-backend-developer-future-position",
+   "himalayas:india-entry:nightowl-consulting:crm-developer",
+   "himalayas:india-entry:internshiphub:web-developer-intern",
+   "himalayas:india-entry:talent-journey:junior-frontend-developer-future-position",
+   "himalayas:india-entry:alu:wcn-alu-curriculum-development-intern",
+   "himalayas:india-entry:sarvify:intern-html-css-js-python",
+   "himalayas:india-entry:mactores:data-engineer-intern",
+   "himalayas:india-entry:mactores:devops-engineer-intern-1180605609",
+   "himalayas:india-entry:speedcast:edge-network-engineering-internship",
+   "himalayas:india-entry:black-coffee-robotics:robotics-engineering-intern",
+   "himalayas:india-entry:gruve:junior-network-engineer",
+   "himalayas:india-entry:rackspace-us-inc:network-engineer-i-in",
+   "himalayas:india-entry:mactores:cloud-engineer-intern-8260293304",
+   "himalayas:india-entry:cloudcops:junior-devops-cloud-engineer",
+   "himalayas:india-entry:workstreet:grc-engineer-i-special-programs-6959860011",
+   "himalayas:india-entry:cloudcops-gmbh:junior-devops-cloud-engineer",
+   "himalayas:india-entry:emr-metal-recycling:careers-in-engineering",
+   "himalayas:india-entry:gitlab-com:security-engineer-expression-of-interest-form",
+   "himalayas:india-entry:tether-operations-limited:research-engineer-intern-video-multimodal-llm",
+   "himalayas:india-entry:noct:ai-tinkerer-intern",
+   "remotive:software-dev:2091149",
+   "ashby:aiprise:3763c791-a387-4078-9ca4-00cbfbf9b1a6",
+   "lever:zimperium:5b35759a-d445-4fcb-b255-d719330af055",
+   "lever:drivetrain:bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc",
+   "lever:drivetrain:cd39cc4e-056e-444c-8c17-9f97e34ddbce",
+   "lever:drivetrain:6a56a48c-32e0-43ee-ac4b-b6638c83f81f",
+   "lever:drivetrain:c677fe8d-8f9d-483e-b523-62c77e1a0fb7",
+   "lever:wmg:cc5124f5-1380-474e-95a5-611dad0654fe",
+   "greenhouse:instawork:4646658006",
+   "greenhouse:instawork:4618554006",
+   "greenhouse:instawork:4651150006"
   ]
  },
  "last_run": "2026-10-10"

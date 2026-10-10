@@ -7,7 +7,9 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 | Tier | Company | Role | Referral importance | Location | Experience asked | Est. salary (LPA) | Why it fits | First seen | Link |
 |---|---|---|---|---|---|---|---|---|---|
 
-## Applied / Interviewing (30)
+> 50 new jobs not yet reviewed by Claude.
+
+## Applied / Interviewing (29)
 | Status | Company | Role | Referral importance | Tier | Est. salary (LPA) | Notes | Link |
 |---|---|---|---|---|---|---|---|
 | applied | Amazon |  Software Dev Engineer I FTC | High: huge applicant volume for SDE-1; a referral flags you for a recruiter screen | Strong | 18–28 (FTC: no RSUs) | Applied 2026-10-02 | [Apply](https://www.amazon.jobs/en/jobs/10470829/software-dev-engineer-i-ftc) |
@@ -26,7 +28,6 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 | applied | Observe.AI | AI Agent Engineer | Medium: mid-size startup; referral helps, a strong AI-agent project (Provena) matters as much | Good | 18–28 | Applied 2026-10-07 | [Apply](https://www.observe.ai/position?gh_jid=5432596008) |
 | applied | Okta | Site Reliability Engineer | High: big company, heavy volume; a referral usually gets a recruiter look | Good | 20–35 (incl. RSUs) | Applied 2026-10-07 | [Apply](https://www.okta.com/company/careers/opportunity/8243101?gh_jid=8243101) |
 | applied | OpenAI | Applied AI Engineer | Very high: extremely competitive; a referral or warm intro is close to essential | Good | 50–90 (est.) | Applied 2026-10-07 | [Apply](https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a) |
-| applied | Qualcomm | Engineer - AI Orchestration (Windows) | High: very large applicant volume; referrals are a main route to interviews | Good | 18–30 | Applied 2026-10-06 | [Apply](https://careers.qualcomm.com/careers/job/446717035100) |
 | applied | Qualcomm | Engineer - Linker Developer | High: very large applicant volume; referrals are a main route to interviews | Stretch | 18–30 | Applied 2026-10-06 | [Apply](https://careers.qualcomm.com/careers/job/446717801058) |
 | applied | Qualcomm | Engineer | High: very large applicant volume; referrals are a main route to interviews | Good | 18–30 | Applied 2026-10-06 | [Apply](https://careers.qualcomm.com/careers/job/446720892993) |
 | applied | Qualcomm | Engineer- Modem Development | High: very large applicant volume; referrals are a main route to interviews | Stretch | 18–30 | Applied 2026-10-06 | [Apply](https://careers.qualcomm.com/careers/job/446721275984) |
@@ -41,7 +42,7 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 | applied | Texas Instruments | Application Developer | High: large company, campus/referral pipelines dominate | Good | 15–25 | Applied 2026-10-02 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018046) |
 | rejected | Google | Software Engineer, Search | Very high: enormous volume; a referral is the most reliable way to get a recruiter to look | Strong | 30–50 (incl. RSUs) | Rejected (applied with referral), reported 2026-10-10 | [Apply](https://www.google.com/about/careers/applications/jobs/results/122710813273137862-software-engineer-search) |
 
-## Archive: applied, posting closed (7)
+## Archive: applied, posting closed (8)
 | Company | Role | Closed on | Notes | Link |
 |---|---|---|---|---|
 | Amazon | Software Dev Engineer I FTC | 2026-10-10 | Applied 2026-10-02 | [Apply](https://www.amazon.jobs/en/jobs/10481100/software-dev-engineer-i-ftc) |
@@ -49,6 +50,7 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 | Amazon | SDE I FTC | 2026-10-06 | Applied 2026-10-02 | [Apply](https://www.amazon.jobs/en/jobs/10563602/sde-i-ftc) |
 | Commvault | Software Engineer (AI with Gen AI) | 2026-10-08 | Applied 2026-10-06 | [Apply](https://job-boards.greenhouse.io/commvault/jobs/5425593008) |
 | Microsoft India | Software Engineer | 2026-10-08 | Applied 2026-10-06 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556978214) |
+| Qualcomm | Engineer - AI Orchestration (Windows) | 2026-10-10 | Applied 2026-10-06 | [Apply](https://careers.qualcomm.com/careers/job/446717035100) |
 | Qualcomm | Engineer, Asociate | 2026-10-10 | Applied 2026-10-07 | [Apply](https://careers.qualcomm.com/careers/job/446718909932) |
 | Qualcomm | CAD/EDA Methodology Engineer | 2026-10-10 | Applied 2026-10-06 | [Apply](https://careers.qualcomm.com/careers/job/446720318849) |
 
@@ -126,6 +128,7 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 | Media.net | manual | read by Claude | https://careers.media.net |
 | MediaTek | manual | read by Claude | https://mediatek.com/careers |
 | Meta | manual | read by Claude | https://metacareers.com |
+| Microsoft India | error | HTTPError: HTTP Error 429: Too Many Requests | https://apply.careers.microsoft.com/careers?domain=microsoft.com |
 | Millennium | manual | read by Claude | https://mlp.com/careers |
 | MoEngage | manual | read by Claude | https://moengage.com/careers |
 | NK Securities | manual | read by Claude | https://nksecurities.com |
