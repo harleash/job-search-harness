@@ -19,6 +19,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
@@ -96,6 +97,10 @@ def parse_companies():
             boards.append((name, "jazzhr", g.group(1), url))
         elif "news.ycombinator.com" in url and "whoishiring" in url:
             boards.append((name, "hn", "whoishiring", url))
+        elif "himalayas.app" in url:
+            boards.append((name, "himalayas", "india-entry", url))
+        elif "remotive.com" in url:
+            boards.append((name, "remotive", "software-dev", url))
         else:
             boards.append((name, "manual", None, url))
     return boards
@@ -149,6 +154,9 @@ def required_years(desc):
 
 
 def passes_basic(cfg, title, loc):
+    # aggregator jobs (HN, Himalayas, Remotive) are titled "Company: Role", so company_exclude matches the title start
+    if "company_exclude" in cfg and cfg["company_exclude"].search(title):
+        return False
     return bool(cfg["title_include"].search(title)
                 and not cfg["title_exclude"].search(title)
                 and any(cfg["location_include"].search(p.strip()) for p in re.split(r"[;/]", loc) + [loc]))
@@ -495,6 +503,41 @@ def hn_roles(header):
     return [r for r in roles if HN_ROLE.search(r)]
 
 
+def fetch_himalayas():
+    # Himalayas remote-jobs search API (no key): jobs whose location restrictions include India, Entry-level only.
+    # A few keyword queries keep it to engineering; results are deduped by guid.
+    seen = set()
+    for q in ("software engineer", "backend", "developer", "engineer"):
+        page = 1
+        while page <= 10:
+            d = get_json(f"https://himalayas.app/jobs/api/search?country=India&seniority=Entry-level"
+                         f"&q={urllib.parse.quote(q)}&page={page}")
+            jobs = d.get("jobs") or []
+            for j in jobs:
+                if j["guid"] in seen:
+                    continue
+                seen.add(j["guid"])
+                locs = j.get("locationRestrictions") or ["worldwide"]
+                pay = ""
+                if j.get("minSalary"):
+                    pay = f" Salary: {j['minSalary']}-{j.get('maxSalary') or ''} {j.get('currency') or ''} {j.get('salaryPeriod') or ''}."
+                yield dict(id=j["guid"].split("/companies/")[-1].replace("/jobs/", ":")[:100],
+                           title=f"{j['companyName']}: {j['title']}", loc="remote (" + ", ".join(locs[:6]) + ")",
+                           url=j.get("applicationLink") or j["guid"], desc=clean(j.get("description")) + pay)
+            # pages can come back short (19 of 20), so stop on an empty page or once totalCount is covered
+            if not jobs or page * d.get("limit", 20) >= d.get("totalCount", 0):
+                break
+            page += 1
+
+
+def fetch_remotive():
+    # Remotive public API (no key), software-dev category; candidate_required_location says who may apply.
+    for j in get_json("https://remotive.com/api/remote-jobs?category=software-dev")["jobs"]:
+        yield dict(id=str(j["id"]), title=f"{j['company_name']}: {j['title']}",
+                   loc="remote (" + (j.get("candidate_required_location") or "") + ")", url=j["url"],
+                   desc=clean(j.get("description")) + (f" Salary: {j['salary']}." if j.get("salary") else ""))
+
+
 def fetch_hn():
     # Latest "Ask HN: Who is hiring?" thread via the Algolia HN API; each top-level comment is one company's post.
     # Roles come from the header line ("Company | Roles | Location | REMOTE"); each role that passes the title
@@ -590,6 +633,10 @@ def fetch_board(board):
         yield from fetch_jazzhr(token)
     elif ats == "hn":
         yield from fetch_hn()
+    elif ats == "himalayas":
+        yield from fetch_himalayas()
+    elif ats == "remotive":
+        yield from fetch_remotive()
 
 
 def cmd_fetch():

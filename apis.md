@@ -26,6 +26,8 @@ All endpoints are public and unauthenticated (no API keys).
 | 16 | Apple Jobs | `https://jobs.apple.com/en-in/search?location=india-INDC&page=N`: search results embedded as JSON in `window.__staticRouterHydrationData` (`loaderData.search.searchResults`, `totalRecords`); detail: `/en-in/details/{positionId}/{slug}` HTML | GET (HTML) | **India only** (`location=india-INDC`) | Apple |
 | 17 | JazzHR | `https://{sub}.applytojob.com/apply`: server-rendered list (`h3.list-group-item-heading > a`, location after `fa-map-marker`)<br>Detail: the job page, `#job-description` block | GET (HTML) | All locations (prefilter keeps India) | Jar (`changejar`, found as `applytojob.com` links on myjar.app/careers) |
 | 18 | Hacker News "Who is hiring?" (Algolia HN API) | Thread: `https://hn.algolia.com/api/v1/search_by_date?tags=story,author_whoishiring` → newest "Ask HN: Who is hiring?"<br>Posts: `https://hn.algolia.com/api/v1/items/{storyId}` → `children[]` (one comment per company; header line `Company \| Roles \| Location`) | GET | Kept only if the header names an India city, or the post says remote + worldwide/anywhere/global/India/APAC; each role in the header becomes a job | Monthly thread; posts expire when the next month's thread replaces it |
+| 19 | Himalayas (remote jobs) | `https://himalayas.app/jobs/api/search?country=India&seniority=Entry-level&q={q}&page=N` (JSON: `jobs[]` with title, companyName, seniority, locationRestrictions, min/maxSalary, description, applicationLink, guid; `totalCount`, 20 per page). Queries: software engineer, backend, developer, engineer | GET | Jobs whose location restrictions include India (or none = worldwide), Entry-level only. Pages can come back short (19), so paging stops on `totalCount`. `seniority` accepts one value; `Junior` is invalid | Many consultancies/gig listings; the 15 LPA floor is applied in review |
+| 20 | Remotive | `https://remotive.com/api/remote-jobs?category=software-dev` (JSON: `jobs[]` with `candidate_required_location`, salary, description) | GET | Location prefilter on `candidate_required_location` (Worldwide / APAC / India) | Small (~18 jobs) |
 Notes:
 - HTTP 429 (rate limit) is retried up to 4 times with backoff (honours `Retry-After`, else 5/10/20/40 s); Eightfold description calls are paced 1 s apart.
 - Requests send a plain `User-Agent: Mozilla/5.0 job-tracker` and `Accept: application/json`; timeout 90 s; 8 boards fetched in parallel; at most 3000 postings per board.
@@ -41,6 +43,8 @@ Notes:
 | Uber | `POST https://www.uber.com/api/loadSearchJobsResults` | 404 |
 | Wellfound (Voxela, SWYM), LinkedIn, Blinkit, Nykaa, MathWorks | page fetch | 403 / login wall |
 | Enveritas job page (from HN post), Plivo `/careers/` | curl and WebFetch | Cloudflare 403 / 404; Enveritas requirements read from WebSearch snippets of mirrored listings |
+| RemoteOK | `https://remoteok.com/api` | Works (99 jobs) but mostly US-only or blank location, so not added |
+| Himalayas | `seniority=Entry-level,Junior` / `Junior`; `offset=`, `cursor=` on `/search` | "Invalid seniority"; offset/cursor ignored on search (use `page`) |
 | Microsoft old search API | `https://gcsservices.careers.microsoft.com/search/api/v1/search?lc=India…` | Retired (non-JSON response) |
 | Eightfold `pcsx` (BNY, Nutanix, Amex) | `https://{x}.eightfold.ai/api/pcsx/search` | 404; these companies moved off Eightfold |
 | Kula (Cashfree) | `https://careers.kula.ai/api/v1/careers/cashfree/jobs` | 404 (board is an iframe at `careers.kula.ai/cashfree`) |
@@ -100,3 +104,4 @@ Notes:
 | 2026-10-10 | Slug probes on Greenhouse/Lever/Ashby APIs for Composio, Glean, Plivo, Jar | Composio → Ashby `composio`, Glean → Greenhouse `gleanwork` (24 India postings), Plivo → Lever `plivo` (0 open; slug found by grepping `/_astro/JobsPage.*.js` on plivo.com/jobs) |
 | 2026-10-10 | curl + grep of myjar.app/careers for ATS links | Jar uses JazzHR (`changejar.applytojob.com`) → new adapter (row 17) |
 | 2026-10-10 | Algolia HN API for the monthly "Who is hiring?" thread | New `hn` source (row 18): header-line role parsing, India/remote-worldwide location rule |
+| 2026-10-10 | Remote-job aggregator APIs (Himalayas, Remotive, RemoteOK) | Himalayas + Remotive added as sources (rows 19-20); RemoteOK rejected (US-heavy). Added `company_exclude` prefilter so aggregator jobs from Canonical/Barclays are dropped |

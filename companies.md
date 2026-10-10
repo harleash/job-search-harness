@@ -29,6 +29,8 @@
 - Plivo: https://jobs.lever.co/plivo
 - Jar: https://changejar.applytojob.com/apply
 - Hacker News Who is hiring: https://news.ycombinator.com/submitted?id=whoishiring
+- Himalayas (remote, India, entry-level): https://himalayas.app/jobs/countries/india
+- Remotive (remote software-dev): https://remotive.com/remote-jobs/software-dev
 
 ## India product / big-tech list (role, CTC in LPA)
 
