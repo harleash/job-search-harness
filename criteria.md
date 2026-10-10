@@ -7,7 +7,7 @@ Two layers:
 ```prefilter
 max_years: 1.5
 title_include: engineer|developer|\bsde\b|software|backend|platform|infrastructure|graduate|\bintern\b
-title_exclude: sales|solutions|support|account|manager|director|head of|\bvp\b|principal|staff|lead|architect|senior|\bsr\.?\b|distinguished|designer|hardware|silicon|firmware|embedded|\bios\b|android|professional services|customer|field|recruit|\bhr\b|data scientist|forward deployed|intermediate|mid.level|\bii\b|\biii\b|\biv\b|engineer [234]\b|vice president|\bavp\b|\bsre\b|site reliability|reliability engineer|\btest|\bqa\b|quality (?:assurance|engineer)|\bsdet\b|in test\b|validation|verification
+title_exclude: sales|solutions|support|account|manager|director|head of|\bvp\b|principal|(?<!technical )staff|lead|architect|senior|\bsr\.?\b|distinguished|designer|hardware|silicon|firmware|embedded|\bios\b|android|professional services|customer|field|recruit|\bhr\b|data scientist|forward deployed|intermediate|mid.level|\bii\b|\biii\b|\biv\b|engineer [234]\b|vice president|\bavp\b|\bsre\b|site reliability|reliability engineer|\btest|\bqa\b|quality (?:assurance|engineer)|\bsdet\b|in test\b|validation|verification
 location_include: india|bengal|bangalore|pune|mumbai|hyderabad|delhi|gurgaon|gurugram|noida|chennai|apac|asia|anywhere|worldwide|global|^remote$|^remote remote$
 ```
 

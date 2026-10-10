@@ -506,7 +506,7 @@ def fetch_hn():
         raw = c.get("text") or ""
         if not raw:
             continue
-        header = clean(re.split(r"<p>", raw, 1)[0])
+        header = clean(re.split(r"<p>", raw, maxsplit=1)[0])
         body = clean(raw)
         if m := INDIA.search(header) or HN_REMOTE_OK.search(body):
             loc = f"HN post: {m.group(0)}"

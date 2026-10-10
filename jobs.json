@@ -546,8 +546,8 @@
    "url": "https://apply.workable.com/hyperverge"
   },
   "IBM ISL": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "1 postings",
+   "status": "ok",
    "url": "https://www.ibm.com/careers/search"
   },
   "INDmoney": {
@@ -2435,6 +2435,21 @@
    "title": "Software Engineer - Digital Asset Management",
    "url": "https://jobs.apple.com/en-in/details/200686075/software-engineer-digital-asset-management",
    "why": ""
+  },
+  "ashby:composio:74cf1b48-86e9-4454-8c4e-cb2038ed0049": {
+   "board": "ashby:composio",
+   "company": "Composio",
+   "exp": "None stated ('if you are very good, nothing is a must'); multi-year TS/Go is optional",
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-10-10",
+   "loc": "Bangalore",
+   "referral": "Low: ~small team, founders/engineers read applications; a DM showing Provena (MCP) matters more",
+   "salary": "unverified: no Composio data on AmbitionBox/Glassdoor/Levels.fyi (Series A AI startup, Lightspeed $25M)",
+   "status": "active",
+   "tier": "Good",
+   "title": "Member of Technical Staff - Enterprise Platform",
+   "url": "https://jobs.ashbyhq.com/composio/74cf1b48-86e9-4454-8c4e-cb2038ed0049",
+   "why": "Agent-infra platform (MCP/tool gateway, multi-tenancy, auth, routing): direct overlap with Provena and backend microservices work"
   },
   "ashby:openai:bf036b23-cd23-46d0-a02f-4b1483f4698a": {
    "board": "ashby:openai",
@@ -4504,7 +4519,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "HN post: REMOTE (Worldwide",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "Tether: AI Harness Engineer",
    "url": "https://news.ycombinator.com/item?id=49924581",
@@ -4517,7 +4532,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "HN post: Remote (Global",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "Enveritas (YC S18, non-profit): Backend Software Engineer",
    "url": "https://news.ycombinator.com/item?id=49925489",
@@ -4530,7 +4545,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "HN post: REMOTE(Worldwide",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "FUTO: Software Engineer (see post)",
    "url": "https://news.ycombinator.com/item?id=49926618",
@@ -4539,15 +4554,17 @@
   "hn:whoishiring:49928677-rust-systems-engineer-browser-security": {
    "board": "hn:whoishiring",
    "company": "Hacker News Who is hiring",
-   "exp": "",
+   "exp": "None stated",
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "HN post: Remote (Global",
-   "status": "new",
-   "tier": "",
+   "referral": "Low: apply by emailing founders with GitHub + a project you built",
+   "salary": "$120k\u2013170k + equity (posting) \u2248 100\u2013140 LPA",
+   "status": "active",
+   "tier": "Stretch",
    "title": "Datamint: Rust Systems Engineer, Browser Security",
    "url": "https://news.ycombinator.com/item?id=49928677",
-   "why": ""
+   "why": "Remote worldwide; crawling/data-extraction infra for AI agents with MCP support; Rust/browser internals is new for you"
   },
   "hn:whoishiring:49934114-software-engineer-see-post": {
    "board": "hn:whoishiring",
@@ -4556,7 +4573,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "HN post: Remote (Global",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "Founding Engineer (Security / AI / Distributed Systems) \u2014 St: Software Engineer (see post)",
    "url": "https://news.ycombinator.com/item?id=49934114",
@@ -4569,7 +4586,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "HN post: remote, worldwide",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "At Tether ( https://tether.io/ ) we're hiring! We envision a: Software Engineer (see post)",
    "url": "https://news.ycombinator.com/item?id=49934993",
@@ -4582,7 +4599,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "HN post: India",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "SingleStore: Software Engineer, AI Platform",
    "url": "https://news.ycombinator.com/item?id=49962002",
@@ -4595,7 +4612,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "HN post: Remote (Global",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "Comograph: Software Engineer (see post)",
    "url": "https://news.ycombinator.com/item?id=49976350",
@@ -4608,7 +4625,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "Bengaluru, Karnataka, India",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "Growth Intern - Gold",
    "url": "https://changejar.applytojob.com/apply/KiTgpzKzOk/Growth-Intern-Gold",
@@ -4621,7 +4638,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "Bengaluru, Karnataka, India",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "Growth Intern - Nek",
    "url": "https://changejar.applytojob.com/apply/fnAOMBtD2D/Growth-Intern-Nek",
@@ -4634,7 +4651,7 @@
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-10",
    "loc": "Bengaluru, Karnataka, India",
-   "status": "new",
+   "status": "skip",
    "tier": "",
    "title": "Graphic Design Intern",
    "url": "https://changejar.applytojob.com/apply/nyYpNjsxBs/Graphic-Design-Intern",
@@ -7739,22 +7756,9 @@
  },
  "last_changes": {
   "archived": [],
-  "expired": [
-   "IBM ISL | Job Requisition for Executive Referrals only",
-   "Apple | RF System Integration Engineer"
-  ],
+  "expired": [],
   "new": [
-   "jazzhr:changejar.applytojob.com:KiTgpzKzOk",
-   "jazzhr:changejar.applytojob.com:fnAOMBtD2D",
-   "jazzhr:changejar.applytojob.com:nyYpNjsxBs",
-   "hn:whoishiring:49924581-ai-harness-engineer",
-   "hn:whoishiring:49925489-backend-software-engineer",
-   "hn:whoishiring:49926618-software-engineer-see-post",
-   "hn:whoishiring:49928677-rust-systems-engineer-browser-security",
-   "hn:whoishiring:49934114-software-engineer-see-post",
-   "hn:whoishiring:49934993-software-engineer-see-post",
-   "hn:whoishiring:49962002-software-engineer-ai-platform",
-   "hn:whoishiring:49976350-software-engineer-see-post"
+   "ashby:composio:74cf1b48-86e9-4454-8c4e-cb2038ed0049"
   ]
  },
  "last_run": "2026-10-10"
