@@ -40,6 +40,7 @@ Notes:
 | Workday (Qualcomm, Walmart, EA, Nutanix) | `/wday/cxs/…/jobs` | 422 (blocked or site name differs) |
 | Uber | `POST https://www.uber.com/api/loadSearchJobsResults` | 404 |
 | Wellfound (Voxela, SWYM), LinkedIn, Blinkit, Nykaa, MathWorks | page fetch | 403 / login wall |
+| Enveritas job page (from HN post), Plivo `/careers/` | curl and WebFetch | Cloudflare 403 / 404; Enveritas requirements read from WebSearch snippets of mirrored listings |
 | Microsoft old search API | `https://gcsservices.careers.microsoft.com/search/api/v1/search?lc=India…` | Retired (non-JSON response) |
 | Eightfold `pcsx` (BNY, Nutanix, Amex) | `https://{x}.eightfold.ai/api/pcsx/search` | 404; these companies moved off Eightfold |
 | Kula (Cashfree) | `https://careers.kula.ai/api/v1/careers/cashfree/jobs` | 404 (board is an iframe at `careers.kula.ai/cashfree`) |
