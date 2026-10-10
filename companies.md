@@ -285,6 +285,28 @@
 - ByteDance: https://jobs.bytedance.com/en (user list; no public board found)
 - Capital One: https://www.capitalonecareers.com/ (user list; no public board found)
 
+## Discovered 2026-10-10 (site: searches on Ashby/Lever/Greenhouse + Himalayas listings)
+- AiPrise: https://jobs.ashbyhq.com/aiprise
+- Zimperium: https://jobs.lever.co/zimperium
+- Drivetrain: https://jobs.lever.co/drivetrain
+- H1: https://jobs.lever.co/h1
+- Spector.ai: https://jobs.ashbyhq.com/spector-ai
+- Articul8: https://jobs.ashbyhq.com/articul8
+- Bolna AI: https://jobs.ashbyhq.com/bolna
+- Broccoli AI: https://jobs.ashbyhq.com/broccoli
+- Genera: https://jobs.ashbyhq.com/genera
+- Supa Health: https://jobs.ashbyhq.com/supa
+- Revefi: https://jobs.lever.co/revefi
+- Bolster: https://jobs.lever.co/bolster
+- Warner Music Group: https://jobs.lever.co/wmg
+- GHX: https://boards.greenhouse.io/globalhealthcareexchangeinc
+- Addepar: https://boards.greenhouse.io/addepar1
+- Dialpad: https://boards.greenhouse.io/dialpad
+- Instawork: https://boards.greenhouse.io/instawork
+- EarnIn: https://boards.greenhouse.io/earnin
+- ConnectWise: https://boards.greenhouse.io/connectwise
+- Strata Information Group: https://boards.greenhouse.io/stratainformationgroup
+
 ## Excluded by user (2026-10-06, not fetched)
 
 - Canonical — https://job-boards.greenhouse.io/canonical

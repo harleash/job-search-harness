@@ -105,3 +105,4 @@ Notes:
 | 2026-10-10 | curl + grep of myjar.app/careers for ATS links | Jar uses JazzHR (`changejar.applytojob.com`) → new adapter (row 17) |
 | 2026-10-10 | Algolia HN API for the monthly "Who is hiring?" thread | New `hn` source (row 18): header-line role parsing, India/remote-worldwide location rule |
 | 2026-10-10 | Remote-job aggregator APIs (Himalayas, Remotive, RemoteOK) | Himalayas + Remotive added as sources (rows 19-20); RemoteOK rejected (US-heavy). Added `company_exclude` prefilter so aggregator jobs from Canonical/Barclays are dropped |
+| 2026-10-10 | WebSearch `site:jobs.ashbyhq.com` / `site:jobs.lever.co` / `site:job-boards.greenhouse.io` + city/"Software Engineer"; then probed each slug with the adapters and the prefilter | 20 boards added (AiPrise, Zimperium, Drivetrain, H1, Addepar, Dialpad, Instawork, …); Replit/Sentry/Notion new-grad roles are US-only |
