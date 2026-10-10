@@ -6,7 +6,7 @@ The user (Aniket) runs this manually from Claude CLI. There is no cron, no headl
 - `companies.md`: career page URLs, one per line as `- Name: url`. The user adds these.
 - `Aniket_Kolte.pdf`: resume.
 - `criteria.md`: the `prefilter` block (used by the script) plus the profile, tiers and preferences (used for Claude's judgment).
-- `jobs.py`: fetches public job APIs (Greenhouse, Lever, Ashby, Workday, Oracle Cloud HCM, SmartRecruiters, Workable, Eightfold, Darwinbox, MyNextHire, Radancy, Amazon, Atlassian, IBM), tracks state, renders the output. Run `python3 jobs.py` for usage. A full fetch takes about 5 minutes.
+- `jobs.py`: fetches public job APIs (Greenhouse, Lever, Ashby, Workday, Oracle Cloud HCM, SmartRecruiters, Workable, Eightfold, Darwinbox, MyNextHire, Radancy, Amazon, Atlassian, IBM, JazzHR, Hacker News "Who is hiring?"), tracks state, renders the output. Run `python3 jobs.py` for usage. A full fetch takes about 5 minutes.
 - `steps.md`: how a run works, step by step.
 - `apis.md`: append-only log of every API, endpoint, tool or technique used for fetching or detecting jobs. **Whenever anything new is used (new platform adapter, endpoint, WebFetch of a manual site, probing trick), append it there: to the relevant table and as a dated row in the Log.**
 - `jobs.json`: state. Never hand-edit job records when a `jobs.py set` will do.
@@ -19,7 +19,7 @@ Statuses: `new` (needs review), `active`, `skip`, `applied`, `interviewing`, `of
 1. `python3 jobs.py fetch`. It removes expired jobs, archives expired jobs the user applied to, and adds prefiltered new jobs as `new`. A board that errors keeps its jobs untouched.
 2. `python3 jobs.py review` (add `--all` for full descriptions, or read `.jobs_cache/<id>.txt`). Judge each `new` job against `criteria.md`:
    - Relevant: `python3 jobs.py set <id> status=active tier=Strong|Good|Stretch exp="..." salary="..." why="..."`
-     (`salary` = estimated total comp in LPA for ~1 yr experience in India, e.g. `"12–18"`; use the posting's figure if it states one.)
+     (`salary` = total comp in LPA for ~1 yr experience in India, e.g. `"12–18"`. Use the posting's figure if it states one; otherwise look it up with WebSearch on AmbitionBox / Glassdoor / Levels.fyi for that company + role (+ city) and put the source in the value, e.g. `"12–18 (AmbitionBox fresher ₹11.8L)"`. Never copy a crowdsourced company-wide band (e.g. systemcraft.in) without checking it: NETSCOUT was listed 18–30 but Glassdoor shows ₹5–10L.)
      Also set `referral="High|Medium|Low|Very high: <one-line reason>"`: how much a referral helps at that company (big tech / large MNC → High; mid-size → Medium; small startup where founders read applications → Low).
    - Not relevant: `python3 jobs.py set <id> status=skip`
    - IDs can be the numeric/uuid suffix only.
@@ -33,3 +33,6 @@ Statuses: `new` (needs review), `active`, `skip`, `applied`, `interviewing`, `of
 - "add <url>": detect the job platform, append to `companies.md` under the right name, then run the update flow.
 - "applied to X", "skip X", "interviewing at X": `set status=...` (`notes="..."` is optional).
 - Changing what counts as relevant: edit `criteria.md` (prefilter regexes or judgment rules).
+
+## Git
+After every change to the repo (fetch, review, set, edits to any file), commit everything with the current timestamp as the message: `git add -A && git commit -m "$(date '+%Y-%m-%d %H:%M:%S')"` (user, 2026-10-10).

@@ -24,6 +24,11 @@
 - Constructor: https://jobs.ashbyhq.com/constructor
 - Cloudbeds: https://boards.greenhouse.io/cloudbeds
 - Funded.club: https://boards.greenhouse.io/fundedclub
+- Composio: https://jobs.ashbyhq.com/composio
+- Glean: https://boards.greenhouse.io/gleanwork
+- Plivo: https://jobs.lever.co/plivo
+- Jar: https://changejar.applytojob.com/apply
+- Hacker News Who is hiring: https://news.ycombinator.com/submitted?id=whoishiring
 
 ## India product / big-tech list (role, CTC in LPA)
 

@@ -7,7 +7,7 @@ Two layers:
 ```prefilter
 max_years: 1.5
 title_include: engineer|developer|\bsde\b|software|backend|platform|infrastructure|graduate|\bintern\b
-title_exclude: sales|solutions|support|account|manager|director|head of|\bvp\b|principal|staff|lead|architect|senior|\bsr\.?\b|distinguished|designer|hardware|silicon|firmware|embedded|\bios\b|android|professional services|customer|field|recruit|\bhr\b|data scientist|forward deployed|intermediate|mid.level|\bii\b|\biii\b|\biv\b|engineer [234]\b|vice president|\bavp\b|\bsre\b|site reliability|reliability engineer
+title_exclude: sales|solutions|support|account|manager|director|head of|\bvp\b|principal|staff|lead|architect|senior|\bsr\.?\b|distinguished|designer|hardware|silicon|firmware|embedded|\bios\b|android|professional services|customer|field|recruit|\bhr\b|data scientist|forward deployed|intermediate|mid.level|\bii\b|\biii\b|\biv\b|engineer [234]\b|vice president|\bavp\b|\bsre\b|site reliability|reliability engineer|\btest|\bqa\b|quality (?:assurance|engineer)|\bsdet\b|in test\b|validation|verification
 location_include: india|bengal|bangalore|pune|mumbai|hyderabad|delhi|gurgaon|gurugram|noida|chennai|apac|asia|anywhere|worldwide|global|^remote$|^remote remote$
 ```
 
@@ -29,6 +29,7 @@ Only jobs open to **≤ 1–1.5 years** of experience. Skip anything asking 2+ y
 
 ## Preferences
 - Excluded companies (user, 2026-10-06): Barclays, Canonical. Their boards are under "Excluded by user" in companies.md and aren't fetched; never add their jobs.
+- No testing roles (user, 2026-10-09): QA, SDET, test/automation-test, quality, validation and verification titles are excluded by the title prefilter; also skip in review when the description is mainly testing.
 - No SRE / site-reliability roles (user, 2026-10-07); excluded by the title prefilter.
 - Minimum pay (user, 2026-10-06): skip roles whose estimated salary range starts below 15 LPA.
 - Prefer backend, distributed systems, platform, and AI-agent/MCP tooling roles.

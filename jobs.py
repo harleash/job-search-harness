@@ -92,6 +92,10 @@ def parse_companies():
             boards.append((name, "amazon", "amazon", url))
         elif "atlassian.com/company/careers" in url:
             boards.append((name, "atlassian", "atlassian", url))
+        elif g := re.search(r"([\w-]+\.applytojob\.com)", url):
+            boards.append((name, "jazzhr", g.group(1), url))
+        elif "news.ycombinator.com" in url and "whoishiring" in url:
+            boards.append((name, "hn", "whoishiring", url))
         else:
             boards.append((name, "manual", None, url))
     return boards
@@ -434,8 +438,11 @@ def fetch_apple():
             url = f"{base}/details/{r['positionId']}/{r.get('transformedPostingTitle', '')}"
 
             def desc(u=url, summary=r.get("jobSummary", "")):
-                page_html = re.sub(r"<script.*?</script>|<style.*?</style>", " ", get_html(u), flags=re.S)
-                return clean(summary) + " " + clean(page_html)
+                # detail page embeds the posting in the same hydration JSON (loaderData.jobDetails.jobsData)
+                dm = re.search(r'window\.__staticRouterHydrationData\s*=\s*JSON\.parse\("(.*?)"\);', get_html(u), re.S)
+                jd = json.loads(json.loads('"' + dm.group(1) + '"'))["loaderData"]["jobDetails"]["jobsData"] if dm else {}
+                return clean(" ".join(str(jd.get(k) or "") for k in (
+                    "description", "responsibilities", "minimumQualifications", "preferredQualifications")) or summary)
             yield dict(id=str(r["positionId"]), title=r.get("postingTitle", ""), loc=loc, url=url, **lazy(desc))
         seen += len(res)
         if not res or seen >= sr.get("totalRecords", 0):
@@ -448,6 +455,72 @@ def fetch_atlassian():
         yield dict(id=str(j["id"]), title=j["title"], loc="; ".join(j.get("locations") or []),
                    url=f"https://www.atlassian.com/company/careers/details/{j['id']}",
                    desc=clean(" ".join(j.get(k) or "" for k in ("overview", "responsibilities", "qualifications"))))
+
+
+def fetch_jazzhr(host):
+    # JazzHR boards ({sub}.applytojob.com/apply): server-rendered list; description in #job-description on the job page.
+    t = get_html(f"https://{host}/apply")
+    for m in re.finditer(r"<h3 class='list-group-item-heading'>\s*<a href=\"([^\"]+)\">(.*?)</a>\s*</h3>\s*"
+                         r"<ul[^>]*>(.*?)</ul>", t, re.S):
+        url, title, meta = m.groups()
+        lm = re.search(r"fa-map-marker'></i>(.*?)</li>", meta, re.S)
+
+        def desc(u=url):
+            dm = re.search(r'id="job-description">(.*?)<div id="job-application-form', get_html(u), re.S)
+            return clean(dm.group(1) if dm else "")
+        yield dict(id=url.split("/apply/")[1].split("/")[0], title=clean(title),
+                   loc=clean(lm.group(1)) if lm else "", url=url, **lazy(desc))
+
+
+HN_ROLE = re.compile(r"engineer|developer|\bsde\b|swe\b|programmer|\bintern\b|graduate", re.I)
+HN_REMOTE_OK = re.compile(r"remote[^.|\n]{0,60}(?:worldwide|anywhere|global|india|apac|asia)|"
+                          r"(?:worldwide|anywhere|global|india|apac)[^.|\n]{0,30}remote", re.I)
+
+
+def hn_roles(header):
+    # "Acme | Backend Engineer, Frontend Engineer | Remote" -> role names; comma pieces without a role noun
+    # ("Software Engineer, AI Platform") are glued back onto the previous role.
+    roles = []
+    for seg in header.split("|")[1:]:
+        if len(seg) > 120 or re.search(r"remote|onsite|on-site|full.time|hybrid|visa|\$|€|£|₹", seg, re.I):
+            continue
+        for piece in re.split(r",|;|\s/\s|\band\b|&", seg):
+            piece = piece.strip(" ()")
+            if not piece or re.search(r"https?://|www\.", piece):
+                continue
+            if HN_ROLE.search(piece) or not roles:
+                roles.append(piece)
+            else:
+                roles[-1] += ", " + piece
+    return [r for r in roles if HN_ROLE.search(r)]
+
+
+def fetch_hn():
+    # Latest "Ask HN: Who is hiring?" thread via the Algolia HN API; each top-level comment is one company's post.
+    # Roles come from the header line ("Company | Roles | Location | REMOTE"); each role that passes the title
+    # exclusions becomes a job. Kept only if India-onsite or remote open to India/worldwide/APAC.
+    cfg = parse_prefilter()
+    hits = get_json("https://hn.algolia.com/api/v1/search_by_date?tags=story,author_whoishiring&hitsPerPage=10")["hits"]
+    story = next(h for h in hits if h["title"].startswith("Ask HN: Who is hiring?"))
+    for c in get_json(f"https://hn.algolia.com/api/v1/items/{story['objectID']}").get("children", []):
+        raw = c.get("text") or ""
+        if not raw:
+            continue
+        header = clean(re.split(r"<p>", raw, 1)[0])
+        body = clean(raw)
+        if m := INDIA.search(header) or HN_REMOTE_OK.search(body):
+            loc = f"HN post: {m.group(0)}"
+        else:
+            continue
+        company = header.split("|")[0].strip()[:60]
+        seen = set()
+        for role in hn_roles(header) or (["Software Engineer (see post)"] if HN_ROLE.search(body[:400]) else []):
+            if cfg["title_exclude"].search(role) or role.lower() in seen:
+                continue
+            seen.add(role.lower())
+            yield dict(id=f"{c['id']}-{re.sub(r'[^a-z0-9]+', '-', role.lower()).strip('-')[:40]}",
+                       title=f"{company}: {role}"[:140], loc=loc,
+                       url=f"https://news.ycombinator.com/item?id={c['id']}", desc=body)
 
 
 def clean(s):
@@ -513,6 +586,10 @@ def fetch_board(board):
         yield from fetch_mynexthire(token)
     elif ats == "ibm":
         yield from fetch_ibm()
+    elif ats == "jazzhr":
+        yield from fetch_jazzhr(token)
+    elif ats == "hn":
+        yield from fetch_hn()
 
 
 def cmd_fetch():
@@ -715,7 +792,8 @@ def render(st=None):
            f"Last refreshed: {st.get('last_run') or TODAY}. Generated by `jobs.py` from `jobs.json`. "
            "Edit statuses with `python jobs.py set` (or ask Claude), not by hand.\n",
            "\n_Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India, estimated by Claude from "
-           "general market knowledge and the CTC figures in `companies.md`. Not from the postings; verify on "
+           "general market knowledge and the CTC figures in `companies.md` (older rows), or looked up on AmbitionBox / Glassdoor / "
+           "Levels.fyi (rows that name a source, from 2026-10-09). Not from the postings; verify on "
            "Glassdoor/AmbitionBox/Levels.fyi before negotiating._\n"]
 
     active = [j for j in jobs.values() if j["status"] in ACTIVE]
