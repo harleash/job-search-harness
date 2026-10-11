@@ -93,6 +93,10 @@ def parse_companies():
             boards.append((name, "amazon", "amazon", url))
         elif "atlassian.com/company/careers" in url:
             boards.append((name, "atlassian", "atlassian", url))
+        elif g := re.search(r"([\w-]+\.keka\.com)/careers", url):
+            boards.append((name, "keka", g.group(1), url))
+        elif g := re.search(r"([\w-]+)\.(?:recruiterbox\.com|hire\.trakstar\.com)", url):
+            boards.append((name, "trakstar", g.group(1), url))
         elif g := re.search(r"([\w-]+\.applytojob\.com)", url):
             boards.append((name, "jazzhr", g.group(1), url))
         elif "news.ycombinator.com" in url and "whoishiring" in url:
@@ -316,6 +320,11 @@ def fetch_amazon():
 
 def fetch_eightfold(token):
     host, domain = token.split("|")
+    try:
+        get_json(f"https://{host}/api/pcsx/search?domain={domain}&query=&location=India&start=0")
+    except urllib.error.HTTPError:  # older tenants only serve the v2 apply API
+        yield from fetch_eightfold_v2(host, domain)
+        return
     start = 0
     while start < MAX_POSTINGS:
         d = get_json(f"https://{host}/api/pcsx/search?domain={domain}&query=&location=India&start={start}")["data"]
@@ -329,6 +338,45 @@ def fetch_eightfold(token):
                        url=f"https://{host}{p.get('positionUrl') or '/careers/job/' + str(p['id'])}", **lazy(desc))
         start += len(posts)
         if not posts or start >= d.get("count", 0):
+            break
+
+
+def fetch_eightfold_v2(host, domain):
+    start = 0
+    while start < MAX_POSTINGS:
+        d = get_json(f"https://{host}/api/apply/v2/jobs?domain={domain}&location=India&start={start}&num=10")
+        posts = d.get("positions", [])
+        for p in posts:
+            def desc(pid=p["id"]):
+                time.sleep(1)
+                return clean(get_json(f"https://{host}/api/apply/v2/jobs/{pid}?domain={domain}").get("job_description"))
+            yield dict(id=str(p["id"]), title=p["name"], loc="; ".join(p.get("locations") or [p.get("location", "")]),
+                       url=p.get("canonicalPositionUrl") or f"https://{host}/careers/job/{p['id']}", **lazy(desc))
+        start += len(posts)
+        if not posts or start >= d.get("count", 0):
+            break
+
+
+def fetch_keka(host):
+    for j in get_json(f"https://{host}/careers/api/jobs/default/active"):
+        locs = [", ".join(x for x in (l.get("name"), l.get("city"), l.get("countryName")) if x)
+                for l in j.get("jobLocations") or []]
+        yield dict(id=str(j["id"]), title=j["title"], loc="; ".join(locs) or "India",
+                   url=f"https://{host}/careers/jobdetails/{j['id']}",
+                   desc=f"Experience: {j.get('experience', '')}. " + clean(j.get("description")))
+
+
+def fetch_trakstar(client):  # Trakstar Hire, formerly Recruiterbox
+    offset = 0
+    while offset < MAX_POSTINGS:
+        d = get_json(f"https://jsapi.recruiterbox.com/v1/openings?client_name={client}&limit=100&offset={offset}")
+        for o in d.get("objects", []):
+            l = o.get("location") or {}
+            loc = ", ".join(x for x in (l.get("city"), l.get("state"), l.get("country")) if x)
+            yield dict(id=o["id"], title=o["title"].strip(), loc=loc + (" (remote)" if o.get("allows_remote") else ""),
+                       url=o.get("hosted_url") or "", desc=clean(o.get("description")))
+        offset += 100
+        if offset >= d.get("meta", {}).get("total", 0):
             break
 
 
@@ -604,6 +652,10 @@ def fetch_board(board):
                        desc=clean(j.get("descriptionPlain") or j.get("descriptionHtml")))
     elif ats == "workday":
         yield from fetch_workday(token)
+    elif ats == "keka":
+        yield from fetch_keka(token)
+    elif ats == "trakstar":
+        yield from fetch_trakstar(token)
     elif ats == "oracle":
         yield from fetch_oracle(token)
     elif ats == "smartrecruiters":
