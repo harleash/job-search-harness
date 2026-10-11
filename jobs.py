@@ -17,6 +17,7 @@ import html
 import json
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -87,6 +88,8 @@ def parse_companies():
             boards.append((name, "jibe", g.group(1), url))
         elif "/search-jobs/" in url:
             boards.append((name, "radancy", url, url))
+        elif g := re.search(r"linkedin\.com/jobs/search/?\?(?:.*&)?f_C=(\d+)", url):
+            boards.append((name, "linkedin", g.group(1), url))
         elif "google.com/about/careers" in url:
             boards.append((name, "google", "google", url))
         elif "jobs.apple.com" in url:
@@ -367,6 +370,50 @@ def fetch_gem(slug):
         locs = locs or [(j.get("location") or {}).get("name", "")]
         yield dict(id=j["id"], title=j["title"].strip(), loc="; ".join(l for l in locs if l),
                    url=j["absolute_url"], desc=j.get("content_plain") or clean(j.get("content")))
+
+
+LINKEDIN_LOCK = threading.Lock()
+
+
+def linkedin_get(url):
+    # LinkedIn's guest endpoints throttle bursts: serialise requests across boards and back off on 429
+    for attempt in range(5):
+        with LINKEDIN_LOCK:
+            time.sleep(1.5)
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/124"})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    return r.read().decode("utf-8", "replace")
+            except urllib.error.HTTPError as e:
+                if e.code not in (429, 999) or attempt == 4:
+                    raise
+        time.sleep(10 * 2 ** attempt)
+
+
+def fetch_linkedin(company_id):
+    # Guest job search for one company in India (the guest API ignores level/function filters; the prefilter does that)
+    base = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+            f"?f_C={company_id}&location=India")
+    seen = set()
+    for start in range(0, 500, 25):
+        cards = re.split(r"<li>", linkedin_get(f"{base}&start={start}"))[1:]
+        for c in cards:
+            jid = re.search(r"urn:li:jobPosting:(\d+)", c)
+            t = re.search(r'base-search-card__title">\s*(.*?)\s*</h3>', c, re.S)
+            if not jid or not t or jid.group(1) in seen:
+                continue
+            seen.add(jid.group(1))
+            loc = re.search(r'job-search-card__location">\s*(.*?)\s*</span>', c, re.S)
+
+            def desc(jid=jid.group(1)):
+                h = linkedin_get(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{jid}")
+                crit = re.findall(r'description__job-criteria-text[^>]*>\s*(.*?)\s*</span>', h, re.S)
+                body = re.search(r'show-more-less-html__markup[^>]*>(.*?)</div>', h, re.S)
+                return ("Seniority: " + ", ".join(crit[:2]) + ". " if crit else "") + clean(body.group(1) if body else "")
+            yield dict(id=jid.group(1), title=html.unescape(t.group(1)), loc=html.unescape(loc.group(1)) if loc else "India",
+                       url=f"https://www.linkedin.com/jobs/view/{jid.group(1)}", **lazy(desc))
+        if len(cards) < 10:
+            break
 
 
 def fetch_google():
@@ -692,6 +739,8 @@ def fetch_board(board):
         yield from fetch_workday(token)
     elif ats == "gem":
         yield from fetch_gem(token)
+    elif ats == "linkedin":
+        yield from fetch_linkedin(token)
     elif ats == "google":
         yield from fetch_google()
     elif ats == "keka":
