@@ -16,9 +16,9 @@
    "url": "https://jobs.lever.co/acceldata"
   },
   "Acko": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://acko.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=13250135&location=India"
   },
   "Addepar": {
    "detail": "112 postings",
@@ -26,7 +26,7 @@
    "url": "https://boards.greenhouse.io/addepar1"
   },
   "Adobe": {
-   "detail": "64 postings",
+   "detail": "65 postings",
    "status": "ok",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
   },
@@ -46,7 +46,7 @@
    "url": "https://airasia.wd3.myworkdayjobs.com/careers"
   },
   "Airbnb": {
-   "detail": "160 postings",
+   "detail": "161 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/airbnb"
   },
@@ -56,14 +56,14 @@
    "url": "https://www.airoha.com/recruit/jobs"
   },
   "Akamai": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jobs.akamai.com/en/sites/CX_1/jobs"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=3925&location=India"
   },
   "AlphaGrep": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://alpha-grep.com"
+   "detail": "6 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2282504&location=India"
   },
   "Amagi Media Labs": {
    "detail": "13 postings",
@@ -71,29 +71,24 @@
    "url": "https://amagi.mynexthire.com/employer/jobs"
   },
   "Amazon": {
-   "detail": "406 postings",
+   "detail": "405 postings",
    "status": "ok",
    "url": "https://www.amazon.jobs/en"
   },
   "American Express": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.americanexpress.com/en-us/careers/career-areas/technology"
+   "detail": "61 postings",
+   "status": "ok",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
   },
   "Angel One": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://angelone.in/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=62215&location=India"
   },
   "Anthropic": {
    "detail": "645 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/anthropic"
-  },
-  "AppDynamics (Cisco)": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jobs.cisco.com/jobs/SearchJobs/appd"
   },
   "Apple": {
    "detail": "170 postings",
@@ -101,9 +96,9 @@
    "url": "https://jobs.apple.com/en-in/search?location=india-INDC"
   },
   "Arcesium": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.arcesium.com/go/All-Jobs/4687610"
+   "detail": "11 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=9498084&location=India"
   },
   "Arista Networks": {
    "detail": "25 postings",
@@ -131,24 +126,24 @@
    "url": "https://www.audifytech.com/Jobs"
   },
   "Autodesk": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://autodesk.com/careers"
+   "detail": "37 postings",
+   "status": "ok",
+   "url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
   },
   "BNY Mellon": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://bnymellon.eightfold.ai/careers?query=Technology"
+   "detail": "60 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=162750&location=India"
   },
   "BYJU'S": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://byjus.com/careers-at-byjus"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2395365&location=India"
   },
   "BharatPe": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://bharatpe.com/careers"
+   "detail": "4 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=14510217&location=India"
   },
   "BharatX": {
    "detail": "0 postings",
@@ -161,14 +156,14 @@
    "url": "https://careers.blackrock.com/search-jobs/India/45831/2/1269750/22/79/50/2"
   },
   "Blinkit": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://blinkit.com/careers/jobs"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=3497594&location=India"
   },
   "Bloomberg": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://bloomberg.com/careers"
+   "detail": "9 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2494&location=India"
   },
   "Bloomreach": {
    "detail": "72 postings",
@@ -186,9 +181,9 @@
    "url": "https://jobs.lever.co/bolster"
   },
   "Booking.com": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.booking.com"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=10198247&location=India"
   },
   "Bosch Global Software Technologies": {
    "detail": "588 postings",
@@ -211,9 +206,9 @@
    "url": "https://jobs.ashbyhq.com/buffer"
   },
   "ByteDance": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jobs.bytedance.com/en"
+   "detail": "6 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=6575553&location=India"
   },
   "CRED": {
    "detail": "8 postings",
@@ -226,9 +221,9 @@
    "url": "https://careers.smartrecruiters.com/canva"
   },
   "Capital One": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.capitalonecareers.com"
+   "detail": "26 postings",
+   "status": "ok",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One"
   },
   "Cash App (Block)": {
    "detail": "231 postings",
@@ -236,9 +231,9 @@
    "url": "https://boards.greenhouse.io/block"
   },
   "Cashfree": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.cashfree.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=13183020&location=India"
   },
   "Celigo": {
    "detail": "25 postings",
@@ -246,34 +241,39 @@
    "url": "https://boards.greenhouse.io/celigo"
   },
   "Chargebee": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jobs.chargebee.com"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2277385&location=India"
   },
   "Cisco": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jobs.cisco.com/jobs/SearchJobs"
+   "detail": "296 postings",
+   "status": "ok",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers"
   },
   "Citadel": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://citadel.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=163056&location=India"
+  },
+  "Citadel Securities": {
+   "detail": "3 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=15259345&location=India"
   },
   "Citi (CISPL)": {
-   "detail": "931 postings",
+   "detail": "933 postings",
    "status": "ok",
    "url": "https://citi.wd5.myworkdayjobs.com/2"
   },
   "ClearTax": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://cleartax.in/careers"
+   "detail": "1 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=75615949&location=India"
   },
   "CleverTap": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://clevertap.com/careers"
+   "detail": "7 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=6611801&location=India"
   },
   "Cloudbeds": {
    "detail": "31 postings",
@@ -296,9 +296,9 @@
    "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers"
   },
   "CoinDCX": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://coindcx.com/careers"
+   "detail": "20 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=28154426&location=India"
   },
   "Coinbase": {
    "detail": "222 postings",
@@ -341,9 +341,9 @@
    "url": "https://boards.greenhouse.io/coupang"
   },
   "Cradlepoint": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://cradlepoint.com/about-us/careers"
+   "detail": "91 postings",
+   "status": "ok",
+   "url": "https://jobs.ericsson.com/careers?domain=ericsson.com"
   },
   "CrowdStrike": {
    "detail": "34 postings",
@@ -351,14 +351,14 @@
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"
   },
   "Cure.fit": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.cult.fit/careers"
+   "detail": "8 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=13188703&location=India"
   },
   "DE Shaw & Co": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.deshaw.com/careers"
+   "detail": "50 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2408262&location=India"
   },
   "Databricks": {
    "detail": "892 postings",
@@ -381,9 +381,9 @@
    "url": "https://boards.greenhouse.io/digitalocean98"
   },
   "Disney+ Hotstar": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://hotstar.com/careers"
+   "detail": "9 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=105490663&location=India"
   },
   "Docker": {
    "detail": "62 postings",
@@ -396,9 +396,9 @@
    "url": "https://job-boards.greenhouse.io/doordashindia"
   },
   "Dream11": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://dream11.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=264559&location=India"
   },
   "Drivetrain": {
    "detail": "33 postings",
@@ -411,9 +411,9 @@
    "url": "https://boards.greenhouse.io/druva"
   },
   "Dynatrace": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.dynatrace.com"
+   "detail": "3 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=125999&location=India"
   },
   "EarnIn": {
    "detail": "19 postings",
@@ -426,9 +426,9 @@
    "url": "https://boards.greenhouse.io/elastic"
   },
   "Electronic Arts": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.ea.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=1449&location=India"
   },
   "Emergent": {
    "detail": "45 postings",
@@ -436,9 +436,9 @@
    "url": "https://job-boards.greenhouse.io/emergentlabsinc"
   },
   "Enphase Energy": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://enphase.com/en-in/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=491089&location=India"
   },
   "Expedia Group": {
    "detail": "20 postings",
@@ -451,9 +451,9 @@
    "url": "https://boards.greenhouse.io/faire"
   },
   "Fastenal": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.fastenal.com/jobs"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=111836107&location=India"
   },
   "Fi Money": {
    "detail": "2 postings",
@@ -461,9 +461,9 @@
    "url": "https://jobs.lever.co/epifi"
   },
   "Fidelity Investments": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://fidelity.com/careers"
+   "detail": "9 postings",
+   "status": "ok",
+   "url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers"
   },
   "Figma": {
    "detail": "150 postings",
@@ -471,14 +471,14 @@
    "url": "https://boards.greenhouse.io/figma"
   },
   "Flipkart": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://flipkartcareers.com"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=321062&location=India"
   },
   "Fortinet": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://fortinet.com/careers"
+   "detail": "20 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=6460&location=India"
   },
   "Freshworks": {
    "detail": "34 postings",
@@ -501,14 +501,14 @@
    "url": "https://jobs.ashbyhq.com/gainsight"
   },
   "Games24x7": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://games24x7.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=640119&location=India"
   },
   "Gameskraft": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://gameskraft.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=14522920&location=India"
   },
   "Genera": {
    "detail": "4 postings",
@@ -526,19 +526,19 @@
    "url": "https://boards.greenhouse.io/gleanwork"
   },
   "Goldman Sachs": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.goldmansachs.com/careers"
+   "detail": "30 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=1382&location=India"
   },
   "Google": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.google.com/about/careers"
+   "detail": "25 postings",
+   "status": "ok",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/?location=India&target_level=EARLY"
   },
   "Graviton Research": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://gravitontrading.com"
+   "detail": "8 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=9329182&location=India"
   },
   "Groww": {
    "detail": "9 postings",
@@ -571,14 +571,14 @@
    "url": "https://boards.greenhouse.io/harnessinc"
   },
   "HashiCorp": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://hashicorp.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2830763&location=India"
   },
-  "Hasura": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://hasura.io/careers"
+  "Hasura (PromptQL)": {
+   "detail": "5 postings",
+   "status": "ok",
+   "url": "https://jobs.gem.com/promptql"
   },
   "Hevo Data": {
    "detail": "52 postings",
@@ -596,19 +596,19 @@
    "url": "https://boards.greenhouse.io/highradius"
   },
   "Himalayas (remote, India, entry-level)": {
-   "detail": "116 postings",
+   "detail": "119 postings",
    "status": "ok",
    "url": "https://himalayas.app/jobs/countries/india"
   },
   "HubSpot": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://hubspot.com/careers"
+   "detail": "1 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=68529&location=India"
   },
   "Hudson River Trading": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://hudsonrivertrading.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=730004&location=India"
   },
   "HyperVerge": {
    "detail": "0 postings",
@@ -621,9 +621,9 @@
    "url": "https://www.ibm.com/careers/search"
   },
   "INDmoney": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://indmoney.com/careers"
+   "detail": "5 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=14406593&location=India"
   },
   "InMobi": {
    "detail": "72 postings",
@@ -631,9 +631,9 @@
    "url": "https://boards.greenhouse.io/inmobi"
   },
   "Innovaccer": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://innovaccer.com/careers"
+   "detail": "20 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2414538&location=India"
   },
   "Instawork": {
    "detail": "59 postings",
@@ -641,9 +641,9 @@
    "url": "https://boards.greenhouse.io/instawork"
   },
   "Intel": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://intel.com/careers"
+   "detail": "59 postings",
+   "status": "ok",
+   "url": "https://intel.wd1.myworkdayjobs.com/External"
   },
   "Intuit": {
    "detail": "31 postings",
@@ -651,7 +651,7 @@
    "url": "https://jobs.intuit.com/search-jobs/India/27595/2/1269750/22/79/50/2"
   },
   "JFrog": {
-   "detail": "67 postings",
+   "detail": "65 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/jfrog"
   },
@@ -661,9 +661,9 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001"
   },
   "JUSPAY": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://juspay.in/careers"
+   "detail": "9 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=3590874&location=India"
   },
   "Jane Street": {
    "detail": "231 postings",
@@ -676,14 +676,14 @@
    "url": "https://changejar.applytojob.com/apply"
   },
   "Jio": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.jio.com"
+   "detail": "35 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=10173825&location=India"
   },
   "Jubilant FoodWorks": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jubilantcareer.jubl.com"
+   "detail": "3 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=566952&location=India"
   },
   "JumpCloud": {
    "detail": "33 postings",
@@ -696,9 +696,9 @@
    "url": "https://apply.workable.com/junglee-games"
   },
   "Jupiter": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jupiter.money/careers"
+   "detail": "5 postings",
+   "status": "ok",
+   "url": "https://jupiter.keka.com/careers"
   },
   "Kaleyra": {
    "detail": "0 postings",
@@ -706,29 +706,29 @@
    "url": "https://apply.workable.com/kaleyra"
   },
   "Komprise": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.linkedin.com/company/komprise"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=6407291&location=India"
   },
   "Kotak Mahindra Bank": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://kotak.com/careers"
+   "detail": "160 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=5632&location=India"
   },
   "Kutumb": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://kutumbapp.com/careers"
+   "detail": "6 postings",
+   "status": "ok",
+   "url": "https://primetrace.keka.com/careers"
   },
   "LetsTransport": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://hire.auzmor.com/letstransport/careers"
+   "detail": "9 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=6472988&location=India"
   },
   "LinkedIn": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.linkedin.com/jobs/linkedin-jobs-worldwide?f_C=2587638%2C39939%2C9202023%2C1337"
+   "detail": "20 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=1337&location=India"
   },
   "LogicGate": {
    "detail": "16 postings",
@@ -736,44 +736,44 @@
    "url": "https://boards.greenhouse.io/logicgate"
   },
   "MSCI": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://msci.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=6387&location=India"
   },
   "MakeMyTrip": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.makemytrip.com/prod/jobs"
+   "detail": "21 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=35113&location=India"
   },
   "Marvell": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://marvell.com/careers"
+   "detail": "24 postings",
+   "status": "ok",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers"
   },
   "Mastercard": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://mastercard.com/careers"
+   "detail": "244 postings",
+   "status": "ok",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
   },
   "MathWorks India": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.mathworks.com/company/jobs/opportunities.html"
+   "detail": "16 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=1194036&location=India"
   },
   "MaxLinear": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.maxlinear.com/company/careers"
+   "detail": "12 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=47129&location=India"
   },
   "Media.net": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.media.net"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=862672&location=India"
   },
   "MediaTek": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://mediatek.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=17763&location=India"
   },
   "Meesho": {
    "detail": "59 postings",
@@ -781,9 +781,9 @@
    "url": "https://jobs.lever.co/meesho"
   },
   "Meta": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://metacareers.com"
+   "detail": "17 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=10667&location=India"
   },
   "Micron": {
    "detail": "299 postings",
@@ -796,9 +796,9 @@
    "url": "https://apply.careers.microsoft.com/careers?domain=microsoft.com"
   },
   "Millennium": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://mlp.com/careers"
+   "detail": "32 postings",
+   "status": "ok",
+   "url": "https://mlp.eightfold.ai/careers?domain=mlp.com"
   },
   "Mindtickle": {
    "detail": "20 postings",
@@ -811,12 +811,12 @@
    "url": "https://jobs.lever.co/MissionWired"
   },
   "MoEngage": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://moengage.com/careers"
+   "detail": "3 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=4800048&location=India"
   },
   "MongoDB": {
-   "detail": "392 postings",
+   "detail": "391 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/mongodb"
   },
@@ -831,24 +831,24 @@
    "url": "https://netscout.wd108.myworkdayjobs.com/Careers"
   },
   "NK Securities": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://nksecurities.com"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=28820226&location=India"
   },
   "Nation with NaMo": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://gilp.nationwithnamo.com/#openings"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=13746142&location=India"
   },
   "Navi": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://navi.com/careers"
+   "detail": "14 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=40662386&location=India"
   },
   "Netflix": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jobs.netflix.com"
+   "detail": "8 postings",
+   "status": "ok",
+   "url": "https://explore.jobs.netflix.net/careers?domain=netflix.com"
   },
   "Netomi": {
    "detail": "23 postings",
@@ -861,9 +861,9 @@
    "url": "https://boards.greenhouse.io/newrelic"
   },
   "Nomura": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://nomura.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=4440&location=India"
   },
   "Notion": {
    "detail": "132 postings",
@@ -871,19 +871,19 @@
    "url": "https://jobs.ashbyhq.com/notion"
   },
   "Nutanix": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.nutanix.com/en"
+   "detail": "20 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=735085&location=India"
   },
   "Nvidia": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://nvidia.com/careers"
+   "detail": "241 postings",
+   "status": "ok",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
   },
   "Nykaa": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.nykaafashion.com/lp/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=3545422&location=India"
   },
   "Observe.AI": {
    "detail": "10 postings",
@@ -891,9 +891,9 @@
    "url": "https://boards.greenhouse.io/observeai"
   },
   "OfBusiness": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.ofbusiness.com"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=10485930&location=India"
   },
   "Okta": {
    "detail": "378 postings",
@@ -901,9 +901,9 @@
    "url": "https://boards.greenhouse.io/okta"
   },
   "Ola": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://olacabs.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=101205678&location=India"
   },
   "OpenAI": {
    "detail": "815 postings",
@@ -911,12 +911,12 @@
    "url": "https://jobs.ashbyhq.com/openai"
   },
   "Optiver": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://optiver.com/careers"
+   "detail": "4 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=13216&location=India"
   },
   "Oracle": {
-   "detail": "2329 postings",
+   "detail": "2324 postings",
    "status": "ok",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001"
   },
@@ -936,9 +936,9 @@
    "url": "https://paypal.eightfold.ai/careers?domain=paypal.com"
   },
   "PayU": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://corporate.payu.com/job-board"
+   "detail": "20 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2046824&location=India"
   },
   "Paytm": {
    "detail": "180 postings",
@@ -946,14 +946,14 @@
    "url": "https://jobs.lever.co/paytm"
   },
   "PhonePe": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://phonepe.com/careers"
+   "detail": "40 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=10479149&location=India"
   },
   "Pine Labs": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://pinelabs.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=554421&location=India"
   },
   "Plivo": {
    "detail": "0 postings",
@@ -961,9 +961,9 @@
    "url": "https://jobs.lever.co/plivo"
   },
   "Pocketpills": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://pocketpills.bamboohr.com/careers"
+   "detail": "2 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=18386725&location=India"
   },
   "Porter": {
    "detail": "26 postings",
@@ -976,14 +976,14 @@
    "url": "https://postman.wd108.myworkdayjobs.com/careers"
   },
   "Providence": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.providence.in/careers.html"
+   "detail": "40 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=68518009&location=India"
   },
   "Publicis Sapient": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.publicissapient.com/job-search?&country=India"
+   "detail": "30 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=10801655&location=India"
   },
   "Pure Storage (Everpure)": {
    "detail": "360 postings",
@@ -991,9 +991,9 @@
    "url": "https://job-boards.greenhouse.io/purestorage"
   },
   "Quadeye": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://quadeye.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=10167707&location=India"
   },
   "Qualcomm": {
    "detail": "580 postings",
@@ -1006,9 +1006,9 @@
    "url": "https://qualys.wd5.myworkdayjobs.com/Careers"
   },
   "Rapido": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://rapido.bike/careers"
+   "detail": "4 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=10449749&location=India"
   },
   "Razorpay": {
    "detail": "26 postings",
@@ -1026,9 +1026,9 @@
    "url": "https://jobs.lever.co/revefi"
   },
   "Rippling": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://rippling.com/careers"
+   "detail": "40 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=17988315&location=India"
   },
   "Rubrik": {
    "detail": "132 postings",
@@ -1041,14 +1041,14 @@
    "url": "https://jobs.lever.co/safe"
   },
   "SAP Labs": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jobs.sap.com"
+   "detail": "20 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=1115&location=India"
   },
   "SWYM": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://wellfound.com/company/swym/jobs"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=3116089&location=India"
   },
   "Sabre": {
    "detail": "42 postings",
@@ -1076,29 +1076,29 @@
    "url": "https://boards.greenhouse.io/scaleai"
   },
   "Schlumberger (SLB)": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.slb.com/job-listing"
+   "detail": "32 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=1468&location=India"
   },
   "ServiceNow": {
-   "detail": "74 postings",
+   "detail": "73 postings",
    "status": "ok",
    "url": "https://careers.smartrecruiters.com/servicenow"
   },
   "Setu": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://setu.co/careers"
+   "detail": "6 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=14601155&location=India"
   },
   "ShareChat": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://sharechat.com/careers"
+   "detail": "8 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=6605974&location=India"
   },
   "Siemens EDA": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://jobs.sw.siemens.com"
+   "detail": "3 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=71273635&location=India"
   },
   "SigNoz": {
    "detail": "13 postings",
@@ -1156,19 +1156,19 @@
    "url": "https://sprinklr.wd1.myworkdayjobs.com/careers"
   },
   "Sprinto": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://sprinto.com/careers"
+   "detail": "19 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=31215334&location=India"
   },
   "SquadStack": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.squadstack.com/careers"
+   "detail": "5 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=3714258&location=India"
   },
   "Squarepoint": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://squarepoint-capital.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=9218046&location=India"
   },
   "Steradian Semiconductors (Renesas)": {
    "detail": "109 postings",
@@ -1181,7 +1181,7 @@
    "url": "https://boards.greenhouse.io/stratainformationgroup"
   },
   "Stripe": {
-   "detail": "729 postings",
+   "detail": "728 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/stripe"
   },
@@ -1191,9 +1191,9 @@
    "url": "https://jobs.ashbyhq.com/supa"
   },
   "Susquehanna (SIG)": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://sig.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=214840&location=India"
   },
   "Swiggy": {
    "detail": "173 postings",
@@ -1201,9 +1201,9 @@
    "url": "https://careers.smartrecruiters.com/swiggy"
   },
   "Target": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://india.target.com/careers"
+   "detail": "59 postings",
+   "status": "ok",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers"
   },
   "Tekion": {
    "detail": "98 postings",
@@ -1216,9 +1216,9 @@
    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX"
   },
   "ThoughtSpot": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://thoughtspot.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2647843&location=India"
   },
   "Tower Research": {
    "detail": "94 postings",
@@ -1226,9 +1226,9 @@
    "url": "https://boards.greenhouse.io/towerresearchcapital"
   },
   "Trellix": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://trellix.com/careers"
+   "detail": "6 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=80443373&location=India"
   },
   "Twilio": {
    "detail": "144 postings",
@@ -1236,19 +1236,19 @@
    "url": "https://boards.greenhouse.io/twilio"
   },
   "Two Sigma": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://twosigma.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=27915&location=India"
   },
   "UBS": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://ubs.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=1214&location=India"
   },
   "Uber": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.uber.com/in/en/careers/list"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=1815218&location=India"
   },
   "Udaan": {
    "detail": "21 postings",
@@ -1266,9 +1266,9 @@
    "url": "https://boards.greenhouse.io/upstart"
   },
   "Upstox": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://upstox.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=15091079&location=India"
   },
   "Upwork": {
    "detail": "9 postings",
@@ -1276,9 +1276,9 @@
    "url": "https://boards.greenhouse.io/upwork"
   },
   "Urban Company": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://urbancompany.com/careers"
+   "detail": "30 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=31274049&location=India"
   },
   "UserGems": {
    "detail": "5 postings",
@@ -1306,9 +1306,9 @@
    "url": "https://boards.greenhouse.io/vercel"
   },
   "Visa": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.visa.co.in/en_in/jobs"
+   "detail": "40 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2190&location=India"
   },
   "Voxela": {
    "detail": "read by Claude",
@@ -1316,9 +1316,9 @@
    "url": "https://wellfound.com/company/voxela/jobs"
   },
   "Walmart Global Tech India": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.walmart.com/results?q=&page=1&jobCareerArea=0000015e-b97d-d143-af5e-bd7da8ca0000"
+   "detail": "91 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=9390173&location=India"
   },
   "Warner Music Group": {
    "detail": "32 postings",
@@ -1326,9 +1326,9 @@
    "url": "https://jobs.lever.co/wmg"
   },
   "Wayfair": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://wayfair.com/careers"
+   "detail": "7 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=19857&location=India"
   },
   "Wells Fargo": {
    "detail": "66 postings",
@@ -1341,14 +1341,14 @@
    "url": "https://careers.smartrecruiters.com/westerndigital"
   },
   "Whatfix": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://whatfix.com/careers"
+   "detail": "29 postings",
+   "status": "ok",
+   "url": "https://whatfix101.recruiterbox.com"
   },
   "Wingify": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://wingify.com/careers"
+   "detail": "24 postings",
+   "status": "ok",
+   "url": "https://wingify.keka.com/careers"
   },
   "Workera": {
    "detail": "0 postings",
@@ -1361,9 +1361,9 @@
    "url": "https://boards.greenhouse.io/worldquant"
   },
   "Yellow.ai": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://yellow.ai/careers"
+   "detail": "2 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=3882691&location=India"
   },
   "YipitData": {
    "detail": "52 postings",
@@ -1371,14 +1371,14 @@
    "url": "https://job-boards.greenhouse.io/yipitdata"
   },
   "Zepto": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://zeptonow.com/careers"
+   "detail": "10 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=76108196&location=India"
   },
   "Zerodha": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://zerodha.com/careers"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=2160857&location=India"
   },
   "Zeta": {
    "detail": "24 postings",
@@ -1391,9 +1391,9 @@
    "url": "https://jobs.lever.co/zimperium"
   },
   "Zoom": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://careers.zoom.us"
+   "detail": "7 postings",
+   "status": "ok",
+   "url": "https://zoom.wd5.myworkdayjobs.com/Zoom"
   },
   "Zscaler": {
    "detail": "378 postings",
@@ -1411,9 +1411,9 @@
    "url": "https://jobs.ashbyhq.com/hims-and-hers"
   },
   "smallcase": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://smallcase.com/careers"
+   "detail": "4 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=10045202&location=India"
   }
  },
  "jobs": {
@@ -2705,6 +2705,19 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556911730",
    "why": ""
   },
+  "eightfold:apply.careers.microsoft.com|microsoft.com:1970393556917520": {
+   "board": "eightfold:apply.careers.microsoft.com|microsoft.com",
+   "company": "Microsoft India",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "India, Multiple Locations, Multiple Locations",
+   "status": "skip",
+   "tier": "",
+   "title": "Data Science INTERN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917520",
+   "why": ""
+  },
   "eightfold:apply.careers.microsoft.com|microsoft.com:1970393556978214": {
    "board": "eightfold:apply.careers.microsoft.com|microsoft.com",
    "company": "Microsoft India",
@@ -3202,6 +3215,58 @@
    "url": "https://careers.qualcomm.com/careers/job/446721413787",
    "why": ""
   },
+  "eightfold:jobs.ericsson.com|ericsson.com:563121774558565": {
+   "board": "eightfold:jobs.ericsson.com|ericsson.com",
+   "company": "Cradlepoint",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Noida,Uttar Pradesh,India",
+   "status": "skip",
+   "tier": "",
+   "title": "Engineer- IMS",
+   "url": "https://jobs.ericsson.com/careers/job/563121774558565",
+   "why": ""
+  },
+  "eightfold:jobs.ericsson.com|ericsson.com:563121774933254": {
+   "board": "eightfold:jobs.ericsson.com|ericsson.com",
+   "company": "Cradlepoint",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Noida,Uttar Pradesh,India",
+   "status": "skip",
+   "tier": "",
+   "title": "Packet core Engineer",
+   "url": "https://jobs.ericsson.com/careers/job/563121774933254",
+   "why": ""
+  },
+  "eightfold:jobs.ericsson.com|ericsson.com:563121775266438": {
+   "board": "eightfold:jobs.ericsson.com|ericsson.com",
+   "company": "Cradlepoint",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Noida,Uttar Pradesh,India; New Delhi,Delhi,India; Bangalore,Karnataka,India; Gurgaon,Haryana,India",
+   "status": "skip",
+   "tier": "",
+   "title": "SMAX Engineer",
+   "url": "https://jobs.ericsson.com/careers/job/563121775266438",
+   "why": ""
+  },
+  "eightfold:jobs.ericsson.com|ericsson.com:563121777298290": {
+   "board": "eightfold:jobs.ericsson.com|ericsson.com",
+   "company": "Cradlepoint",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Noida,Uttar Pradesh,India",
+   "status": "skip",
+   "tier": "",
+   "title": "Automated Operations Engineer Ran",
+   "url": "https://jobs.ericsson.com/careers/job/563121777298290",
+   "why": ""
+  },
   "eightfold:micron.eightfold.ai|micron.com:40106651": {
    "board": "eightfold:micron.eightfold.ai|micron.com",
    "company": "Micron",
@@ -3523,6 +3588,120 @@
    "title": "ASIC Design Engineer, DMTS/SMTS/MTS",
    "url": "https://micron.eightfold.ai/careers/job/44796566",
    "why": ""
+  },
+  "eightfold:mlp.eightfold.ai|mlp.com:755955794650": {
+   "board": "eightfold:mlp.eightfold.ai|mlp.com",
+   "company": "Millennium",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Threat Detection Engineer",
+   "url": "https://mlp.eightfold.ai/careers/job/755955794650",
+   "why": ""
+  },
+  "eightfold:mlp.eightfold.ai|mlp.com:755958471770": {
+   "board": "eightfold:mlp.eightfold.ai|mlp.com",
+   "company": "Millennium",
+   "exp": "not stated (Tier 1 CS degree asked)",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, Karnataka, India",
+   "referral": "High: hedge fund, referral strongly helps getting a screen",
+   "salary": "50\u201365 (LeetCode 2024 Millennium Bangalore SE: fresher \u20b950L base + \u20b915L bonus)",
+   "status": "active",
+   "tier": "Good",
+   "title": "Quantitative Developer - Python",
+   "url": "https://mlp.eightfold.ai/careers/job/755958471770",
+   "why": "Python FastAPI microservices + SQL + AWS for the risk platform; FastAPI matches Provena"
+  },
+  "eightfold:mlp.eightfold.ai|mlp.com:755958887553": {
+   "board": "eightfold:mlp.eightfold.ai|mlp.com",
+   "company": "Millennium",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Infra Developer",
+   "url": "https://mlp.eightfold.ai/careers/job/755958887553",
+   "why": ""
+  },
+  "google:google:105109659337007814": {
+   "board": "google:google",
+   "company": "Google",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad, Telangana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Cloud AI Engineer (English) [Early]",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/105109659337007814-cloud-ai-engineer-english",
+   "why": ""
+  },
+  "google:google:122710813273137862": {
+   "board": "google:google",
+   "company": "Google",
+   "exp": "1 year (Google Early level)",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "referral": "Very high: Google India gets huge SWE volume; a referral is the main way past resume screening",
+   "salary": "30\u201345 (LeetCode Google L3 Bangalore offers \u20b930\u201343L TC; no Levels.fyi India L3 page found)",
+   "status": "active",
+   "tier": "Strong",
+   "title": "Software Engineer, Search [Early]",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/122710813273137862-software-engineer-search",
+   "why": "Search backend at Google Early level; min qual 1 yr dev + any of Java/Python/C++; DSA-heavy loop suits your CP"
+  },
+  "google:google:138674961899233990": {
+   "board": "google:google",
+   "company": "Google",
+   "exp": "1 year (Google Early level; SWE II = L3 entry)",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad, Telangana, India",
+   "referral": "Very high: Google India gets huge SWE volume; a referral is the main way past resume screening",
+   "salary": "30\u201345 (LeetCode Google L3 Bangalore offers \u20b930\u201343L TC)",
+   "status": "active",
+   "tier": "Good",
+   "title": "Software Engineer II, Corp Eng [Early]",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/138674961899233990-software-engineer-ii-corp-eng",
+   "why": "Corp Eng (internal platforms) SWE at entry level, Hyderabad"
+  },
+  "google:google:83262703669256902": {
+   "board": "google:google",
+   "company": "Google",
+   "exp": "1 year (Google Early level; SWE II = L3 entry)",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad, Telangana, India",
+   "referral": "Very high: Google India gets huge SWE volume; a referral is the main way past resume screening",
+   "salary": "30\u201345 (LeetCode Google L3 Bangalore offers \u20b930\u201343L TC)",
+   "status": "active",
+   "tier": "Good",
+   "title": "Software Engineer II, AI/ML [Early]",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/83262703669256902-software-engineer-ii-aiml",
+   "why": "AI/ML SWE at entry level; asks experience in an ML area such as AI platforms: lead with Provena (MCP memory layer)"
+  },
+  "google:google:96710280632771270": {
+   "board": "google:google",
+   "company": "Google",
+   "exp": "1 year (Google Early level; SWE II = L3 entry)",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "referral": "Very high: Google India gets huge SWE volume; a referral is the main way past resume screening",
+   "salary": "30\u201345 (LeetCode Google L3 Bangalore offers \u20b930\u201343L TC)",
+   "status": "active",
+   "tier": "Strong",
+   "title": "Software Engineer II, Infrastructure [Early]",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/96710280632771270-software-engineer-ii-infrastructure",
+   "why": "Infrastructure/distributed systems at Google; asks 1 yr dev + 1 yr DSA + 1 yr large-scale infra (Kafka/K8s internship + Finarkein count)"
   },
   "greenhouse:abnormalsecurity:7741028003": {
    "board": "greenhouse:abnormalsecurity",
@@ -4714,6 +4893,19 @@
    "url": "https://himalayas.app/companies/black-coffee-robotics/jobs/robotics-engineering-intern",
    "why": ""
   },
+  "himalayas:india-entry:cloudcops-gmbh:junior-devops-cloud-engineer": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "remote (worldwide)",
+   "status": "skip",
+   "tier": "",
+   "title": "CloudCops GmbH: Junior DevOps / Cloud Engineer",
+   "url": "https://himalayas.app/companies/cloudcops-gmbh/jobs/junior-devops-cloud-engineer",
+   "why": ""
+  },
   "himalayas:india-entry:cloudcops:junior-devops-cloud-engineer": {
    "board": "himalayas:india-entry",
    "company": "Himalayas (remote, India, entry-level)",
@@ -4857,6 +5049,19 @@
    "tier": "",
    "title": "KPMG Australia: Run  - Automation Anywhere RPA Developer - Associate Consultant-MFT - KGS CH",
    "url": "https://himalayas.app/companies/kpmg-australia/jobs/run-automation-anywhere-rpa-developer-associate-consultant-mft-kgs-ch",
+   "why": ""
+  },
+  "himalayas:india-entry:kpmg-india:run-automation-anywhere-rpa-developer-associate-consultant-mft-kgs-ch": {
+   "board": "himalayas:india-entry",
+   "company": "Himalayas (remote, India, entry-level)",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "remote (India)",
+   "status": "skip",
+   "tier": "",
+   "title": "KPMG India: Run  - Automation Anywhere RPA Developer - Associate Consultant-MFT - KGS CH",
+   "url": "https://himalayas.app/companies/kpmg-india/jobs/run-automation-anywhere-rpa-developer-associate-consultant-mft-kgs-ch",
    "why": ""
   },
   "himalayas:india-entry:mactores:cloud-engineer-intern-8260293304": {
@@ -5514,6 +5719,19 @@
    "url": "https://global-external-amd.icims.com/jobs/93026/login",
    "why": ""
   },
+  "keka:wingify.keka.com:144029": {
+   "board": "keka:wingify.keka.com",
+   "company": "Wingify",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Remote, Delhi, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Product Marketing Intern",
+   "url": "https://wingify.keka.com/careers/jobdetails/144029",
+   "why": ""
+  },
   "lever:drivetrain:6a56a48c-32e0-43ee-ac4b-b6638c83f81f": {
    "board": "lever:drivetrain",
    "company": "Drivetrain",
@@ -5780,6 +5998,454 @@
    "tier": "",
    "title": "AI Software Engineer (DevOps) - Bangalore, India",
    "url": "https://jobs.lever.co/zimperium/5b35759a-d445-4fcb-b255-d719330af055",
+   "why": ""
+  },
+  "linkedin:10173825:4473326875": {
+   "board": "linkedin:10173825",
+   "company": "Jio",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Navi Mumbai, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Graduate Engineering Trainee",
+   "url": "https://www.linkedin.com/jobs/view/4473326875",
+   "why": ""
+  },
+  "linkedin:10667:4474440358": {
+   "board": "linkedin:10667",
+   "company": "Meta",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "ASIC Engineer Intern, Design",
+   "url": "https://www.linkedin.com/jobs/view/4474440358",
+   "why": ""
+  },
+  "linkedin:125999:4449003246": {
+   "board": "linkedin:125999",
+   "company": "Dynatrace",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Mainframe Observability & Diagnostics Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4449003246",
+   "why": ""
+  },
+  "linkedin:13216:4430881551": {
+   "board": "linkedin:13216",
+   "company": "Optiver",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Mumbai, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Data Center Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4430881551",
+   "why": ""
+  },
+  "linkedin:1449:4473609138": {
+   "board": "linkedin:1449",
+   "company": "Electronic Arts",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad, Telangana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "AI Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4473609138",
+   "why": ""
+  },
+  "linkedin:1449:4474036582": {
+   "board": "linkedin:1449",
+   "company": "Electronic Arts",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad, Telangana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "AI Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4474036582",
+   "why": ""
+  },
+  "linkedin:1449:4474047135": {
+   "board": "linkedin:1449",
+   "company": "Electronic Arts",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad, Telangana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "AI Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4474047135",
+   "why": ""
+  },
+  "linkedin:1449:4474082034": {
+   "board": "linkedin:1449",
+   "company": "Electronic Arts",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad, Telangana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Project Management Intern",
+   "url": "https://www.linkedin.com/jobs/view/4474082034",
+   "why": ""
+  },
+  "linkedin:1449:4474486090": {
+   "board": "linkedin:1449",
+   "company": "Electronic Arts",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad, Telangana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Game Design Intern",
+   "url": "https://www.linkedin.com/jobs/view/4474486090",
+   "why": ""
+  },
+  "linkedin:1468:4390950634": {
+   "board": "linkedin:1468",
+   "company": "Schlumberger (SLB)",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Pune Division, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Performance Live Engineer - Measurements",
+   "url": "https://www.linkedin.com/jobs/view/4390950634",
+   "why": ""
+  },
+  "linkedin:1468:4415242108": {
+   "board": "linkedin:1468",
+   "company": "Schlumberger (SLB)",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurgaon, Haryana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Marketing and Strategy Intern",
+   "url": "https://www.linkedin.com/jobs/view/4415242108",
+   "why": ""
+  },
+  "linkedin:1468:4473601005": {
+   "board": "linkedin:1468",
+   "company": "Schlumberger (SLB)",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Navi Mumbai, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Artificial Lift Application Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4473601005",
+   "why": ""
+  },
+  "linkedin:15259345:4281719806": {
+   "board": "linkedin:15259345",
+   "company": "Citadel Securities",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurugram, Haryana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "C++ Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4281719806",
+   "why": ""
+  },
+  "linkedin:15259345:4281727051": {
+   "board": "linkedin:15259345",
+   "company": "Citadel Securities",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Mumbai, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "C++ Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4281727051",
+   "why": ""
+  },
+  "linkedin:15259345:4283568381": {
+   "board": "linkedin:15259345",
+   "company": "Citadel Securities",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Greater Bengaluru Area",
+   "status": "skip",
+   "tier": "",
+   "title": "C++ Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4283568381",
+   "why": ""
+  },
+  "linkedin:17763:4405143806": {
+   "board": "linkedin:17763",
+   "company": "MediaTek",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Functional Modeling Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4405143806",
+   "why": ""
+  },
+  "linkedin:2282504:4460984617": {
+   "board": "linkedin:2282504",
+   "company": "AlphaGrep",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Intern Hiring 2027",
+   "url": "https://www.linkedin.com/jobs/view/4460984617",
+   "why": ""
+  },
+  "linkedin:28820226:4381422944": {
+   "board": "linkedin:28820226",
+   "company": "NK Securities",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurugram, Haryana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Trade Operations Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4381422944",
+   "why": ""
+  },
+  "linkedin:28820226:4386392319": {
+   "board": "linkedin:28820226",
+   "company": "NK Securities",
+   "exp": "1\u20135 years typical",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurugram, Haryana, India",
+   "referral": "Medium: small HFT firm; strong CP profile matters more than referral",
+   "salary": "45\u201370 (LeetCode 2021 NK fresher dev offer; no AmbitionBox/Glassdoor data)",
+   "status": "active",
+   "tier": "Good",
+   "title": "AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4386392319",
+   "why": "Production AI systems at an HFT firm; Provena shows shipped AI infra"
+  },
+  "linkedin:28820226:4413469083": {
+   "board": "linkedin:28820226",
+   "company": "NK Securities",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurugram, Haryana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Low Latency FPGA Developer",
+   "url": "https://www.linkedin.com/jobs/view/4413469083",
+   "why": ""
+  },
+  "linkedin:28820226:4460351595": {
+   "board": "linkedin:28820226",
+   "company": "NK Securities",
+   "exp": "0\u20133 years",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurugram, Haryana, India",
+   "referral": "Medium: small HFT firm; strong CP profile matters more than referral",
+   "salary": "45\u201370 (LeetCode 2021 NK fresher C++ dev: \u20b946L base + \u20b918L fixed bonus; no AmbitionBox/Glassdoor data)",
+   "status": "active",
+   "tier": "Strong",
+   "title": "Software Developer",
+   "url": "https://www.linkedin.com/jobs/view/4460351595",
+   "why": "HFT systems developer, C/C++ + DSA + Linux/TCP; 0\u20133 yrs; your ICPC/Codeforces Expert profile is what these firms screen for"
+  },
+  "linkedin:28820226:4473797277": {
+   "board": "linkedin:28820226",
+   "company": "NK Securities",
+   "exp": "1\u20133 years",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurugram, Haryana, India",
+   "referral": "Medium: small HFT firm",
+   "salary": "unverified; NK pays well above market (LeetCode 2021 fresher offer \u20b972L+)",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4473797277",
+   "why": "Python data pipelines + data-quality checks for trading research; more data-engineering than backend"
+  },
+  "linkedin:31215334:4453206586": {
+   "board": "linkedin:31215334",
+   "company": "Sprinto",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Talent Acquisition Intern",
+   "url": "https://www.linkedin.com/jobs/view/4453206586",
+   "why": ""
+  },
+  "linkedin:31215334:4463238485": {
+   "board": "linkedin:31215334",
+   "company": "Sprinto",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "MRE Intern",
+   "url": "https://www.linkedin.com/jobs/view/4463238485",
+   "why": ""
+  },
+  "linkedin:31215334:4474250490": {
+   "board": "linkedin:31215334",
+   "company": "Sprinto",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "AI Implementation Intern",
+   "url": "https://www.linkedin.com/jobs/view/4474250490",
+   "why": ""
+  },
+  "linkedin:31274049:4475428244": {
+   "board": "linkedin:31274049",
+   "company": "Urban Company",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurugram, Haryana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Talent Acquisition Intern",
+   "url": "https://www.linkedin.com/jobs/view/4475428244",
+   "why": ""
+  },
+  "linkedin:31274049:4475794425": {
+   "board": "linkedin:31274049",
+   "company": "Urban Company",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurugram, Haryana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Intern- Creative Operation",
+   "url": "https://www.linkedin.com/jobs/view/4475794425",
+   "why": ""
+  },
+  "linkedin:3590874:4465414466": {
+   "board": "linkedin:3590874",
+   "company": "JUSPAY",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Mumbai, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Product Solution Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4465414466",
+   "why": ""
+  },
+  "linkedin:4800048:4467848234": {
+   "board": "linkedin:4800048",
+   "company": "MoEngage",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "IT Security Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4467848234",
+   "why": ""
+  },
+  "linkedin:6575553:4474558190": {
+   "board": "linkedin:6575553",
+   "company": "ByteDance",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurgaon, Haryana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Data Analyst Project Intern (Training & Quality) - 2026 Start (BS/MS)",
+   "url": "https://www.linkedin.com/jobs/view/4474558190",
+   "why": ""
+  },
+  "linkedin:6575553:4477895308": {
+   "board": "linkedin:6575553",
+   "company": "ByteDance",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Gurgaon, Haryana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Data Analyst Project Intern (Training & Quality) - 2026 Start (BS/MS)",
+   "url": "https://www.linkedin.com/jobs/view/4477895308",
+   "why": ""
+  },
+  "linkedin:6611801:4420130167": {
+   "board": "linkedin:6611801",
+   "company": "CleverTap",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Mumbai, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4420130167",
+   "why": ""
+  },
+  "linkedin:71273635:4474988180": {
+   "board": "linkedin:71273635",
+   "company": "Siemens EDA",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Noida, Uttar Pradesh, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Product Engineer \u2013 AI-Driven Analog Chip Design",
+   "url": "https://www.linkedin.com/jobs/view/4474988180",
+   "why": ""
+  },
+  "linkedin:9390173:4473665442": {
+   "board": "linkedin:9390173",
+   "company": "Walmart Global Tech India",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "(IND) Grad Intern - No Work Experience",
+   "url": "https://www.linkedin.com/jobs/view/4473665442",
    "why": ""
   },
   "manual:ons_jobs_results_122710813273137862-software-engineer-search": {
@@ -6935,6 +7601,19 @@
    "url": "https://jobs.smartrecruiters.com/swiggy/6000000001476174",
    "why": ""
   },
+  "workday:autodesk.wd1.myworkdayjobs.com|autodesk|Ext:26WD100819-2": {
+   "board": "workday:autodesk.wd1.myworkdayjobs.com|autodesk|Ext",
+   "company": "Autodesk",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bengaluru, IND",
+   "status": "skip",
+   "tier": "",
+   "title": "Application Security Engineer",
+   "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Bengaluru-IND/Application-Security-Engineer_26WD100819-2",
+   "why": ""
+  },
   "workday:barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays:JR-0000034273-1": {
    "board": "workday:barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays",
    "company": "Barclays",
@@ -8023,6 +8702,196 @@
    "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/Memory-Design-Engineer_R027064",
    "why": ""
   },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2018168": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "2 Locations; India",
+   "status": "skip",
+   "tier": "",
+   "title": "Consulting Engineer (Wireless)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Pune-India/Consulting-Engineer_2018168",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2018479": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Technical Projects Systems Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Technical-Projects-Systems-Engineer_2018479",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2019627-1": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2019627-1",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2019628-1": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "not stated (professional SE experience)",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "referral": "High: large MNC; referrals get a recruiter screen",
+   "salary": "15\u201320 (Levels.fyi Cisco Bengaluru entry Grade 4 \u20b918L TC)",
+   "status": "active",
+   "tier": "Good",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2019628-1",
+   "why": "Cloud Security full-stack: microservices, Kafka, Docker/K8s, AWS/GCP: matches Finarkein + internship stack"
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2019631-1": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2019631-1",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2020675": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Technical Projects Systems Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Technical-Projects-Systems-Engineer_2020675",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2022199-1": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "BS + 1\u20133 years",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "referral": "High: large MNC; referrals get a recruiter screen",
+   "salary": "15\u201320 (Levels.fyi Cisco Bengaluru entry Grade 4 \u20b918L TC)",
+   "status": "active",
+   "tier": "Good",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2022199-1",
+   "why": "Full-stack feature/system engineering for Cisco Wireless cloud-managed platforms; minimum 1 yr matches"
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2023118": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Software Engineer: Python, Automation, Networking | 7+ Yrs | BLR",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer--Python--Automation--Networking---7--Yrs---BLR_2023118",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2023803": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Software Engineer - Python , Networking Protocols - 4 to 8 years",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---Python---Networking-Protocols---4-to-8-years_2023803",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2024095": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "2 Locations; India",
+   "status": "skip",
+   "tier": "",
+   "title": "Software Consulting Engineer | 8+ years exp, Python, Cloud technologies and Ai",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Consulting-Engineer_2024095",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2025032-1": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "1\u20132 years",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "referral": "High: large MNC; referrals get a recruiter screen",
+   "salary": "15\u201320 (Levels.fyi Cisco Bengaluru entry Grade 4 \u20b918L TC; LeetCode ~1.5-yr offers \u20b915\u201317L)",
+   "status": "active",
+   "tier": "Strong",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025032-1",
+   "why": "PaaS team running Kafka, API gateways (Mule/Mashery) and middleware: direct match for your Kafka/Spring backend work"
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2025245-1": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Software Engineer | GO Programming, Cloud-Native, PPPOE/IPOE, Microservices, DHCPV4/DHCPV6 | 8-14 Years",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---GO-Programming--Cloud-Native--PPPOE-IPOE--Microservices--DHCPV4-DHCPV6---8-14-Years_2025245-1",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2025487-1": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Security Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Security-Engineer_2025487-1",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2028048-1": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "BS 0\u20132 years",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Bangalore, India",
+   "referral": "High: large MNC; referrals get a recruiter screen",
+   "salary": "15\u201320 (Levels.fyi Cisco Bengaluru entry Grade 4 \u20b918L TC)",
+   "status": "active",
+   "tier": "Strong",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2028048-1",
+   "why": "Early-career infra software role building internet-scale networking software; explicitly open to 0 years"
+  },
   "workday:citi.wd5.myworkdayjobs.com|citi|2:25845547": {
    "board": "workday:citi.wd5.myworkdayjobs.com|citi|2",
    "company": "Citi (CISPL)",
@@ -8389,6 +9258,125 @@
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Platform-Engineer---Storage-Product-Platform-Development_1214828-2",
    "why": ""
   },
+  "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0283055-1": {
+   "board": "workday:intel.wd1.myworkdayjobs.com|intel|External",
+   "company": "Intel",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "India, Bangalore",
+   "status": "skip",
+   "tier": "",
+   "title": "Analog Circuit Design Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Analog-Circuit-Design-Engineer_JR0283055-1",
+   "why": ""
+  },
+  "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0287256": {
+   "board": "workday:intel.wd1.myworkdayjobs.com|intel|External",
+   "company": "Intel",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "India, Bangalore",
+   "status": "skip",
+   "tier": "",
+   "title": "Software Enabling and Optimization Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Software-Enabling-and-Optimization-Engineer_JR0287256",
+   "why": ""
+  },
+  "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0287292": {
+   "board": "workday:intel.wd1.myworkdayjobs.com|intel|External",
+   "company": "Intel",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "India, Bangalore",
+   "status": "skip",
+   "tier": "",
+   "title": "AI Platform and Agentic Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Platform-and-Agentic-Engineer_JR0287292",
+   "why": ""
+  },
+  "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604253": {
+   "board": "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers",
+   "company": "Marvell",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad",
+   "status": "skip",
+   "tier": "",
+   "title": "Research Intern, Physical AI and GPU (PhD)",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253",
+   "why": ""
+  },
+  "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604255": {
+   "board": "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers",
+   "company": "Marvell",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad",
+   "status": "skip",
+   "tier": "",
+   "title": "Research Intern (PhD), AI-Scale Protocols & Simulation",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255",
+   "why": ""
+  },
+  "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604256": {
+   "board": "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers",
+   "company": "Marvell",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad",
+   "status": "skip",
+   "tier": "",
+   "title": "Research Intern (PhD), Storage Systems for AI",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256",
+   "why": ""
+  },
+  "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604257": {
+   "board": "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers",
+   "company": "Marvell",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Hyderabad",
+   "status": "skip",
+   "tier": "",
+   "title": "Research Intern (PhD), Autonomous Infrastructure and Telemetry",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257",
+   "why": ""
+  },
+  "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604311": {
+   "board": "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers",
+   "company": "Marvell",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "2 Locations; India",
+   "status": "skip",
+   "tier": "",
+   "title": "Infrastructure and Email Security Engineer",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Bangalore/Infrastructure-and-Email-Security-Engineer_2604311",
+   "why": ""
+  },
+  "workday:mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers:R-279646": {
+   "board": "workday:mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers",
+   "company": "Mastercard",
+   "exp": "not stated (production AI apps)",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Pune, India",
+   "referral": "High: large MNC; referrals get a recruiter screen",
+   "salary": "16\u201320 (Levels.fyi Mastercard Pune L9 entry \u20b917.1L; LeetCode L9 offer \u20b916.3L)",
+   "status": "active",
+   "tier": "Good",
+   "title": "AI Engineer",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/AI-Engineer_R-279646",
+   "why": "Pune (your city): LLM/agentic/RAG apps + APIs on Azure/AWS; Provena is a direct talking point"
+  },
   "workday:netscout.wd108.myworkdayjobs.com|netscout|Careers:00635": {
    "board": "workday:netscout.wd108.myworkdayjobs.com|netscout|Careers",
    "company": "NETSCOUT",
@@ -8404,6 +9392,32 @@
    "title": "Software Developer",
    "url": "https://netscout.wd108.myworkdayjobs.com/Careers/job/On-site--Pune-India/Software-Developer_R26_00635",
    "why": "NETSCOUT software developer; Pune (onsite)"
+  },
+  "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite:JR2024423": {
+   "board": "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
+   "company": "Nvidia",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "India, Bengaluru",
+   "status": "skip",
+   "tier": "",
+   "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423",
+   "why": ""
+  },
+  "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite:JR2025033": {
+   "board": "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
+   "company": "Nvidia",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "India, Bengaluru",
+   "status": "skip",
+   "tier": "",
+   "title": "ASIC CAD Engineer, Clocks Methodology",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/ASIC-CAD-Engineer--Clocks-Methodology_JR2025033",
+   "why": ""
   },
   "workday:paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers:JR-015141": {
    "board": "workday:paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers",
@@ -8504,15 +9518,103 @@
    "title": "Software Engineering MTS (DevOps Engineer)",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS--DevOps-Engineer-_JR362707",
    "why": ""
+  },
+  "workday:target.wd5.myworkdayjobs.com|target|targetcareers:R0000449073": {
+   "board": "workday:target.wd5.myworkdayjobs.com|target|targetcareers",
+   "company": "Target",
+   "exp": "",
+   "first_seen": "2026-10-11",
+   "last_seen": "2026-10-11",
+   "loc": "Tower 02, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+   "status": "skip",
+   "tier": "",
+   "title": "Industrial Engineer",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Industrial-Engineer_R0000449073",
+   "why": ""
   }
  },
  "last_changes": {
   "archived": [],
-  "expired": [
-   "Himalayas (remote, India, entry-level) | Sarvify: Intern - MERN stack",
-   "Microsoft India | Data Science INTERN"
-  ],
-  "new": []
+  "expired": [],
+  "new": [
+   "himalayas:india-entry:cloudcops-gmbh:junior-devops-cloud-engineer",
+   "himalayas:india-entry:kpmg-india:run-automation-anywhere-rpa-developer-associate-consultant-mft-kgs-ch",
+   "eightfold:apply.careers.microsoft.com|microsoft.com:1970393556917520",
+   "google:google:83262703669256902",
+   "google:google:96710280632771270",
+   "google:google:122710813273137862",
+   "google:google:138674961899233990",
+   "google:google:105109659337007814",
+   "linkedin:1449:4474036582",
+   "linkedin:1449:4473609138",
+   "linkedin:1449:4474047135",
+   "linkedin:1449:4474082034",
+   "linkedin:1449:4474486090",
+   "linkedin:3590874:4465414466",
+   "linkedin:9390173:4473665442",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2028048-1",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2025487-1",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2019627-1",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2019631-1",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2019628-1",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2025032-1",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2025245-1",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2024095",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2023803",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2023118",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2022199-1",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2020675",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2018479",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2018168",
+   "linkedin:1468:4390950634",
+   "linkedin:1468:4473601005",
+   "linkedin:1468:4415242108",
+   "linkedin:71273635:4474988180",
+   "linkedin:10173825:4473326875",
+   "eightfold:jobs.ericsson.com|ericsson.com:563121775266438",
+   "eightfold:jobs.ericsson.com|ericsson.com:563121777298290",
+   "eightfold:jobs.ericsson.com|ericsson.com:563121774933254",
+   "eightfold:jobs.ericsson.com|ericsson.com:563121774558565",
+   "linkedin:15259345:4281719806",
+   "linkedin:15259345:4281727051",
+   "linkedin:15259345:4283568381",
+   "linkedin:13216:4430881551",
+   "eightfold:mlp.eightfold.ai|mlp.com:755958887553",
+   "eightfold:mlp.eightfold.ai|mlp.com:755958471770",
+   "eightfold:mlp.eightfold.ai|mlp.com:755955794650",
+   "linkedin:28820226:4460351595",
+   "linkedin:28820226:4386392319",
+   "linkedin:28820226:4381422944",
+   "linkedin:28820226:4413469083",
+   "linkedin:28820226:4473797277",
+   "linkedin:2282504:4460984617",
+   "linkedin:10667:4474440358",
+   "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite:JR2025033",
+   "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite:JR2024423",
+   "workday:autodesk.wd1.myworkdayjobs.com|autodesk|Ext:26WD100819-2",
+   "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604257",
+   "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604256",
+   "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604255",
+   "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604253",
+   "workday:marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers:2604311",
+   "keka:wingify.keka.com:144029",
+   "linkedin:125999:4449003246",
+   "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0287256",
+   "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0283055-1",
+   "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0287292",
+   "linkedin:31274049:4475794425",
+   "linkedin:31274049:4475428244",
+   "workday:target.wd5.myworkdayjobs.com|target|targetcareers:R0000449073",
+   "linkedin:17763:4405143806",
+   "linkedin:4800048:4467848234",
+   "linkedin:6611801:4420130167",
+   "linkedin:31215334:4474250490",
+   "linkedin:31215334:4453206586",
+   "linkedin:31215334:4463238485",
+   "workday:mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers:R-279646",
+   "linkedin:6575553:4477895308",
+   "linkedin:6575553:4474558190"
+  ]
  },
  "last_run": "2026-10-11"
 }
