@@ -269,7 +269,7 @@
 - Angel One: https://www.linkedin.com/jobs/search?f_C=62215&location=India (SDE-1 18–34; careers page https://angelone.in/careers)
 - INDmoney: https://www.linkedin.com/jobs/search?f_C=14406593&location=India (SDE-1 18–34; careers page https://indmoney.com/careers)
 - Acko: https://www.linkedin.com/jobs/search?f_C=13250135&location=India (SDE-1 18–34; careers page https://acko.com/careers)
-- Soroco: https://soroco.com/careers (SDE-1 20–34)
+- Soroco: https://soroco.zohorecruit.com/jobs/Careers (SDE-1 20–34)
 - UBS: https://www.linkedin.com/jobs/search?f_C=1214&location=India (SDE-1 18–32; careers page https://ubs.com/careers)
 - Pine Labs: https://www.linkedin.com/jobs/search?f_C=554421&location=India (SDE-1 18–32; careers page https://pinelabs.com/careers)
 - MSCI: https://www.linkedin.com/jobs/search?f_C=6387&location=India (SDE-1 18–32; careers page https://msci.com/careers)

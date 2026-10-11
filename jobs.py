@@ -98,6 +98,8 @@ def parse_companies():
             boards.append((name, "amazon", "amazon", url))
         elif "atlassian.com/company/careers" in url:
             boards.append((name, "atlassian", "atlassian", url))
+        elif g := re.search(r"([\w-]+\.zohorecruit\.(?:com|in))", url):
+            boards.append((name, "zoho", g.group(1), url))
         elif g := re.search(r"jobs\.gem\.com/([\w-]+)", url):
             boards.append((name, "gem", g.group(1), url))
         elif g := re.search(r"([\w-]+\.keka\.com)/careers", url):
@@ -362,6 +364,16 @@ def fetch_eightfold_v2(host, domain):
         start += len(posts)
         if not posts or start >= d.get("count", 0):
             break
+
+
+def fetch_zoho(host):
+    # Zoho Recruit career site: the job list is a JSON array in a hidden <input id="jobs">
+    m = re.search(r'<input type="hidden" value="(\[[^"]*)" id="jobs"', get_html(f"https://{host}/jobs/Careers"))
+    for j in json.loads(html.unescape(m.group(1))) if m else []:
+        loc = ", ".join(x for x in (j.get("City"), j.get("State"), j.get("Country")) if x)
+        slug = re.sub(r"[^A-Za-z0-9]+", "-", j["Posting_Title"]).strip("-")
+        yield dict(id=j["id"], title=j["Posting_Title"], loc=loc + (" (remote)" if j.get("Remote_Job") else ""),
+                   url=f"https://{host}/jobs/Careers/{j['id']}/{slug}", desc=clean(j.get("Job_Description")))
 
 
 def fetch_gem(slug):
@@ -737,6 +749,8 @@ def fetch_board(board):
                        desc=clean(j.get("descriptionPlain") or j.get("descriptionHtml")))
     elif ats == "workday":
         yield from fetch_workday(token)
+    elif ats == "zoho":
+        yield from fetch_zoho(token)
     elif ats == "gem":
         yield from fetch_gem(token)
     elif ats == "linkedin":
