@@ -87,12 +87,16 @@ def parse_companies():
             boards.append((name, "jibe", g.group(1), url))
         elif "/search-jobs/" in url:
             boards.append((name, "radancy", url, url))
+        elif "google.com/about/careers" in url:
+            boards.append((name, "google", "google", url))
         elif "jobs.apple.com" in url:
             boards.append((name, "apple", "apple", url))
         elif "amazon.jobs" in url:
             boards.append((name, "amazon", "amazon", url))
         elif "atlassian.com/company/careers" in url:
             boards.append((name, "atlassian", "atlassian", url))
+        elif g := re.search(r"jobs\.gem\.com/([\w-]+)", url):
+            boards.append((name, "gem", g.group(1), url))
         elif g := re.search(r"([\w-]+\.keka\.com)/careers", url):
             boards.append((name, "keka", g.group(1), url))
         elif g := re.search(r"([\w-]+)\.(?:recruiterbox\.com|hire\.trakstar\.com)", url):
@@ -354,6 +358,40 @@ def fetch_eightfold_v2(host, domain):
                        url=p.get("canonicalPositionUrl") or f"https://{host}/careers/job/{p['id']}", **lazy(desc))
         start += len(posts)
         if not posts or start >= d.get("count", 0):
+            break
+
+
+def fetch_gem(slug):
+    for j in get_json(f"https://api.gem.com/job_board/v0/{slug}/job_posts/"):
+        locs = [(o.get("location") or {}).get("name") or o.get("name", "") for o in j.get("offices") or []]
+        locs = locs or [(j.get("location") or {}).get("name", "")]
+        yield dict(id=j["id"], title=j["title"].strip(), loc="; ".join(l for l in locs if l),
+                   url=j["absolute_url"], desc=j.get("content_plain") or clean(j.get("content")))
+
+
+def fetch_google():
+    # Google's results page is server-rendered; target_level=EARLY is Google's own early-career level.
+    # Titles get an " [Early]" tag so criteria.md can let Google's entry-level "Software Engineer II" through.
+    base = "https://www.google.com/about/careers/applications/jobs/results/"
+    seen = set()
+    for page in range(1, 30):
+        h = get_html(f"{base}?location=India&target_level=EARLY&page={page}")
+        cards = re.split(r"<li\s+[^>]*ssk='", h)[1:]
+        new = 0
+        for c in cards:
+            m = re.search(r"jsdata=\"Aiqs8c;(\d+);", c)
+            t = re.search(r"<h3[^>]*>(.*?)</h3>", c)
+            if not m or not t or m.group(1) in seen:
+                continue
+            seen.add(m.group(1))
+            new += 1
+            loc = "; ".join(dict.fromkeys(re.findall(r"place</i><span[^>]*>(.*?)</span>", c)))
+            q = re.search(r"<h4>Minimum qualifications</h4>(.*?)</ul>", c, re.S)
+            href = re.search(r'href="(jobs/results/[^"?]+)', c)
+            yield dict(id=m.group(1), title=html.unescape(t.group(1)) + " [Early]", loc=loc or "India",
+                       url="https://www.google.com/about/careers/applications/" + (href.group(1) if href else f"jobs/results/{m.group(1)}"),
+                       desc="Minimum qualifications: " + clean(q.group(1) if q else ""))
+        if not new:
             break
 
 
@@ -652,6 +690,10 @@ def fetch_board(board):
                        desc=clean(j.get("descriptionPlain") or j.get("descriptionHtml")))
     elif ats == "workday":
         yield from fetch_workday(token)
+    elif ats == "gem":
+        yield from fetch_gem(token)
+    elif ats == "google":
+        yield from fetch_google()
     elif ats == "keka":
         yield from fetch_keka(token)
     elif ats == "trakstar":
