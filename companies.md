@@ -8,7 +8,7 @@
 - Contra: https://jobs.ashbyhq.com/contra
 - Docker: https://jobs.ashbyhq.com/docker
 - LogicGate: https://boards.greenhouse.io/logicgate
-- Sorcero: https://boards.greenhouse.io/sorcero
+- Sorcero: https://www.linkedin.com/jobs/search?f_C=27143444&location=India (Greenhouse board 404 since 2026-10-11)
 - Confluent: https://jobs.ashbyhq.com/confluent
 - Upstart: https://boards.greenhouse.io/upstart
 - Abnormal Security: https://boards.greenhouse.io/abnormalsecurity
@@ -109,14 +109,13 @@
 - Nation with NaMo: https://www.linkedin.com/jobs/search?f_C=13746142&location=India (19; careers page https://gilp.nationwithnamo.com/#openings)
 - PayU: https://www.linkedin.com/jobs/search?f_C=2046824&location=India (19; careers page https://corporate.payu.com/job-board/)
 - Cloudera: https://cloudera.wd5.myworkdayjobs.com/External_Career (18.99)
-- Airoha Technology: https://www.airoha.com/recruit/jobs (18.8)
+- Airoha Technology: https://www.linkedin.com/jobs/search?f_C=110830&location=India (18.8; careers page https://www.airoha.com/recruit/jobs)
 - Oracle: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001 (18.2)
-- Audify Tech: https://www.audifytech.com/Jobs (18)
 - Citi (CISPL): https://citi.wd5.myworkdayjobs.com/2 (18)
 - Jubilant FoodWorks: https://www.linkedin.com/jobs/search?f_C=566952&location=India (18; careers page https://jubilantcareer.jubl.com/)
 - MakeMyTrip: https://www.linkedin.com/jobs/search?f_C=35113&location=India (18; careers page https://careers.makemytrip.com/prod/jobs)
 - MathWorks India: https://www.linkedin.com/jobs/search?f_C=1194036&location=India (18; careers page https://www.mathworks.com/company/jobs/opportunities.html)
-- Voxela: https://wellfound.com/company/voxela/jobs (18)
+- Voxela: https://www.linkedin.com/jobs/search?f_C=82295043&location=India (18; careers page https://wellfound.com/company/voxela/jobs, Wellfound blocks scripts)
 - American Express: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1 (17.78)
 - Hewlett Packard Enterprise: https://hpe.wd5.myworkdayjobs.com/Jobsathpe (17.5)
 - Jio: https://www.linkedin.com/jobs/search?f_C=10173825&location=India (SDE, 17.5; careers page https://careers.jio.com/)
@@ -215,14 +214,14 @@
 
 - Citadel: https://www.linkedin.com/jobs/search?f_C=163056&location=India (SDE-1 55–90; careers page https://citadel.com/careers)
 - Citadel Securities: https://www.linkedin.com/jobs/search?f_C=15259345&location=India (same list as Citadel)
-- Hudson River Trading: https://www.linkedin.com/jobs/search?f_C=730004&location=India (SDE-1 50–85; careers page https://hudsonrivertrading.com/careers)
+- Hudson River Trading: https://boards.greenhouse.io/wehrtyou (SDE-1 50–85; found 2026-10-13, has Mumbai roles)
 - Two Sigma: https://www.linkedin.com/jobs/search?f_C=27915&location=India (SDE-1 45–75; careers page https://twosigma.com/careers)
 - Optiver: https://www.linkedin.com/jobs/search?f_C=13216&location=India (SDE-1 40–70; careers page https://optiver.com/careers)
 - Millennium: https://mlp.eightfold.ai/careers?domain=mlp.com (SDE-1 40–65)
 - Susquehanna (SIG): https://www.linkedin.com/jobs/search?f_C=214840&location=India (SDE-1 40–68; careers page https://sig.com/careers)
 - Netflix: https://explore.jobs.netflix.net/careers?domain=netflix.com (SDE-1 40–60)
 - Graviton Research: https://www.linkedin.com/jobs/search?f_C=9329182&location=India (SDE-1 35–60; careers page https://gravitontrading.com)
-- Squarepoint: https://www.linkedin.com/jobs/search?f_C=9218046&location=India (SDE-1 38–62; careers page https://squarepoint-capital.com/careers)
+- Squarepoint: https://boards.greenhouse.io/squarepointcapital (SDE-1 38–62; found 2026-10-13, has Bangalore roles)
 - Quadeye: https://www.linkedin.com/jobs/search?f_C=10167707&location=India (SDE-1 35–60; careers page https://quadeye.com/careers)
 - NK Securities: https://www.linkedin.com/jobs/search?f_C=28820226&location=India (SDE-1 35–60; careers page https://nksecurities.com)
 - AlphaGrep: https://www.linkedin.com/jobs/search?f_C=2282504&location=India (SDE-1 30–55; careers page https://alpha-grep.com)
@@ -313,20 +312,28 @@
 - Canonical — https://job-boards.greenhouse.io/canonical
 - Barclays — https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays (17)
 
-## Unreachable career pages (checked 2026-10-02, not fetched)
+## Unreachable career pages: read via LinkedIn instead (2026-10-13)
 
-- OYO — http://oyorooms.careersitemanager.com/ (SDE 1, 20) — careers domain is parked (redirects to an ad page)
-- Richpanel — https://richpanel.applytojob.com/apply (20) — JazzHR board removed (redirects to jazzhr.com)
-- Casa Retail AI — https://casaretail.ai/careers#openingsSection (60) — careers page 404
-- Codemantra — https://codemantra.com/careers/ (16) — careers page 404
-- Fareportal — https://www.fareportal.com/careers/ (20) — careers page 404
-- Infra.Market (Hella Infra) — https://imcareers.peoplestrong.com/job/joblist (27.5) — PeopleStrong board 404
-- nurture.farm — https://nurture.skillate.com/ (29.8) — Skillate board unreachable
-- Data Insights — https://datainsights.de/careers/openings/ (36) — site unreachable
-- Cogoport — https://cogoport-team.freshteam.com/jobs (17) — Freshteam board returns 500
+- OYO: https://www.linkedin.com/jobs/search?f_C=3716484&location=India (SDE 1, 20; careers domain parked)
+- Richpanel: https://www.linkedin.com/jobs/search?f_C=13686962&location=India (20; JazzHR board removed)
+- Codemantra: https://www.linkedin.com/jobs/search?f_C=125472&location=India (16; careers page 404)
+- Fareportal: https://www.linkedin.com/jobs/search?f_C=89938&location=India (20; careers page 404)
+- Infra.Market: https://www.linkedin.com/jobs/search?f_C=85663012&location=India (27.5; PeopleStrong board 404)
+- nurture.farm: https://www.linkedin.com/jobs/search?f_C=35932757&location=India (29.8; Skillate board unreachable)
+- Cogoport: https://www.linkedin.com/jobs/search?f_C=13184718&location=India (17; Freshteam board returns 500)
+- Zomato: https://www.linkedin.com/jobs/search?f_C=422813&location=India (SDE 1, 45; mostly referral hiring)
+- Trilogy Innovations / CodeNation: https://www.linkedin.com/jobs/search?f_C=3855736&location=India (36)
+- Apollo247: https://www.linkedin.com/jobs/search?f_C=31175966&location=India (Software Engineer, 30)
+- Human Holdings: https://www.linkedin.com/jobs/search?f_C=11781429&location=India (Software Engineer, 25.36)
+- Gullak Money: https://www.linkedin.com/jobs/search?f_C=81619019&location=India (Software Engineer, 25)
+- Flexcar IDC: https://www.linkedin.com/jobs/search?f_C=19632&location=India (SDE 1, 24.15)
+
+## Still unreachable (checked 2026-10-13)
+
+- Casa Retail AI — https://casaretail.ai/careers (60) — careers page 404, no matching LinkedIn page
+- Data Insights — https://datainsights.de/careers/openings/ (36) — site unreachable, no LinkedIn page found
+- Audify Tech — https://www.audifytech.com/Jobs (18) — page has no listings, no LinkedIn page found
 
 ## No career page (not fetched)
 
-- Zomato (SDE 1, 45): employee referrals only
-- Trilogy Innovations / CodeNation (36): no openings page; careers@trilogyinnovations.com
-- Apollo247 (Software Engineer, 30), Human Holdings (Software Engineer, 25.36), Gullak Money (Software Engineer, 25), Flexcar IDC (SDE 1, 24.15), Sembly (Data Scientist, 24): no URL given
+- Sembly (Data Scientist, 24): no URL given, LinkedIn page ambiguous
