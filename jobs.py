@@ -7,6 +7,7 @@ Workday, Oracle, SmartRecruiters, Eightfold, Jibe, Apple, Amazon and IBM are fet
 
 Usage:
   python jobs.py fetch                  # fetch boards, mark new jobs, expire missing ones
+  python jobs.py fetch NAME ...         # refetch only these boards (exact names from companies.md)
   python jobs.py review [--all]         # print condensed descriptions of 'new' jobs
   python jobs.py set ID key=value ...   # update fields (tier, status, exp, salary, referral, why, notes, title, loc, url, company)
   python jobs.py add key=value ...      # add a manual job (company, title, loc, url required)
@@ -193,7 +194,7 @@ def get_json(url, body=None):
         headers["Content-Type"] = "application/json"
         data = json.dumps(body).encode()
     req = urllib.request.Request(url, data=data, headers=headers)
-    for attempt in range(5):
+    for attempt in range(7):
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
                 return json.loads(r.read())
@@ -389,7 +390,7 @@ LINKEDIN_LOCK = threading.Lock()
 
 def linkedin_get(url):
     # LinkedIn's guest endpoints throttle bursts: serialise requests across boards and back off on 429
-    for attempt in range(5):
+    for attempt in range(7):
         with LINKEDIN_LOCK:
             time.sleep(1.5)
             try:
@@ -397,7 +398,7 @@ def linkedin_get(url):
                 with urllib.request.urlopen(req, timeout=60) as r:
                     return r.read().decode("utf-8", "replace")
             except urllib.error.HTTPError as e:
-                if e.code not in (429, 999) or attempt == 4:
+                if e.code not in (429, 999) or attempt == 6:
                     raise
         time.sleep(10 * 2 ** attempt)
 
@@ -466,13 +467,13 @@ def fetch_keka(host):
 def fetch_trakstar(client):  # Trakstar Hire, formerly Recruiterbox
     offset = 0
     while offset < MAX_POSTINGS:
-        d = get_json(f"https://jsapi.recruiterbox.com/v1/openings?client_name={client}&limit=100&offset={offset}")
+        d = get_json(f"https://jsapi.recruiterbox.com/v1/openings?client_name={client}&limit=20&offset={offset}")
         for o in d.get("objects", []):
             l = o.get("location") or {}
             loc = ", ".join(x for x in (l.get("city"), l.get("state"), l.get("country")) if x)
             yield dict(id=o["id"], title=o["title"].strip(), loc=loc + (" (remote)" if o.get("allows_remote") else ""),
                        url=o.get("hosted_url") or "", desc=clean(o.get("description")))
-        offset += 100
+        offset += 20
         if offset >= d.get("meta", {}).get("total", 0):
             break
 
@@ -796,7 +797,8 @@ def fetch_board(board):
         yield from fetch_remotive()
 
 
-def cmd_fetch():
+def cmd_fetch(only=None):
+    # only: board names to refetch (others keep their jobs and board status), e.g. after rate-limit errors
     st = load()
     cfg = parse_prefilter()
     boards = parse_companies()
@@ -823,11 +825,13 @@ def cmd_fetch():
             j["keep"] = passes_years(cfg, j.get("desc", ""))
         return b, jobs, None
 
-    api_boards = [b for b in boards if b[1] != "manual"]
+    api_boards = [b for b in boards if b[1] != "manual" and (not only or b[0].lower() in only)]
     with ThreadPoolExecutor(8) as ex:
         results = list(ex.map(run, api_boards))
 
-    new, expired, archived, board_status = [], [], [], {}
+    new, expired, archived = [], [], []
+    names = {b[0] for b in boards}
+    board_status = {n: v for n, v in st.get("boards", {}).items() if n in names} if only else {}
     for (name, ats, token, url), jobs, err in results:
         key = f"{ats}:{token}"
         if err:
@@ -1044,7 +1048,7 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     cmd, rest = a[0], a[1:]
     if cmd == "fetch":
-        cmd_fetch()
+        cmd_fetch({n.lower() for n in rest} or None)
     elif cmd == "review":
         cmd_review("--all" in rest)
     elif cmd == "set":

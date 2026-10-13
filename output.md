@@ -21,7 +21,7 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 | Good | NK Securities | AI Engineer | Medium: small HFT firm; strong CP profile matters more than referral | Gurugram, Haryana, India | 1–5 years typical | 45–70 (LeetCode 2021 NK fresher dev offer; no AmbitionBox/Glassdoor data) | Production AI systems at an HFT firm; Provena shows shipped AI infra | 2026-10-11 | [Apply](https://www.linkedin.com/jobs/view/4386392319) |
 | Stretch | NK Securities | Data Engineer | Medium: small HFT firm | Gurugram, Haryana, India | 1–3 years | unverified; NK pays well above market (LeetCode 2021 fresher offer ₹72L+) | Python data pipelines + data-quality checks for trading research; more data-engineering than backend | 2026-10-11 | [Apply](https://www.linkedin.com/jobs/view/4473797277) |
 
-> 34 new jobs not yet reviewed by Claude.
+> 37 new jobs not yet reviewed by Claude.
 
 ## Applied / Interviewing (29)
 | Status | Company | Role | Referral importance | Tier | Est. salary (LPA) | Notes | Link |
@@ -71,37 +71,41 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 ## Boards needing attention
 | Company | Status | Detail | Link |
 |---|---|---|---|
-| Airoha Technology | manual | read by Claude | https://www.airoha.com/recruit/jobs |
-| Audify Tech | manual | read by Claude | https://www.audifytech.com/Jobs |
+| Airoha Technology | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=110830&location=India |
+| Apollo247 | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=31175966&location=India |
 | BYJU'S | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=2395365&location=India |
 | BharatX | empty | 0 postings | https://apply.workable.com/bharatx |
 | Blinkit | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3497594&location=India |
 | Citadel | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=163056&location=India |
+| Codemantra | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=125472&location=India |
+| Cogoport | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=13184718&location=India |
 | Confluent | empty | 0 postings | https://jobs.ashbyhq.com/confluent |
-| Disney+ Hotstar | error | HTTPError: HTTP Error 429: Too Many Requests | https://www.linkedin.com/jobs/search?f_C=105490663&location=India |
 | Dream11 | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=264559&location=India |
-| Enphase Energy | error | HTTPError: HTTP Error 429: Too Many Requests | https://www.linkedin.com/jobs/search?f_C=491089&location=India |
 | Fastenal | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=111836107&location=India |
 | Fi Money | empty | 0 postings | https://jobs.lever.co/epifi |
+| Flexcar IDC | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=19632&location=India |
 | Games24x7 | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=640119&location=India |
 | Gameskraft | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=14522920&location=India |
 | HashiCorp | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=2830763&location=India |
 | HubSpot | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=68529&location=India |
+| Human Holdings | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=11781429&location=India |
 | HyperVerge | empty | 0 postings | https://apply.workable.com/hyperverge |
+| Infra.Market | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=85663012&location=India |
 | Junglee Games | empty | 0 postings | https://apply.workable.com/junglee-games |
 | Kaleyra | empty | 0 postings | https://apply.workable.com/kaleyra |
 | Komprise | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=6407291&location=India |
-| MoEngage | error | HTTPError: HTTP Error 429: Too Many Requests | https://www.linkedin.com/jobs/search?f_C=4800048&location=India |
+| OYO | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3716484&location=India |
 | OfBusiness | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=10485930&location=India |
 | Ola | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=101205678&location=India |
 | Plivo | empty | 0 postings | https://jobs.lever.co/plivo |
 | SWYM | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3116089&location=India |
 | Slice | empty | 0 postings | https://careers.smartrecruiters.com/slice1 |
-| Sorcero | error | HTTPError: HTTP Error 404: Not Found | https://boards.greenhouse.io/sorcero |
-| Squarepoint | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=9218046&location=India |
+| Sorcero | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=27143444&location=India |
 | Susquehanna (SIG) | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=214840&location=India |
+| Trilogy Innovations / CodeNation | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3855736&location=India |
 | Two Sigma | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=27915&location=India |
-| Voxela | manual | read by Claude | https://wellfound.com/company/voxela/jobs |
-| Whatfix | error | IncompleteRead: IncompleteRead(330370 bytes read, 41753 more expected) | https://whatfix101.recruiterbox.com |
+| Voxela | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=82295043&location=India |
 | Workera | empty | 0 postings | https://boards.greenhouse.io/workera |
 | Zerodha | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=2160857&location=India |
+| Zomato | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=422813&location=India |
+| nurture.farm | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=35932757&location=India |

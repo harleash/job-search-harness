@@ -51,9 +51,9 @@
    "url": "https://boards.greenhouse.io/airbnb"
   },
   "Airoha Technology": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.airoha.com/recruit/jobs"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=110830&location=India"
   },
   "Akamai": {
    "detail": "10 postings",
@@ -90,6 +90,11 @@
    "status": "ok",
    "url": "https://boards.greenhouse.io/anthropic"
   },
+  "Apollo247": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=31175966&location=India"
+  },
   "Apple": {
    "detail": "175 postings",
    "status": "ok",
@@ -119,11 +124,6 @@
    "detail": "340 postings",
    "status": "ok",
    "url": "https://www.atlassian.com/company/careers/all-jobs?team=Engineering"
-  },
-  "Audify Tech": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://www.audifytech.com/Jobs"
   },
   "Autodesk": {
    "detail": "30 postings",
@@ -290,6 +290,16 @@
    "status": "ok",
    "url": "https://boards.greenhouse.io/cloudflare"
   },
+  "Codemantra": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=125472&location=India"
+  },
+  "Cogoport": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=13184718&location=India"
+  },
   "Cohesity": {
    "detail": "12 postings",
    "status": "ok",
@@ -381,8 +391,8 @@
    "url": "https://boards.greenhouse.io/digitalocean98"
   },
   "Disney+ Hotstar": {
-   "detail": "HTTPError: HTTP Error 429: Too Many Requests",
-   "status": "error",
+   "detail": "10 postings",
+   "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=105490663&location=India"
   },
   "Docker": {
@@ -436,8 +446,8 @@
    "url": "https://job-boards.greenhouse.io/emergentlabsinc"
   },
   "Enphase Energy": {
-   "detail": "HTTPError: HTTP Error 429: Too Many Requests",
-   "status": "error",
+   "detail": "14 postings",
+   "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=491089&location=India"
   },
   "Expedia Group": {
@@ -449,6 +459,11 @@
    "detail": "81 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/faire"
+  },
+  "Fareportal": {
+   "detail": "6 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=89938&location=India"
   },
   "Fastenal": {
    "detail": "0 postings",
@@ -469,6 +484,11 @@
    "detail": "148 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/figma"
+  },
+  "Flexcar IDC": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=19632&location=India"
   },
   "Flipkart": {
    "detail": "10 postings",
@@ -545,6 +565,11 @@
    "status": "ok",
    "url": "https://boards.greenhouse.io/groww"
   },
+  "Gullak Money": {
+   "detail": "1 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=81619019&location=India"
+  },
   "Gushwork": {
    "detail": "12 postings",
    "status": "ok",
@@ -606,9 +631,14 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=68529&location=India"
   },
   "Hudson River Trading": {
-   "detail": "1 postings",
+   "detail": "90 postings",
    "status": "ok",
-   "url": "https://www.linkedin.com/jobs/search?f_C=730004&location=India"
+   "url": "https://boards.greenhouse.io/wehrtyou"
+  },
+  "Human Holdings": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=11781429&location=India"
   },
   "HyperVerge": {
    "detail": "0 postings",
@@ -629,6 +659,11 @@
    "detail": "77 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/inmobi"
+  },
+  "Infra.Market": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=85663012&location=India"
   },
   "Innovaccer": {
    "detail": "20 postings",
@@ -811,8 +846,8 @@
    "url": "https://jobs.lever.co/MissionWired"
   },
   "MoEngage": {
-   "detail": "HTTPError: HTTP Error 429: Too Many Requests",
-   "status": "error",
+   "detail": "4 postings",
+   "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=4800048&location=India"
   },
   "MongoDB": {
@@ -884,6 +919,11 @@
    "detail": "10 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=3545422&location=India"
+  },
+  "OYO": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=3716484&location=India"
   },
   "Observe.AI": {
    "detail": "10 postings",
@@ -1025,6 +1065,11 @@
    "status": "ok",
    "url": "https://jobs.lever.co/revefi"
   },
+  "Richpanel": {
+   "detail": "7 postings",
+   "status": "ok",
+   "url": "https://www.linkedin.com/jobs/search?f_C=13686962&location=India"
+  },
   "Rippling": {
    "detail": "40 postings",
    "status": "ok",
@@ -1136,9 +1181,9 @@
    "url": "https://jobs.ashbyhq.com/snowflake"
   },
   "Sorcero": {
-   "detail": "HTTPError: HTTP Error 404: Not Found",
-   "status": "error",
-   "url": "https://boards.greenhouse.io/sorcero"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=27143444&location=India"
   },
   "Soroco": {
    "detail": "2 postings",
@@ -1166,9 +1211,9 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=3714258&location=India"
   },
   "Squarepoint": {
-   "detail": "0 postings",
-   "status": "empty",
-   "url": "https://www.linkedin.com/jobs/search?f_C=9218046&location=India"
+   "detail": "93 postings",
+   "status": "ok",
+   "url": "https://boards.greenhouse.io/squarepointcapital"
   },
   "Steradian Semiconductors (Renesas)": {
    "detail": "111 postings",
@@ -1229,6 +1274,11 @@
    "detail": "6 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=80443373&location=India"
+  },
+  "Trilogy Innovations / CodeNation": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=3855736&location=India"
   },
   "Twilio": {
    "detail": "148 postings",
@@ -1311,9 +1361,9 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=2190&location=India"
   },
   "Voxela": {
-   "detail": "read by Claude",
-   "status": "manual",
-   "url": "https://wellfound.com/company/voxela/jobs"
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=82295043&location=India"
   },
   "Walmart Global Tech India": {
    "detail": "90 postings",
@@ -1341,8 +1391,8 @@
    "url": "https://careers.smartrecruiters.com/westerndigital"
   },
   "Whatfix": {
-   "detail": "IncompleteRead: IncompleteRead(330370 bytes read, 41753 more expected)",
-   "status": "error",
+   "detail": "30 postings",
+   "status": "ok",
    "url": "https://whatfix101.recruiterbox.com"
   },
   "Wingify": {
@@ -1390,6 +1440,11 @@
    "status": "ok",
    "url": "https://jobs.lever.co/zimperium"
   },
+  "Zomato": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=422813&location=India"
+  },
   "Zoom": {
    "detail": "7 postings",
    "status": "ok",
@@ -1409,6 +1464,11 @@
    "detail": "141 postings",
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/hims-and-hers"
+  },
+  "nurture.farm": {
+   "detail": "0 postings",
+   "status": "empty",
+   "url": "https://www.linkedin.com/jobs/search?f_C=35932757&location=India"
   },
   "smallcase": {
    "detail": "5 postings",
@@ -4759,6 +4819,45 @@
    "url": "https://job-boards.greenhouse.io/singlestore/jobs/8212128",
    "why": "SingleStore software engineer (same new-grad track); Hyderabad"
   },
+  "greenhouse:squarepointcapital:1433622": {
+   "board": "greenhouse:squarepointcapital",
+   "company": "Squarepoint",
+   "exp": "",
+   "first_seen": "2026-10-13",
+   "last_seen": "2026-10-13",
+   "loc": "London, Montreal, Warsaw, Hong Kong, Singapore, Madrid, Houston, Bangalore; Bangalore; Hong Kong; Houston; London; Madrid; Montreal; Singapore; Warsaw",
+   "status": "new",
+   "tier": "",
+   "title": "Quant Developer (Python) ",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=1433622&gh_jid=1433622",
+   "why": ""
+  },
+  "greenhouse:squarepointcapital:271708": {
+   "board": "greenhouse:squarepointcapital",
+   "company": "Squarepoint",
+   "exp": "",
+   "first_seen": "2026-10-13",
+   "last_seen": "2026-10-13",
+   "loc": "Bangalore, Montreal, Warsaw; Bangalore; London; Montreal; Warsaw",
+   "status": "new",
+   "tier": "",
+   "title": "Software Developer - Risk Data Pipelines",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=271708&gh_jid=271708",
+   "why": ""
+  },
+  "greenhouse:squarepointcapital:6119781": {
+   "board": "greenhouse:squarepointcapital",
+   "company": "Squarepoint",
+   "exp": "",
+   "first_seen": "2026-10-13",
+   "last_seen": "2026-10-13",
+   "loc": "Montreal, New York, London, Singapore, Bangalore ; Bangalore; London; Montreal; New York; Singapore",
+   "status": "new",
+   "tier": "",
+   "title": "Platform Compute Specialist",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=6119781&gh_jid=6119781",
+   "why": ""
+  },
   "greenhouse:stripe:8031833": {
    "board": "greenhouse:stripe",
    "company": "Stripe",
@@ -6357,7 +6456,7 @@
    "company": "MoEngage",
    "exp": "",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-10-11",
+   "last_seen": "2026-10-13",
    "loc": "Bengaluru, Karnataka, India",
    "status": "skip",
    "tier": "",
@@ -9467,81 +9566,8 @@
  },
  "last_changes": {
   "archived": [],
-  "expired": [
-   "Himalayas (remote, India, entry-level) | Internshiphub: Web Developer Intern",
-   "Himalayas (remote, India, entry-level) | Netomi: SDE I - Backend",
-   "Himalayas (remote, India, entry-level) | NightOwl Consulting: CRM Developer",
-   "Himalayas (remote, India, entry-level) | Partner One Capital: Associate Automation Engineer",
-   "Salesforce | Software Engineering MTS (DevOps Engineer)",
-   "Expedia Group | Data Engineer 1",
-   "Electronic Arts | Project Management Intern",
-   "Electronic Arts | Game Design Intern",
-   "Qualcomm | Linux Software Engineer",
-   "Qualcomm | CPU Performance - Associate Engineer",
-   "Qualcomm | Engineer",
-   "Qualcomm | Associate Engineer \u2013 CAD AI/ML",
-   "Texas Instruments | Digital IC Design Engineer",
-   "Walmart Global Tech India | (IND) Grad Intern - No Work Experience",
-   "Cisco | Consulting Engineer (Wireless)",
-   "Jio | Graduate Engineering Trainee",
-   "Bosch Global Software Technologies | Automotive Systems Diagnostic and troubleshooting Engineer",
-   "Bosch Global Software Technologies | Automotive Diagnostic and troubleshooting Engineer for EV & HEV Systems",
-   "Bosch Global Software Technologies | Automotive Systems Diagnostic and troubleshooting Engineer",
-   "Bosch Global Software Technologies | Product Development Engineer",
-   "AMD | AI Performance Modeling Engineer",
-   "AMD | DFT Engineer (ATPG/Scan Insertion)",
-   "AMD | RTL DESIGN ENGINEER\u00a0",
-   "Elastic | Agentic AI Engineer",
-   "Apple | Wireless Systems Automation Engineer - Manufacturing Systems and Infrastructure",
-   "Apple | OnDevice Application Engineer - Manufacturing Systems and Infrastructure",
-   "BlackRock | Research Engineer, Portfolio Management Group (PMG Tech), Associate",
-   "Micron | Design Engineer",
-   "Micron | Engineer-std cell layout",
-   "Micron | Graduate Engineering Technician",
-   "Micron | Associate Engineer, IT Eng System Mgr",
-   "Fi Money | DS/ML Intern",
-   "Swiggy | Software Dev Engineer I",
-   "Millennium | Quantitative Developer - Python",
-   "Autodesk | Application Security Engineer",
-   "Urban Company | Talent Acquisition Intern",
-   "Mastercard | AI Engineer"
-  ],
-  "new": [
-   "hn:whoishiring:50056667-software-engineer-see-post",
-   "himalayas:india-entry:emetlab:junior-software-engineer",
-   "himalayas:india-entry:fask:software-engineer-intern",
-   "himalayas:india-entry:sarvify:intern-mern-stack",
-   "himalayas:india-entry:quantum-strides-llc:ai-chatbot-developer-intern",
-   "himalayas:india-entry:snezzi:growth-engineer-intern",
-   "himalayas:india-entry:snezzi:ai-visibility-engineer-intern",
-   "eightfold:apply.careers.microsoft.com|microsoft.com:1970393557022190",
-   "eightfold:apply.careers.microsoft.com|microsoft.com:1970393556863192",
-   "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site:JR355204",
-   "amazon:amazon:10561468",
-   "google:google:77695403851424454",
-   "eightfold:careers.qualcomm.com|qualcomm.com:446721390247",
-   "eightfold:careers.qualcomm.com|qualcomm.com:446721481766",
-   "eightfold:careers.qualcomm.com|qualcomm.com:446721481768",
-   "linkedin:6605974:4477994131",
-   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2027309-1",
-   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2027388",
-   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2027391",
-   "ibm:ibm:136771",
-   "ibm:ibm:137023",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121777303803",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121775247653",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121777401029",
-   "smartrecruiters:BoschGroup:744000155161819",
-   "smartrecruiters:BoschGroup:744000154990088",
-   "smartrecruiters:BoschGroup:744000154989438",
-   "eightfold:micron.eightfold.ai|micron.com:44881077",
-   "linkedin:10167707:4475677925",
-   "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite:JR2027260-1",
-   "linkedin:17988315:4478359734",
-   "linkedin:10479149:4476417527",
-   "linkedin:14601155:4476001339",
-   "workday:mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers:R-290797"
-  ]
+  "expired": [],
+  "new": []
  },
  "last_run": "2026-10-13"
 }
