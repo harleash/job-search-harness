@@ -6,7 +6,7 @@ The user (Aniket) runs this manually from Claude CLI. There is no cron, no headl
 - `companies.md`: career page URLs, one per line as `- Name: url`. The user adds these.
 - `Aniket_Kolte.pdf`: resume.
 - `criteria.md`: the `prefilter` block (used by the script) plus the profile, tiers and preferences (used for Claude's judgment).
-- `jobs.py`: fetches public job APIs (Greenhouse, Lever, Ashby, Workday, Oracle Cloud HCM, SmartRecruiters, Workable, Eightfold, Darwinbox, MyNextHire, Radancy, Amazon, Atlassian, IBM, JazzHR, Keka, Trakstar, Gem, Google Careers, LinkedIn guest search, Hacker News "Who is hiring?", Himalayas, Remotive), tracks state, renders the output. Run `python3 jobs.py` for usage. A full fetch takes about 15 minutes; `python3 jobs.py fetch NAME ...` refetches only the named boards (use after LinkedIn 429 errors).
+- `jobs.py`: fetches public job APIs (Greenhouse, Lever, Ashby, Workday, Oracle Cloud HCM, SmartRecruiters, Workable, Eightfold, Darwinbox, MyNextHire, Radancy, Amazon, Atlassian, IBM, JazzHR, Keka, Trakstar, Gem, Recruitee, Google Careers, LinkedIn guest search, Hacker News "Who is hiring?", Himalayas, Remotive), tracks state, renders the output. Run `python3 jobs.py` for usage. A full fetch takes about 15 minutes; `python3 jobs.py fetch NAME ...` refetches only the named boards (use after LinkedIn 429 errors).
 - `steps.md`: how a run works, step by step.
 - `apis.md`: append-only log of every API, endpoint, tool or technique used for fetching or detecting jobs. **Whenever anything new is used (new platform adapter, endpoint, WebFetch of a manual site, probing trick), append it there: to the relevant table and as a dated row in the Log.**
 - `jobs.json`: state. Never hand-edit job records when a `jobs.py set` will do.
