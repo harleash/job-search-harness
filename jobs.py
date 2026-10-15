@@ -91,6 +91,8 @@ def parse_companies():
             boards.append((name, "radancy", url, url))
         elif g := re.search(r"linkedin\.com/jobs/search/?\?(?:.*&)?f_C=(\d+)", url):
             boards.append((name, "linkedin", g.group(1), url))
+        elif g := re.search(r"https?://([\w.-]+\.recruitee\.com)|https?://([\w.-]+)/api/offers", url):
+            boards.append((name, "recruitee", g.group(1) or g.group(2), url))
         elif "google.com/about/careers" in url:
             boards.append((name, "google", "google", url))
         elif "jobs.apple.com" in url:
@@ -383,6 +385,18 @@ def fetch_gem(slug):
         locs = locs or [(j.get("location") or {}).get("name", "")]
         yield dict(id=j["id"], title=j["title"].strip(), loc="; ".join(l for l in locs if l),
                    url=j["absolute_url"], desc=j.get("content_plain") or clean(j.get("content")))
+
+
+def fetch_recruitee(host):
+    # Recruitee career sites (also on custom domains) serve every offer with full text at /api/offers/
+    for o in get_json(f"https://{host}/api/offers/").get("offers", []):
+        loc = o.get("location") or ", ".join(x for x in (o.get("city"), o.get("country")) if x)
+        if o.get("remote"):
+            # Recruitee only flags "remote"; treat it as worldwide unless the title names a region (Tether: all remote roles are worldwide)
+            region = re.search(r"\b(europe|emea|us|usa|uk|latam|americas|cet|est|pst)\b", o["title"] + " " + loc, re.I)
+            loc = f"{loc} (remote{'' if region else ', worldwide'})"
+        yield dict(id=o["id"], title=o["title"].strip(), loc=loc, url=o.get("careers_url") or "",
+                   desc=clean((o.get("description") or "") + " " + (o.get("requirements") or "")))
 
 
 LINKEDIN_LOCK = threading.Lock()
@@ -752,6 +766,8 @@ def fetch_board(board):
         yield from fetch_workday(token)
     elif ats == "zoho":
         yield from fetch_zoho(token)
+    elif ats == "recruitee":
+        yield from fetch_recruitee(token)
     elif ats == "gem":
         yield from fetch_gem(token)
     elif ats == "linkedin":
