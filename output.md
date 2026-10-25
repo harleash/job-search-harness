@@ -25,8 +25,6 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 | Stretch | MSCI | Market Factual Java developer | Medium: mid-size finance-data firm; referrals help | Mumbai Metropolitan Region | not stated; asks you to lead technical discussions | 15–20 (Levels.fyi MSCI India full-stack median ₹18.3L) | Core Java + Spring + Oracle SQL backend on equity reference data at MSCI Mumbai | 2026-10-25 | [Apply](https://www.linkedin.com/jobs/view/4480672458) |
 | Stretch | Palo Alto Networks | IT Software Engineer | High: large security company; referrals help get past screening | Office - India - Bangalore Bagmane Tech Park | not stated (hands-on SWE; likely 2+ yrs) | 17–26 (LeetCode PANW Bangalore new-grad base ₹17L; Glassdoor early-talent ₹15–26L via aggregator) | Builds agentic AI systems in Python with MCP and tool integration at Palo Alto Networks Bangalore; your Provena MCP project fits directly | 2026-10-25 | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/IT-Software-Engineer_JR-023405) |
 
-> 48 new jobs not yet reviewed by Claude.
-
 ## Applied / Interviewing (41)
 | Status | Company | Role | Referral importance | Tier | Est. salary (LPA) | Notes | Link |
 |---|---|---|---|---|---|---|---|
