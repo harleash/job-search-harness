@@ -1,0 +1,1 @@
+Minimum qualifications: Bachelor's degree in Computer Science or equivalent practical experience. Experience in developing and troubleshooting data processing algorithms and software (e.g., Python, Java, Scala, Spark, Hadoop). Experience building machine learning or data science solutions.
