@@ -29,7 +29,7 @@
 - Plivo: https://jobs.lever.co/plivo
 - Jar: https://changejar.applytojob.com/apply
 - Hacker News Who is hiring: https://news.ycombinator.com/submitted?id=whoishiring
-- Tether: https://careers.tether.io/api/offers (Recruitee; all roles fully remote worldwide, found via HN Oct 2026)
+- Tether: https://tether.recruitee.com/api/offers (Recruitee; careers.tether.io/api/offers 404 since 2026-10-31; all roles fully remote worldwide, found via HN Oct 2026)
 - Himalayas (remote, India, entry-level): https://himalayas.app/jobs/countries/india
 - Remotive (remote software-dev): https://remotive.com/remote-jobs/software-dev
 

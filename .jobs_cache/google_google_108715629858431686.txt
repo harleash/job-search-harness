@@ -1,0 +1,1 @@
+Minimum qualifications: Bachelor's degree in Computer Science or equivalent practical experience. Experience architecting and deploying enterprise-grade cloud data platforms, incorporating both streaming and batch processing workflows. Experience writing software in Python, Scala, R, or similar. Experience with Gemini models, ADK, Gemini Enterprise, and other google AI products.
