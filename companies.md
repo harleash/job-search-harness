@@ -26,7 +26,7 @@
 - Funded.club: https://boards.greenhouse.io/fundedclub
 - Composio: https://jobs.ashbyhq.com/composio
 - Glean: https://boards.greenhouse.io/gleanwork
-- Plivo: https://jobs.lever.co/plivo
+- Plivo: https://jobs.lever.co/plivo (Lever API 404 since 2026-11-11; plivo.com/jobs JobsPage.js still calls api.lever.co/v0/postings/plivo, so no listings anywhere right now)
 - Jar: https://changejar.applytojob.com/apply
 - Hacker News Who is hiring: https://news.ycombinator.com/submitted?id=whoishiring
 - Tether: https://tether.recruitee.com/api/offers (Recruitee; careers.tether.io/api/offers 404 since 2026-10-31; all roles fully remote worldwide, found via HN Oct 2026)
