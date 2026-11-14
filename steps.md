@@ -10,14 +10,15 @@ See `apis.md` for every endpoint and tool used (append-only).
 
 1. **Parse `companies.md`**: each `- Name: url` line; the URL pattern picks the platform (table above). Anything unrecognised is a `manual` board.
 2. **Fetch** every API board in parallel (`python3 jobs.py fetch`).
-3. **Expire**: a tracked job whose ID is no longer returned by its board is removed (or moved to Archive if you applied).
+3. **Expire**: a tracked job whose ID is no longer returned by its board is removed (or moved to Archive if you applied). LinkedIn keyword-search boards only list the past week, so for them a missing job is expired only when its LinkedIn posting is closed.
 4. **Prefilter new jobs** using the `prefilter` block in `criteria.md`:
    - title must match `title_include` and not `title_exclude` (senior, staff, intermediate, II/III, VP/AVP, …)
    - location must match `location_include` (India cities, APAC, worldwide/anywhere)
    - description must not require more than `max_years` (1.5) years. The check reads "N+ years", "N–M years" (uses N), "at least N years", "N years of … experience" and "Exp: N"; it ignores timeframes such as "in the next 2-3 years".
 5. **Cache** descriptions of jobs that pass into `.jobs_cache/` and mark them `new`.
 6. **Claude reviews** each `new` job (`python3 jobs.py review`) against `criteria.md`: reads the description for seniority signals (mentoring, "proven track record", AVP/VP, Barclays grade sections) and stack fit, then marks it `active` (tier, experience, why it fits) or `skip` (with a reason).
-7. **Render** `output.md` from `jobs.json`.
+7. **Social posts (Claude, every run)**: X and LinkedIn posts can't be fetched by `jobs.py` (search needs a login; X's API is paid). Claude runs about 4 WebSearch queries per site with `allowed_domains` (`x.com`/`twitter.com`, `linkedin.com`), e.g. "hiring backend engineer India freshers", "SDE 1 hiring 0-1 years India", "hiring java developer India DM resume", "new grad software engineer hiring India". It runs `python3 jobs.py postdate URL ...` on the hits, keeps posts from the last 14 days, checks them against `criteria.md`, and adds relevant ones with `python3 jobs.py add company=.. title=.. loc=.. url=<post url> tier=.. exp=.. salary=.. referral=.. why=..`. A post that only says "DM me" or asks for a fee is skipped as unverifiable.
+8. **Render** `output.md` from `jobs.json`.
 
 ## Files
 

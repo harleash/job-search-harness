@@ -13,6 +13,7 @@ Usage:
   python jobs.py add key=value ...      # add a manual job (company, title, loc, url required)
   python jobs.py list [status]          # list jobs, optionally by status
   python jobs.py render                 # regenerate output.md
+  python jobs.py postdate URL ...       # posting date of X/Twitter status or LinkedIn post URLs (from the ID), age in days
 """
 import html
 import json
@@ -91,6 +92,8 @@ def parse_companies():
             boards.append((name, "radancy", url, url))
         elif g := re.search(r"linkedin\.com/jobs/search/?\?(?:.*&)?f_C=(\d+)", url):
             boards.append((name, "linkedin", g.group(1), url))
+        elif re.search(r"linkedin\.com/jobs/search/?\?(?:.*&)?keywords=", url):  # keyword search across all companies
+            boards.append((name, "linkedin-search", re.sub(r"\W+", "-", name.lower()).strip("-"), url))
         elif g := re.search(r"https?://([\w.-]+\.recruitee\.com)|https?://([\w.-]+)/api/offers", url):
             boards.append((name, "recruitee", g.group(1) or g.group(2), url))
         elif "google.com/about/careers" in url:
@@ -417,12 +420,14 @@ def linkedin_get(url):
         time.sleep(10 * 2 ** attempt)
 
 
-def fetch_linkedin(company_id):
-    # Guest job search for one company in India (the guest API ignores level/function filters; the prefilter does that)
-    base = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
-            f"?f_C={company_id}&location=India")
+def fetch_linkedin(query, search=False):
+    # Guest job search: one company in India (query "f_C=..&location=India") or a keyword search across companies
+    # (query copied from the board URL: keywords, location, f_TPR=r604800 for "past week").
+    # The guest API ignores level/function filters (f_E); the prefilter does that. It returns 10 cards per page,
+    # so `start` must step by 10 (stepping by 25 skipped 15 of every 25 postings until 2026-11-14).
+    base = f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{query}"
     seen = set()
-    for start in range(0, 500, 25):
+    for start in range(0, 1000, 10):
         cards = re.split(r"<li>", linkedin_get(f"{base}&start={start}"))[1:]
         for c in cards:
             jid = re.search(r"urn:li:jobPosting:(\d+)", c)
@@ -431,16 +436,38 @@ def fetch_linkedin(company_id):
                 continue
             seen.add(jid.group(1))
             loc = re.search(r'job-search-card__location">\s*(.*?)\s*</span>', c, re.S)
+            title = html.unescape(re.sub(r"<[^>]+>", " ", t.group(1))).strip()
+            if not title:
+                continue
+            if search:  # aggregator style "Company: Role", so company_exclude and review see the employer
+                co = re.search(r'base-search-card__subtitle">.*?>\s*(.*?)\s*</a>', c, re.S)
+                title = f"{html.unescape(co.group(1)) if co else '?'}: {title}"
 
             def desc(jid=jid.group(1)):
                 h = linkedin_get(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{jid}")
                 crit = re.findall(r'description__job-criteria-text[^>]*>\s*(.*?)\s*</span>', h, re.S)
                 body = re.search(r'show-more-less-html__markup[^>]*>(.*?)</div>', h, re.S)
                 return ("Seniority: " + ", ".join(crit[:2]) + ". " if crit else "") + clean(body.group(1) if body else "")
-            yield dict(id=jid.group(1), title=html.unescape(t.group(1)), loc=html.unescape(loc.group(1)) if loc else "India",
+            yield dict(id=jid.group(1), title=title, loc=html.unescape(loc.group(1)) if loc else "India",
                        url=f"https://www.linkedin.com/jobs/view/{jid.group(1)}", **lazy(desc))
         if len(cards) < 10:
             break
+
+
+def linkedin_closed(job_id):
+    # Search boards only list recent postings, so a job missing from results isn't necessarily closed: ask the posting.
+    try:
+        h = linkedin_get(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{job_id}")
+    except urllib.error.HTTPError as e:
+        return e.code in (404, 410)
+    return "No longer accepting applications" in h
+
+
+def search_query(url):
+    # keep only the search parameters the guest API understands
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+    keep = {k: v[0] for k, v in q.items() if k in ("keywords", "location", "geoId", "f_TPR", "f_WT", "distance")}
+    return urllib.parse.urlencode(keep)
 
 
 def fetch_google():
@@ -771,7 +798,9 @@ def fetch_board(board):
     elif ats == "gem":
         yield from fetch_gem(token)
     elif ats == "linkedin":
-        yield from fetch_linkedin(token)
+        yield from fetch_linkedin(f"f_C={token}&location=India")
+    elif ats == "linkedin-search":
+        yield from fetch_linkedin(search_query(board[3]), search=True)
     elif ats == "google":
         yield from fetch_google()
     elif ats == "keka":
@@ -820,6 +849,8 @@ def cmd_fetch(only=None):
     boards = parse_companies()
     CACHE.mkdir(exist_ok=True)
     known = set(st["jobs"])
+    # LinkedIn job IDs already tracked from any LinkedIn board, so keyword searches don't re-add company-board jobs
+    linkedin_ids = {k.rsplit(":", 1)[1] for k in known if k.startswith("linkedin")}
 
     def run(b):
         try:
@@ -832,6 +863,9 @@ def cmd_fetch(only=None):
             fn = j.pop("desc_fn", None)
             j["keep"] = False
             if f"{key}:{j['id']}" in known or not passes_basic(cfg, j["title"], j["loc"]):
+                continue
+            if b[1] == "linkedin-search" and (j["id"] in linkedin_ids or (
+                    "search_company_exclude" in cfg and cfg["search_company_exclude"].search(j["title"].split(":")[0]))):
                 continue
             if fn:
                 try:
@@ -863,6 +897,21 @@ def cmd_fetch(only=None):
         for jid, rec in list(st["jobs"].items()):
             if rec.get("board") != key or jid in live:
                 continue
+            if ats == "linkedin-search":
+                # a search only lists recent postings: drop old skipped records quietly, and expire
+                # the others only when LinkedIn says the posting is closed
+                if rec["status"] == "skip":
+                    if (date.today() - date.fromisoformat(rec.get("last_seen", TODAY))).days > 21:
+                        del st["jobs"][jid]
+                        (CACHE / f"{safe(jid)}.txt").unlink(missing_ok=True)
+                    continue
+                if rec["status"] in ("archived", "rejected"):
+                    continue
+                try:
+                    if not linkedin_closed(jid.rsplit(":", 1)[1]):
+                        continue
+                except Exception:
+                    continue
             if rec["status"] in TRACKED:
                 rec["status"], rec["expired_on"] = "archived", TODAY
                 archived.append(jid)
@@ -1058,6 +1107,24 @@ def render(st=None):
 
 # ---------- main ----------
 
+def post_date(url):
+    # Both IDs are snowflakes: X status IDs carry ms since 2010-11-04 (Twitter epoch) above bit 22;
+    # LinkedIn activity/share/ugcPost IDs carry ms since 1970 above bit 22.
+    if g := re.search(r"(?:x|twitter)\.com/\w+/status(?:es)?/(\d{15,})", url):
+        ms = (int(g.group(1)) >> 22) + 1288834974657
+    elif g := re.search(r"linkedin\.com/.*?(?:activity|share|ugcPost)[-:](\d{18,20})", url):
+        ms = int(g.group(1)) >> 22
+    else:
+        return None
+    return date.fromtimestamp(ms / 1000)
+
+
+def cmd_postdate(urls):
+    for u in urls:
+        d = post_date(u)
+        print(f"{d.isoformat()}  {(date.today() - d).days:>4}d  {u}" if d else f"     ?       {u}")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if not a:
@@ -1075,5 +1142,7 @@ if __name__ == "__main__":
         cmd_list(rest[0] if rest else None)
     elif cmd == "render":
         render()
+    elif cmd == "postdate":
+        cmd_postdate(rest)
     else:
         sys.exit(__doc__)

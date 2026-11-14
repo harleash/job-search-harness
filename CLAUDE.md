@@ -27,6 +27,7 @@ Statuses: `new` (needs review), `active`, `skip`, `applied`, `interviewing`, `of
    - Add relevant jobs: `python3 jobs.py add company=.. title=.. loc=.. url=.. tier=.. exp=.. why=..`
    - Re-check existing `manual:` jobs' URLs; if a posting is gone, set `status=skip` (or `archived` if applied).
 4. Boards with status `error`/`empty`: if it's a 404, look for the company's new board URL and fix `companies.md`.
+4b. **X and LinkedIn posts (every run, user 2026-11-14)**: `jobs.py` covers LinkedIn job listings (company boards plus the "LinkedIn search: …" keyword boards), but hiring *posts* need WebSearch: run ~4 queries each with `allowed_domains=["x.com","twitter.com"]` and `["linkedin.com"]` (see `steps.md` step 7), date the hits with `python3 jobs.py postdate URL ...`, keep posts ≤ 14 days old, judge them against `criteria.md`, and add relevant ones with `jobs.py add` (url = the post).
 5. Report briefly: new relevant jobs (with tier), expired/archived, and board problems.
 
 ## Other requests

@@ -9,8 +9,11 @@ max_years: 1.5
 title_include: engineer|developer|\bsde\b|software|backend|platform|infrastructure|graduate|\bintern\b
 title_exclude: sales|solutions|support|account|manager|director|head of|\bvp\b|principal|(?<!technical )staff|lead|architect|senior|\bsr\.?\b|distinguished|designer|hardware|silicon|firmware|embedded|\bios\b|android|professional services|customer|field|recruit|\bhr\b|data scientist|forward deployed|intermediate|mid.level|\bii\b(?!.*\[early\])|\biii\b|\biv\b|engineer [234]\b|vice president|\bavp\b|\bsre\b|site reliability|reliability engineer|\btest|\bqa\b|quality (?:assurance|engineer)|\bsdet\b|in test\b|validation|verification
 company_exclude: ^(?:canonical|barclays)\b
+search_company_exclude: \b(?:infosys|tcs|tata consultancy|wipro|hcl|tech mahindra|cognizant|capgemini|accenture|ltimindtree|mphasis|birlasoft|ust|ntt data|hexaware|persistent systems|zensar|coforge|virtusa|ascendion|artech|edurun|talentrabbit|technogen|huntingcube|scoutit|jobgether|flexiple|crossover|turing|randstad|teksystems|adecco|quess|innovative information|data eminence|madgeek|vayuz|idx|bristlecone|exl|genpact|iris software|sopra steria|nagarro|mindtree|kpit|cyient|sonata|mastek|happiest minds|3i infotech|niit|rarr|recruit\w*|staffing|consult\w*|talent\w*|hiring|jobs|careers|placement\w*|manpower|solutions pvt)\b
 location_include: india|bengal|bangalore|pune|mumbai|hyderabad|delhi|gurgaon|gurugram|noida|chennai|apac|asia|anywhere|worldwide|global|^remote$|^remote remote$
 ```
+
+`search_company_exclude` applies only to the "LinkedIn search: …" keyword boards (matched against the employer name): IT-services firms, staffing agencies and job reposters, which flood keyword searches and pay below the 15 LPA floor. Product companies found there are still reviewed.
 
 ## Profile
 - Based in Pune, India. 2025 B.E. Computer Engineering grad.

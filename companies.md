@@ -33,6 +33,14 @@
 - Himalayas (remote, India, entry-level): https://himalayas.app/jobs/countries/india
 - Remotive (remote software-dev): https://remotive.com/remote-jobs/software-dev
 
+## LinkedIn keyword searches (all companies, India incl. remote-India, posted in the past week; added 2026-11-14)
+
+- LinkedIn search: software engineer: https://www.linkedin.com/jobs/search?keywords=software%20engineer&location=India&f_TPR=r604800
+- LinkedIn search: backend engineer: https://www.linkedin.com/jobs/search?keywords=backend%20engineer&location=India&f_TPR=r604800
+- LinkedIn search: java developer: https://www.linkedin.com/jobs/search?keywords=java%20developer&location=India&f_TPR=r604800
+- LinkedIn search: software development engineer: https://www.linkedin.com/jobs/search?keywords=software%20development%20engineer&location=India&f_TPR=r604800
+- LinkedIn search: associate software engineer: https://www.linkedin.com/jobs/search?keywords=associate%20software%20engineer&location=India&f_TPR=r604800
+
 ## India product / big-tech list (role, CTC in LPA)
 
 - Tower Research: https://boards.greenhouse.io/towerresearchcapital (44)
