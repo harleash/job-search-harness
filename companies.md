@@ -305,6 +305,8 @@
 - Broccoli AI: https://jobs.ashbyhq.com/broccoli
 - Genera: https://jobs.ashbyhq.com/genera
 - Supa Health: https://jobs.ashbyhq.com/supa
+- Secfix: https://jobs.ashbyhq.com/secfix
+- Pluang: https://pluanghrms.darwinbox.com/ms/candidate/careers
 - Revefi: https://jobs.lever.co/revefi
 - Bolster: https://jobs.lever.co/bolster
 - Warner Music Group: https://jobs.lever.co/wmg
