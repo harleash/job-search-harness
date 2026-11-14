@@ -36,4 +36,4 @@ Statuses: `new` (needs review), `active`, `skip`, `applied`, `interviewing`, `of
 - Changing what counts as relevant: edit `criteria.md` (prefilter regexes or judgment rules).
 
 ## Git
-After every change to the repo (fetch, review, set, edits to any file), commit everything with the current timestamp as the message: `git add -A && git commit -m "$(date '+%Y-%m-%d %H:%M:%S')"` (user, 2026-10-10).
+After every change to the repo (fetch, review, set, edits to any file), commit everything with the current timestamp as the message: `git add -A && git commit -m "$(date '+%Y-%m-%d %H:%M:%S')"` (user, 2026-10-10), then push: `git push` (remote `origin` = github.com/admiralpunk/job-search-harness, branch `master`; user, 2026-11-15).
