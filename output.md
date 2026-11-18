@@ -17,8 +17,8 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 | Good | Cisco | Software Engineer | High: large company, referral routes past the ATS | 2 Locations; India | 0 yrs minimum | 15–20 (Levels.fyi Cisco Bengaluru Grade 4 ₹18L) | Cisco SE (Hyderabad + 1), entry level | 2026-11-19 | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Hyderabad-India/Software-Engineer_2025113-1) |
 | Good | Cisco | Software Engineer | High: large company, referral routes past the ATS | Bangalore, India | 0–2+ yrs | 15–20 (Levels.fyi Cisco Bengaluru Grade 4 ₹18L) | Cisco SE, Python/TS, Kafka, K8s, AWS | 2026-11-19 | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031617) |
 | Good | Citi (CISPL) | Core Java Backend - Prime Brokerage Technology | High: large company, referral routes past the ATS | Pune Maharashtra India | not stated (mid-level wording) | ~18 (companies.md: Citi ₹18L) | Core Java backend, Prime Brokerage, Pune (local) | 2026-11-19 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Core-Java-Backend---Prime-Brokerage-Technology_261006016) |
-| Good | Citi (CISPL) | Junior Full Stack Engineer with AI | High: large company, referral routes past the ATS | DLF CYBERCITY 12B; India | 1–4 yrs | ~18 (companies.md: Citi ₹18L) | Junior full stack with AI, Gurgaon | 2026-11-19 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/DLF-CYBERCITY-12B/Junior-Full-Stack-Engineer-with-AI_261007456) |
 | Good | Citi (CISPL) | Junior Full Stack Engineer with AI | High: large company, referral routes past the ATS | Chennai Tamil Nadu India | 1–4 yrs | ~18 (companies.md: Citi ₹18L) | Junior full stack (Java/Spring/Python/React) with AI, Chennai | 2026-11-19 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Chennai-Tamil-Nadu-India/Junior-Full-Stack-Engineer-with-AI_261006954) |
+| Good | Citi (CISPL) | Junior Full Stack Engineer with AI | High: large company, referral routes past the ATS | DLF CYBERCITY 12B; India | 1–4 yrs | ~18 (companies.md: Citi ₹18L) | Junior full stack with AI, Gurgaon | 2026-11-19 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/DLF-CYBERCITY-12B/Junior-Full-Stack-Engineer-with-AI_261007456) |
 | Good | Google | Data Engineer [Early] | Very high: Google referrals get resume screens | Bengaluru, Karnataka, India | 1 yr in data analytics/warehousing | 30–45 (LeetCode Google L3 Bangalore ₹30–43L) | Early-career data engineer, Python, GenAI agents | 2026-11-19 | [Apply](https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer) |
 | Good | LinkedIn search: associate software engineer | Albertsons Companies India: Engineer Software - AI/Agentic AI [T500-30274] | High: large company, referral routes past the ATS | Bengaluru, Karnataka, India | 1–3 yrs | unverified | Agentic AI software engineer, Java/Python/TS | 2026-11-19 | [Apply](https://www.linkedin.com/jobs/view/4480479073) |
 | Good | LinkedIn search: associate software engineer | Asurion India GCC: Software Engineer - Data Engineering [T500-30853] | High: large company, referral routes past the ATS | Pune City, Maharashtra, India | 1–3 yrs | unverified for 1 yr (AmbitionBox Asurion SE ~3 yrs ₹48.9–54.1L) | Data engineering SE, Python/Kafka/AWS, Pune (local) | 2026-11-19 | [Apply](https://www.linkedin.com/jobs/view/4492007222) |
@@ -217,70 +217,47 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 ## Boards needing attention
 | Company | Status | Detail | Link |
 |---|---|---|---|
-| Acko | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=13250135&location=India |
 | Airoha Technology | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=110830&location=India |
-| Angel One | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=62215&location=India |
-| Apollo247 | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=31175966&location=India |
+| Apollo247 | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=31175966&location=India |
 | BYJU'S | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=2395365&location=India |
-| BharatPe | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=14510217&location=India |
 | BharatX | empty | 0 postings | https://apply.workable.com/bharatx |
 | Blinkit | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3497594&location=India |
-| ByteDance | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=6575553&location=India |
 | Canva | empty | 0 postings | https://careers.smartrecruiters.com/canva |
 | Citadel | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=163056&location=India |
-| ClearTax | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=75615949&location=India |
-| CleverTap | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=6611801&location=India |
-| Codemantra | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=125472&location=India |
-| Cogoport | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=13184718&location=India |
-| CoinDCX | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=28154426&location=India |
+| Codemantra | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=125472&location=India |
+| Cogoport | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=13184718&location=India |
 | Confluent | empty | 0 postings | https://jobs.ashbyhq.com/confluent |
-| Fareportal | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=89938&location=India |
 | Fastenal | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=111836107&location=India |
 | Fi Money | empty | 0 postings | https://jobs.lever.co/epifi |
-| Flexcar IDC | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=19632&location=India |
-| Flipkart | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=321062&location=India |
+| Flexcar IDC | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=19632&location=India |
 | Games24x7 | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=640119&location=India |
 | Gameskraft | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=14522920&location=India |
-| Gullak Money | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=81619019&location=India |
+| Gullak Money | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=81619019&location=India |
 | HashiCorp | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=2830763&location=India |
-| Human Holdings | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=11781429&location=India |
+| Human Holdings | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=11781429&location=India |
 | HyperVerge | empty | 0 postings | https://apply.workable.com/hyperverge |
 | IBM ISL | empty | 0 postings | https://www.ibm.com/careers/search |
-| INDmoney | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=14406593&location=India |
-| Infra.Market | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=85663012&location=India |
-| Innovaccer | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=2414538&location=India |
+| Infra.Market | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=85663012&location=India |
 | Junglee Games | empty | 0 postings | https://apply.workable.com/junglee-games |
 | Kaleyra | empty | 0 postings | https://apply.workable.com/kaleyra |
 | Komprise | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=6407291&location=India |
-| MSCI | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=6387&location=India |
-| MediaTek | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=17763&location=India |
 | Microsoft India | error | HTTPError: HTTP Error 429: Too Many Requests | https://apply.careers.microsoft.com/careers?domain=microsoft.com |
-| MoEngage | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=4800048&location=India |
-| Nomura | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=4440&location=India |
-| OYO | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=3716484&location=India |
+| OYO | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3716484&location=India |
 | OfBusiness | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=10485930&location=India |
-| Ola | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=101205678&location=India |
-| Pine Labs | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=554421&location=India |
+| Ola | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=101205678&location=India |
 | Plivo | error | HTTPError: HTTP Error 404: Not Found | https://jobs.lever.co/plivo |
 | Pluang | manual | read by Claude | https://pluanghrms.darwinbox.com/ms/candidate/careers |
 | Quadeye | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=10167707&location=India |
-| Rapido | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=10449749&location=India |
-| Richpanel | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=13686962&location=India |
 | SWYM | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3116089&location=India |
-| Setu | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=14601155&location=India |
 | Slice | empty | 0 postings | https://careers.smartrecruiters.com/slice1 |
 | Sorcero | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=27143444&location=India |
-| Sprinto | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=31215334&location=India |
 | Susquehanna (SIG) | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=214840&location=India |
 | Transak | manual | read by Claude | https://careers.transak.com |
-| Trilogy Innovations / CodeNation | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=3855736&location=India |
+| Trilogy Innovations / CodeNation | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3855736&location=India |
 | Two Sigma | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=27915&location=India |
-| UBS | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=1214&location=India |
 | Vahan | manual | read by Claude | https://www.vahan.ai/careers |
 | Voxela | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=82295043&location=India |
-| Yellow.ai | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=3882691&location=India |
-| Zepto | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=76108196&location=India |
+| Yellow.ai | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3882691&location=India |
 | Zerodha | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=2160857&location=India |
-| Zomato | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=422813&location=India |
-| nurture.farm | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=35932757&location=India |
-| smallcase | error | RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-lin | https://www.linkedin.com/jobs/search?f_C=10045202&location=India |
+| Zomato | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=422813&location=India |
+| nurture.farm | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=35932757&location=India |
