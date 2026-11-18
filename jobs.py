@@ -8,6 +8,8 @@ Workday, Oracle, SmartRecruiters, Eightfold, Jibe, Apple, Amazon and IBM are fet
 Usage:
   python jobs.py fetch                  # fetch boards, mark new jobs, expire missing ones
   python jobs.py fetch NAME ...         # refetch only these boards (exact names from companies.md)
+  python jobs.py fetch --skip-linkedin  # every board except LinkedIn ones (fast, ~5 min)
+  python jobs.py fetch --only-linkedin  # only LinkedIn boards (e.g. after LinkedIn rate-limited a run)
   python jobs.py review [--all]         # print condensed descriptions of 'new' jobs
   python jobs.py set ID key=value ...   # update fields (tier, status, exp, salary, referral, why, notes, title, loc, url, company)
   python jobs.py add key=value ...      # add a manual job (company, title, loc, url required)
@@ -24,7 +26,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
 from pathlib import Path
 
@@ -403,11 +405,19 @@ def fetch_recruitee(host):
 
 
 LINKEDIN_LOCK = threading.Lock()
+LINKEDIN_DOWN = threading.Event()  # set once LinkedIn keeps rate-limiting: later requests fail fast instead of backing off
+LINKEDIN_CAP = 300  # results paged per LinkedIn query (10 per request); see fetch_linkedin
+LINKEDIN_TRUNCATED = set()  # queries that hit LINKEDIN_CAP: their unseen jobs are checked before expiring
 
 
 def linkedin_get(url):
-    # LinkedIn's guest endpoints throttle bursts: serialise requests across boards and back off on 429
-    for attempt in range(7):
+    # LinkedIn's guest endpoints throttle bursts: serialise requests across boards and back off on 429.
+    # Backoff is 10+20+40+80 s; if a request still fails, LinkedIn is throttling the whole run, so every later
+    # LinkedIn request fails at once (boards report an error, their jobs stay untouched) instead of waiting
+    # ~10 minutes each (a 2026-11-19 run spent over an hour in backoff).
+    for attempt in range(5):
+        if LINKEDIN_DOWN.is_set():
+            raise RuntimeError("LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)")
         with LINKEDIN_LOCK:
             time.sleep(1.5)
             try:
@@ -415,7 +425,10 @@ def linkedin_get(url):
                 with urllib.request.urlopen(req, timeout=60) as r:
                     return r.read().decode("utf-8", "replace")
             except urllib.error.HTTPError as e:
-                if e.code not in (429, 999) or attempt == 6:
+                if e.code not in (429, 999):
+                    raise
+                if attempt == 4:
+                    LINKEDIN_DOWN.set()
                     raise
         time.sleep(10 * 2 ** attempt)
 
@@ -423,11 +436,24 @@ def linkedin_get(url):
 def fetch_linkedin(query, search=False):
     # Guest job search: one company in India (query "f_C=..&location=India") or a keyword search across companies
     # (query copied from the board URL: keywords, location, f_TPR=r604800 for "past week").
-    # The guest API ignores level/function filters (f_E); the prefilter does that. It returns 10 cards per page,
-    # so `start` must step by 10 (stepping by 25 skipped 15 of every 25 postings until 2026-11-14).
-    base = f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{query}"
+    # The guest API ignores level/function filters (f_E) and sortBy; the prefilter does the filtering. It returns
+    # 10 cards per page, so `start` must step by 10 (stepping by 25 skipped 15 of every 25 postings until 2026-11-14).
+    # Paging stops at LINKEDIN_CAP results (was 1000 until 2026-11-19: big boards took 100 requests each). A capped
+    # query without a date filter is re-run with f_TPR=r604800 (past week, which the guest API honours) so new
+    # postings beyond the cap are still found; the query is recorded in LINKEDIN_TRUNCATED so cmd_fetch doesn't
+    # expire jobs that were merely past the cap.
     seen = set()
-    for start in range(0, 1000, 10):
+    yield from linkedin_pages(query, search, seen)
+    if query in LINKEDIN_TRUNCATED and "f_TPR=" not in query:
+        yield from linkedin_pages(query + "&f_TPR=r604800", search, seen)
+
+
+def linkedin_pages(query, search, seen):
+    base = f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{query}"
+    for start in range(0, LINKEDIN_CAP + 10, 10):
+        if start == LINKEDIN_CAP:
+            LINKEDIN_TRUNCATED.add(query)
+            break
         cards = re.split(r"<li>", linkedin_get(f"{base}&start={start}"))[1:]
         for c in cards:
             jid = re.search(r"urn:li:jobPosting:(\d+)", c)
@@ -461,6 +487,11 @@ def linkedin_closed(job_id):
     except urllib.error.HTTPError as e:
         return e.code in (404, 410)
     return "No longer accepting applications" in h
+
+
+def linkedin_query(board):
+    # the guest-API query string for a LinkedIn board (company board or keyword search)
+    return f"f_C={board[2]}&location=India" if board[1] == "linkedin" else search_query(board[3])
 
 
 def search_query(url):
@@ -526,7 +557,10 @@ def fetch_darwinbox(host):
         jobs = m.get("jobs", [])
         for j in jobs:
             lo, hi = j.get("experience_from_num"), j.get("experience_to_num")
-            loc = "; ".join(j.get("officelocation_show_arr") or j.get("officelocation_arr") or []) or "India"
+            locs = j.get("officelocation_show_arr") or j.get("officelocation_arr") or []
+            if isinstance(locs, str):  # some tenants (RED Health) send one string, which "; ".join split into letters
+                locs = [locs]
+            loc = "; ".join(locs) or "India"
             yield dict(id=j["id"], title=j.get("designation_display_name") or j.get("title", ""), loc=f"{loc}; India",
                        url=f"https://{host}/ms/candidate/careers/{j['id']}",
                        desc=f"Experience: {lo}-{hi} years" if lo not in (None, "") else "")
@@ -797,10 +831,8 @@ def fetch_board(board):
         yield from fetch_recruitee(token)
     elif ats == "gem":
         yield from fetch_gem(token)
-    elif ats == "linkedin":
-        yield from fetch_linkedin(f"f_C={token}&location=India")
-    elif ats == "linkedin-search":
-        yield from fetch_linkedin(search_query(board[3]), search=True)
+    elif ats in ("linkedin", "linkedin-search"):
+        yield from fetch_linkedin(linkedin_query(board), search=ats == "linkedin-search")
     elif ats == "google":
         yield from fetch_google()
     elif ats == "keka":
@@ -842,8 +874,12 @@ def fetch_board(board):
         yield from fetch_remotive()
 
 
-def cmd_fetch(only=None):
-    # only: board names to refetch (others keep their jobs and board status), e.g. after rate-limit errors
+def cmd_fetch(only=None, linkedin=None):
+    # only: board names to refetch (others keep their jobs and board status), e.g. after rate-limit errors.
+    # linkedin: None = all boards, False = skip LinkedIn boards, True = only LinkedIn boards.
+    # LinkedIn boards run one at a time in their own worker (their requests are serialised anyway), while the
+    # other boards use 8 workers alongside, so slow LinkedIn paging no longer holds up the rest. Each board is
+    # applied, saved and printed as soon as it finishes (new jobs included), so an interrupted run keeps its work.
     st = load()
     cfg = parse_prefilter()
     boards = parse_companies()
@@ -851,12 +887,14 @@ def cmd_fetch(only=None):
     known = set(st["jobs"])
     # LinkedIn job IDs already tracked from any LinkedIn board, so keyword searches don't re-add company-board jobs
     linkedin_ids = {k.rsplit(":", 1)[1] for k in known if k.startswith("linkedin")}
+    is_li = lambda b: b[1] in ("linkedin", "linkedin-search")
 
     def run(b):
+        t0 = time.time()
         try:
             jobs = list(fetch_board(b))
         except Exception as e:  # network/HTTP errors: board reported, its jobs left untouched
-            return b, None, f"{type(e).__name__}: {e}"
+            return b, None, f"{type(e).__name__}: {e}", False, time.time() - t0
         # new jobs: title/location prefilter first, then (lazily fetched) description for the years check
         key = f"{b[1]}:{b[2]}"
         for j in jobs:
@@ -873,33 +911,35 @@ def cmd_fetch(only=None):
                 except Exception:
                     j["desc"] = ""
             j["keep"] = passes_years(cfg, j.get("desc", ""))
-        return b, jobs, None
+        truncated = is_li(b) and linkedin_query(b) in LINKEDIN_TRUNCATED
+        return b, jobs, None, truncated, time.time() - t0
 
-    api_boards = [b for b in boards if b[1] != "manual" and (not only or b[0].lower() in only)]
-    with ThreadPoolExecutor(8) as ex:
-        results = list(ex.map(run, api_boards))
-
-    new, expired, archived = [], [], []
+    api_boards = [b for b in boards if b[1] != "manual" and (not only or b[0].lower() in only)
+                  and (linkedin is None or is_li(b) == linkedin)]
     names = {b[0] for b in boards}
-    board_status = {n: v for n, v in st.get("boards", {}).items() if n in names} if only else {}
-    for (name, ats, token, url), jobs, err in results:
+    # keep previous statuses until each board reports again (a full run overwrites every API board)
+    board_status = {n: v for n, v in st.get("boards", {}).items() if n in names}
+    new, expired, archived = [], [], []
+    n_li = sum(map(is_li, api_boards))
+    print(f"Fetching {len(api_boards)} boards ({n_li} LinkedIn, one at a time; the rest 8 at a time)", flush=True)
+
+    def apply(result):
+        (name, ats, token, url), jobs, err, truncated, secs = result
         key = f"{ats}:{token}"
         if err:
             board_status[name] = {"url": url, "status": "error", "detail": err}
-            continue
+            return f"ERROR {err[:120]}", []
         board_status[name] = {"url": url, "status": "ok" if jobs else "empty",
-                              "detail": f"{len(jobs)} postings"}
-        live = {}
-        for j in jobs:
-            jid = f"{key}:{j['id']}"
-            live[jid] = j
+                              "detail": f"{len(jobs)} postings" + (f" (first {LINKEDIN_CAP} + past week)" if truncated else "")}
+        live = {f"{key}:{j['id']}": j for j in jobs}
+        n_exp = 0
         # expire jobs from this board that are no longer listed
         for jid, rec in list(st["jobs"].items()):
             if rec.get("board") != key or jid in live:
                 continue
-            if ats == "linkedin-search":
-                # a search only lists recent postings: drop old skipped records quietly, and expire
-                # the others only when LinkedIn says the posting is closed
+            if ats == "linkedin-search" or truncated:
+                # a search (or a board cut off at LINKEDIN_CAP) doesn't list every open posting: drop old skipped
+                # records quietly, and expire the others only when LinkedIn says the posting is closed
                 if rec["status"] == "skip":
                     if (date.today() - date.fromisoformat(rec.get("last_seen", TODAY))).days > 21:
                         del st["jobs"][jid]
@@ -917,9 +957,11 @@ def cmd_fetch(only=None):
                 archived.append(jid)
             elif rec["status"] != "archived" and rec["status"] != "rejected":
                 expired.append(f"{rec['company']} | {rec['title']}")
+                n_exp += 1
                 del st["jobs"][jid]
                 (CACHE / f"{safe(jid)}.txt").unlink(missing_ok=True)
         # update existing, add new prefiltered jobs
+        added = []
         for jid, j in live.items():
             if jid in st["jobs"]:
                 st["jobs"][jid].update(title=j["title"], loc=j["loc"], url=j["url"], last_seen=TODAY)
@@ -929,12 +971,38 @@ def cmd_fetch(only=None):
                                        first_seen=TODAY, last_seen=TODAY)
                 (CACHE / f"{safe(jid)}.txt").write_text(j["desc"])
                 new.append(jid)
+                added.append(jid)
+        summary = f"{len(jobs)} postings, {len(added)} new" + (f", {n_exp} expired" if n_exp else "")
+        return f"{summary} ({secs:.0f}s)", added
+
+    li_ex, ex = ThreadPoolExecutor(1), ThreadPoolExecutor(8)
+    futures = [(li_ex if is_li(b) else ex).submit(run, b) for b in api_boards]
+    done = 0
+    try:
+        for fut in as_completed(futures):
+            result = fut.result()
+            line, added = apply(result)
+            done += 1
+            print(f"[{done:>3}/{len(api_boards)}] {result[0][0]}: {line}", flush=True)
+            for jid in added:
+                j = st["jobs"][jid]
+                print(f"      NEW  {j['company']} | {j['title']} | {j['loc'][:60]} | {j['url']}", flush=True)
+            st["boards"] = board_status
+            save(st)
+    finally:
+        for e in (li_ex, ex):
+            e.shutdown(wait=False, cancel_futures=True)
 
     for name, ats, _, url in boards:
         if ats == "manual":
             board_status[name] = {"url": url, "status": "manual", "detail": "read by Claude"}
 
     st["boards"] = board_status
+    if (only or linkedin is not None) and st.get("last_run") == TODAY:
+        # a same-day partial refetch adds to the day's changes instead of hiding the full run's new jobs
+        prev = st.get("last_changes", {})
+        new, expired, archived = (prev.get("new", []) + new, prev.get("expired", []) + expired,
+                                  prev.get("archived", []) + archived)
     st["last_run"] = TODAY
     st["last_changes"] = {"new": new, "expired": expired, "archived": archived}
     save(st)
@@ -1131,7 +1199,8 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     cmd, rest = a[0], a[1:]
     if cmd == "fetch":
-        cmd_fetch({n.lower() for n in rest} or None)
+        li = False if "--skip-linkedin" in rest else True if "--only-linkedin" in rest else None
+        cmd_fetch({n.lower() for n in rest if not n.startswith("--")} or None, li)
     elif cmd == "review":
         cmd_review("--all" in rest)
     elif cmd == "set":
