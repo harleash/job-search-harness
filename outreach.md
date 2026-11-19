@@ -7,7 +7,7 @@ Do not contact companies whose postings forbid it (e.g. Secfix: applications onl
 | Company | City / remote | Why reach out now | What's posted today | How to reach |
 |---|---|---|---|---|
 | RevRag AI | Bengaluru, on-site | AI agents for BFSI apps (PhonePe, Razorpay, Motilal Oswal); hiring 8 engineering roles but nothing between interns and SDE 2 (4–6 yrs) | Backend intern, SDE 2, leads | revrag.ai/careers; founders say "direct line to the founders" |
-| Vahan.ai | Bengaluru, WFO | YC S19, Series B; careers page says "Don't see a role for you? Write to us anyway" | SDE 2 Backend (2+ yrs), Senior Backend | hr@vahan.ai (on the careers page) |
+| Vahan.ai | Bengaluru, WFO | YC S19, Series B; careers page says "Don't see a role for you? Write to us anyway" | SDE 2 Backend (2+ yrs), Senior Backend; an X post (2026-11-18) says SDE 1/SDE 2 Backend (Node.js), freshers to 4+ yrs, via a Google Form | hr@vahan.ai (on the careers page); the LinkedIn "Software Engineer" job is already in output.md |
 | Clueso | Bengaluru | AI video platform, raised $10M (Dharana Capital, Oct 2026); no engineering roles posted yet | Designer, marketer, AE | founders on LinkedIn |
 | Desible.ai | Bengaluru (onsite/remote filter on site) | Voice-AI for insurance/BFSI, raised ₹32 Cr seed-plus (Prime VP, Nov 2026); has a "Join Talent Pool" form | Prompt Engineer + non-tech roles | desible.ai/careers → Join Talent Pool |
 | RapidCanvas | Remote – India | AI-agent platform, raised $29M (Vertex, Oct 2026); remote-first with India roles | AI Engineer (Customer Facing) – Remote India, Lead SDET – Remote India | rapidcanvas.ai/careers (apply to the AI Engineer role, mention backend) |
@@ -19,6 +19,7 @@ Do not contact companies whose postings forbid it (e.g. Secfix: applications onl
 | Cent | Bengaluru | Preventive health (AI-led full-body scans) by Practo co-founder Shashank ND, $15M Series A (Blume, SPC; Oct 2026), just acquired an AI radiology platform | no engineering roles found | Shashank ND / Anshul Khandelwal / Arpit Garg on LinkedIn or X (@shashanknd) |
 | EloElo Group | Bengaluru | Consumer AI/entertainment, $80M Series C (Nov 2026) | Mobile Developer SDE 1 & SDE 2 (Jobaaj, last week); backend roles were 2–5 yrs and are closed | Instahyre / NextLeap; Glassdoor SE median ₹12L |
 | Peppermint Robotics | Pune (local, on-site) | Robotics, ₹100 Cr pre-Series B (pi Ventures, Crane; Nov 2026); scaling fleet orchestration from 20 to 100 robots per site, field tooling | no live openings listed; page says "Don't see a matching role? Send your resume" | hr@peppermintrobotics.com (on the careers page) |
+| Dyeus | Mumbai / remote | AI companion app (astrology + Jungian psychology + journaling); founders posted "Founding Engineer, immediate joiners" on r/Bangalorestartups (2026-10-28) at ₹1.5L/month + 0.5% equity; a later LinkedIn post asks 3–6 yrs for a Founding Engineer (Architecture) | Founding Engineer (SDE) on Cutshort, remote, 10–15 LPA (older listing) | founder Harshit J. on LinkedIn; Cutshort |
 
 ## Where to find more remote ones
 - Hacker News "Who wants to be hired?" (monthly): post there, and read "Who is hiring?" for "Remote (worldwide)" startups (already fetched by `jobs.py`).

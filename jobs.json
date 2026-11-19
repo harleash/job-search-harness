@@ -1,12 +1,12 @@
 {
  "boards": {
   "AMD": {
-   "detail": "215 postings",
+   "detail": "210 postings",
    "status": "ok",
    "url": "https://careers.amd.com/careers-home/jobs"
   },
   "Abnormal Security": {
-   "detail": "89 postings",
+   "detail": "88 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/abnormalsecurity"
   },
@@ -16,17 +16,17 @@
    "url": "https://jobs.lever.co/acceldata"
   },
   "Acko": {
-   "detail": "23 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=13250135&location=India"
   },
   "Addepar": {
-   "detail": "118 postings",
+   "detail": "120 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/addepar1"
   },
   "Adobe": {
-   "detail": "36 postings",
+   "detail": "37 postings",
    "status": "ok",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
   },
@@ -51,7 +51,7 @@
    "url": "https://airasia.wd3.myworkdayjobs.com/careers"
   },
   "Airbnb": {
-   "detail": "200 postings",
+   "detail": "197 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/airbnb"
   },
@@ -61,7 +61,7 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=110830&location=India"
   },
   "Akamai": {
-   "detail": "26 postings",
+   "detail": "23 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=3925&location=India"
   },
@@ -76,28 +76,28 @@
    "url": "https://amagi.mynexthire.com/employer/jobs"
   },
   "Amazon": {
-   "detail": "360 postings",
+   "detail": "358 postings",
    "status": "ok",
    "url": "https://www.amazon.jobs/en"
   },
   "American Express": {
-   "detail": "104 postings",
+   "detail": "127 postings",
    "status": "ok",
    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
   },
   "Angel One": {
-   "detail": "8 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=62215&location=India"
   },
   "Anthropic": {
-   "detail": "646 postings",
+   "detail": "638 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/anthropic"
   },
   "Apollo247": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=31175966&location=India"
   },
   "Apple": {
@@ -126,17 +126,17 @@
    "url": "https://jobs.ashbyhq.com/atlan"
   },
   "Atlassian": {
-   "detail": "264 postings",
+   "detail": "261 postings",
    "status": "ok",
    "url": "https://www.atlassian.com/company/careers/all-jobs?team=Engineering"
   },
   "Autodesk": {
-   "detail": "2 postings",
+   "detail": "1 postings",
    "status": "ok",
    "url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
   },
   "BNY Mellon": {
-   "detail": "122 postings",
+   "detail": "127 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=162750&location=India"
   },
@@ -146,8 +146,8 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=2395365&location=India"
   },
   "BharatPe": {
-   "detail": "12 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=14510217&location=India"
   },
   "BharatX": {
@@ -186,12 +186,12 @@
    "url": "https://jobs.lever.co/bolster"
   },
   "Booking.com": {
-   "detail": "20 postings",
+   "detail": "22 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=10198247&location=India"
   },
   "Bosch Global Software Technologies": {
-   "detail": "652 postings",
+   "detail": "668 postings",
    "status": "ok",
    "url": "https://careers.smartrecruiters.com/BoschGroup"
   },
@@ -201,7 +201,7 @@
    "url": "https://jobs.ashbyhq.com/broccoli"
   },
   "BrowserStack": {
-   "detail": "29 postings",
+   "detail": "30 postings",
    "status": "ok",
    "url": "https://browserstack.wd3.myworkdayjobs.com/External"
   },
@@ -211,8 +211,8 @@
    "url": "https://jobs.ashbyhq.com/buffer"
   },
   "ByteDance": {
-   "detail": "5 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=6575553&location=India"
   },
   "CRED": {
@@ -226,7 +226,7 @@
    "url": "https://careers.smartrecruiters.com/canva"
   },
   "Capital One": {
-   "detail": "15 postings",
+   "detail": "16 postings",
    "status": "ok",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One"
   },
@@ -246,7 +246,7 @@
    "url": "https://boards.greenhouse.io/celigo"
   },
   "Chargebee": {
-   "detail": "17 postings",
+   "detail": "16 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=2277385&location=India"
   },
@@ -266,27 +266,27 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=15259345&location=India"
   },
   "Citi (CISPL)": {
-   "detail": "930 postings",
+   "detail": "947 postings",
    "status": "ok",
    "url": "https://citi.wd5.myworkdayjobs.com/2"
   },
   "ClearTax": {
-   "detail": "1 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=75615949&location=India"
   },
   "CleverTap": {
-   "detail": "14 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=6611801&location=India"
   },
   "Cloudbeds": {
-   "detail": "44 postings",
+   "detail": "45 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/cloudbeds"
   },
   "Cloudera": {
-   "detail": "3 postings",
+   "detail": "4 postings",
    "status": "ok",
    "url": "https://cloudera.wd5.myworkdayjobs.com/External_Career"
   },
@@ -296,13 +296,13 @@
    "url": "https://boards.greenhouse.io/cloudflare"
   },
   "Codemantra": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=125472&location=India"
   },
   "Cogoport": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=13184718&location=India"
   },
   "Cohesity": {
@@ -311,8 +311,8 @@
    "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers"
   },
   "CoinDCX": {
-   "detail": "50 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=28154426&location=India"
   },
   "Coinbase": {
@@ -321,12 +321,12 @@
    "url": "https://boards.greenhouse.io/coinbase"
   },
   "Commvault": {
-   "detail": "54 postings",
+   "detail": "56 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/commvault"
   },
   "Composio": {
-   "detail": "32 postings",
+   "detail": "30 postings",
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/composio"
   },
@@ -336,7 +336,7 @@
    "url": "https://jobs.ashbyhq.com/confluent"
   },
   "ConnectWise": {
-   "detail": "45 postings",
+   "detail": "46 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/connectwise"
   },
@@ -351,37 +351,37 @@
    "url": "https://jobs.ashbyhq.com/contra"
   },
   "Coupang": {
-   "detail": "686 postings",
+   "detail": "680 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/coupang"
   },
   "Cradlepoint": {
-   "detail": "115 postings",
+   "detail": "129 postings",
    "status": "ok",
    "url": "https://jobs.ericsson.com/careers?domain=ericsson.com"
   },
   "CrowdStrike": {
-   "detail": "27 postings",
+   "detail": "25 postings",
    "status": "ok",
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"
   },
   "Cure.fit": {
-   "detail": "58 postings",
+   "detail": "62 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=13188703&location=India"
   },
   "DE Shaw & Co": {
-   "detail": "121 postings",
+   "detail": "124 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=2408262&location=India"
   },
   "Databricks": {
-   "detail": "899 postings",
+   "detail": "904 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/databricks"
   },
   "Datadog": {
-   "detail": "380 postings",
+   "detail": "379 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/datadog"
   },
@@ -391,13 +391,13 @@
    "url": "https://boards.greenhouse.io/dialpad"
   },
   "DigitalOcean": {
-   "detail": "135 postings",
+   "detail": "133 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/digitalocean98"
   },
   "Disney+ Hotstar": {
-   "detail": "5 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=105490663&location=India"
   },
   "Docker": {
@@ -426,8 +426,8 @@
    "url": "https://boards.greenhouse.io/druva"
   },
   "Dynatrace": {
-   "detail": "9 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=125999&location=India"
   },
   "EarnIn": {
@@ -436,12 +436,12 @@
    "url": "https://boards.greenhouse.io/earnin"
   },
   "Elastic": {
-   "detail": "375 postings",
+   "detail": "373 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/elastic"
   },
   "Electronic Arts": {
-   "detail": "13 postings",
+   "detail": "16 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=1449&location=India"
   },
@@ -456,18 +456,18 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=491089&location=India"
   },
   "Expedia Group": {
-   "detail": "7 postings",
+   "detail": "8 postings",
    "status": "ok",
    "url": "https://expedia.wd108.myworkdayjobs.com/search"
   },
   "Faire": {
-   "detail": "70 postings",
+   "detail": "71 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/faire"
   },
   "Fareportal": {
-   "detail": "5 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=89938&location=India"
   },
   "Fastenal": {
@@ -481,32 +481,32 @@
    "url": "https://jobs.lever.co/epifi"
   },
   "Fidelity Investments": {
-   "detail": "15 postings",
+   "detail": "13 postings",
    "status": "ok",
    "url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers"
   },
   "Figma": {
-   "detail": "142 postings",
+   "detail": "143 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/figma"
   },
   "Flexcar IDC": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=19632&location=India"
   },
   "Flipkart": {
-   "detail": "14 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=321062&location=India"
   },
   "Fortinet": {
-   "detail": "35 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=6460&location=India"
   },
   "Freshworks": {
-   "detail": "25 postings",
+   "detail": "30 postings",
    "status": "ok",
    "url": "https://careers.smartrecruiters.com/freshworks"
   },
@@ -516,7 +516,7 @@
    "url": "https://boards.greenhouse.io/fundedclub"
   },
   "GHX": {
-   "detail": "32 postings",
+   "detail": "33 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/globalhealthcareexchangeinc"
   },
@@ -526,13 +526,13 @@
    "url": "https://jobs.ashbyhq.com/gainsight"
   },
   "Games24x7": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=640119&location=India"
   },
   "Gameskraft": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=14522920&location=India"
   },
   "Genera": {
@@ -541,17 +541,17 @@
    "url": "https://jobs.ashbyhq.com/genera"
   },
   "GitLab": {
-   "detail": "250 postings",
+   "detail": "248 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/gitlab"
   },
   "Glean": {
-   "detail": "124 postings",
+   "detail": "122 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/gleanwork"
   },
   "Goldman Sachs": {
-   "detail": "105 postings",
+   "detail": "106 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=1382&location=India"
   },
@@ -571,8 +571,8 @@
    "url": "https://boards.greenhouse.io/groww"
   },
   "Gullak Money": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=81619019&location=India"
   },
   "Gushwork": {
@@ -616,33 +616,33 @@
    "url": "https://jobs.lever.co/hevodata"
   },
   "Hewlett Packard Enterprise": {
-   "detail": "357 postings",
+   "detail": "338 postings",
    "status": "ok",
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe"
   },
   "HighRadius": {
-   "detail": "68 postings",
+   "detail": "64 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/highradius"
   },
   "Himalayas (remote, India, entry-level)": {
-   "detail": "132 postings",
+   "detail": "126 postings",
    "status": "ok",
    "url": "https://himalayas.app/jobs/countries/india"
   },
   "HubSpot": {
-   "detail": "1 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=68529&location=India"
   },
   "Hudson River Trading": {
-   "detail": "85 postings",
+   "detail": "86 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/wehrtyou"
   },
   "Human Holdings": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=11781429&location=India"
   },
   "HyperVerge": {
@@ -656,47 +656,47 @@
    "url": "https://www.ibm.com/careers/search"
   },
   "INDmoney": {
-   "detail": "9 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=14406593&location=India"
   },
   "InMobi": {
-   "detail": "75 postings",
+   "detail": "78 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/inmobi"
   },
   "Infra.Market": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=85663012&location=India"
   },
   "Innovaccer": {
-   "detail": "61 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=2414538&location=India"
   },
   "Instawork": {
-   "detail": "53 postings",
+   "detail": "54 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/instawork"
   },
   "Intel": {
-   "detail": "104 postings",
+   "detail": "108 postings",
    "status": "ok",
    "url": "https://intel.wd1.myworkdayjobs.com/External"
   },
   "Intuit": {
-   "detail": "31 postings",
+   "detail": "32 postings",
    "status": "ok",
    "url": "https://jobs.intuit.com/search-jobs/India/27595/2/1269750/22/79/50/2"
   },
   "JFrog": {
-   "detail": "77 postings",
+   "detail": "78 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/jfrog"
   },
   "JPMorgan Chase": {
-   "detail": "302 postings",
+   "detail": "300 postings",
    "status": "ok",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001"
   },
@@ -716,7 +716,7 @@
    "url": "https://changejar.applytojob.com/apply"
   },
   "Jio": {
-   "detail": "69 postings",
+   "detail": "72 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=10173825&location=India"
   },
@@ -751,8 +751,8 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=6407291&location=India"
   },
   "Kotak Mahindra Bank": {
-   "detail": "373 postings (first 300 + past week)",
-   "status": "ok",
+   "detail": "HTTPError: HTTP Error 429: Too Many Requests",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=5632&location=India"
   },
   "Kutumb": {
@@ -766,33 +766,33 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=6472988&location=India"
   },
   "LinkedIn": {
-   "detail": "40 postings",
+   "detail": "39 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=1337&location=India"
   },
   "LinkedIn search: associate software engineer": {
-   "detail": "298 postings (first 300 + past week)",
+   "detail": "300 postings (first 300 + past week)",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?keywords=associate%20software%20engineer&location=India&f_TPR=r604800"
   },
   "LinkedIn search: backend engineer": {
-   "detail": "300 postings (first 300 + past week)",
-   "status": "ok",
+   "detail": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?keywords=backend%20engineer&location=India&f_TPR=r604800"
   },
   "LinkedIn search: java developer": {
-   "detail": "294 postings (first 300 + past week)",
-   "status": "ok",
+   "detail": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?keywords=java%20developer&location=India&f_TPR=r604800"
   },
   "LinkedIn search: software development engineer": {
-   "detail": "297 postings (first 300 + past week)",
+   "detail": "284 postings (first 300 + past week)",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?keywords=software%20development%20engineer&location=India&f_TPR=r604800"
   },
   "LinkedIn search: software engineer": {
-   "detail": "290 postings (first 300 + past week)",
-   "status": "ok",
+   "detail": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?keywords=software%20engineer&location=India&f_TPR=r604800"
   },
   "LogicGate": {
@@ -801,27 +801,27 @@
    "url": "https://boards.greenhouse.io/logicgate"
   },
   "MSCI": {
-   "detail": "24 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=6387&location=India"
   },
   "MakeMyTrip": {
-   "detail": "59 postings",
+   "detail": "65 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=35113&location=India"
   },
   "Marvell": {
-   "detail": "42 postings",
+   "detail": "44 postings",
    "status": "ok",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers"
   },
   "Mastercard": {
-   "detail": "173 postings",
+   "detail": "163 postings",
    "status": "ok",
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
   },
   "MathWorks India": {
-   "detail": "26 postings",
+   "detail": "25 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=1194036&location=India"
   },
@@ -831,17 +831,17 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=47129&location=India"
   },
   "Media.net": {
-   "detail": "28 postings",
+   "detail": "29 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=862672&location=India"
   },
   "MediaTek": {
-   "detail": "25 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=17763&location=India"
   },
   "Meesho": {
-   "detail": "47 postings",
+   "detail": "48 postings",
    "status": "ok",
    "url": "https://jobs.lever.co/meesho"
   },
@@ -851,12 +851,12 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=10667&location=India"
   },
   "Micron": {
-   "detail": "313 postings",
+   "detail": "315 postings",
    "status": "ok",
    "url": "https://micron.eightfold.ai/careers?domain=micron.com"
   },
   "Microsoft India": {
-   "detail": "HTTPError: HTTP Error 429: Too Many Requests",
+   "detail": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
    "status": "error",
    "url": "https://apply.careers.microsoft.com/careers?domain=microsoft.com"
   },
@@ -876,17 +876,17 @@
    "url": "https://jobs.lever.co/MissionWired"
   },
   "MoEngage": {
-   "detail": "10 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=4800048&location=India"
   },
   "MongoDB": {
-   "detail": "401 postings",
+   "detail": "403 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/mongodb"
   },
   "Morgan Stanley": {
-   "detail": "79 postings",
+   "detail": "80 postings",
    "status": "ok",
    "url": "https://morganstanley.eightfold.ai/careers?domain=morganstanley.com"
   },
@@ -906,8 +906,8 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=13746142&location=India"
   },
   "Navi": {
-   "detail": "61 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=40662386&location=India"
   },
   "Netflix": {
@@ -916,18 +916,18 @@
    "url": "https://explore.jobs.netflix.net/careers?domain=netflix.com"
   },
   "Netomi": {
-   "detail": "19 postings",
+   "detail": "18 postings",
    "status": "ok",
    "url": "https://jobs.lever.co/netomi"
   },
   "New Relic": {
-   "detail": "43 postings",
+   "detail": "41 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/newrelic"
   },
   "Nomura": {
-   "detail": "13 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=4440&location=India"
   },
   "Notion": {
@@ -936,12 +936,12 @@
    "url": "https://jobs.ashbyhq.com/notion"
   },
   "Nutanix": {
-   "detail": "54 postings",
-   "status": "ok",
+   "detail": "HTTPError: HTTP Error 429: Too Many Requests",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=735085&location=India"
   },
   "Nvidia": {
-   "detail": "241 postings",
+   "detail": "242 postings",
    "status": "ok",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
   },
@@ -951,8 +951,8 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=3545422&location=India"
   },
   "OYO": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=3716484&location=India"
   },
   "Observe.AI": {
@@ -966,13 +966,13 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=10485930&location=India"
   },
   "Okta": {
-   "detail": "363 postings",
+   "detail": "365 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/okta"
   },
   "Ola": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=101205678&location=India"
   },
   "OpenAI": {
@@ -986,12 +986,12 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=13216&location=India"
   },
   "Oracle": {
-   "detail": "324 postings",
+   "detail": "333 postings",
    "status": "ok",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001"
   },
   "Palo Alto Networks": {
-   "detail": "146 postings",
+   "detail": "156 postings",
    "status": "ok",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers"
   },
@@ -1001,7 +1001,7 @@
    "url": "https://jobs.ashbyhq.com/patreon"
   },
   "PayPal": {
-   "detail": "22 postings",
+   "detail": "24 postings",
    "status": "ok",
    "url": "https://paypal.eightfold.ai/careers?domain=paypal.com"
   },
@@ -1011,18 +1011,18 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=2046824&location=India"
   },
   "Paytm": {
-   "detail": "194 postings",
+   "detail": "197 postings",
    "status": "ok",
    "url": "https://jobs.lever.co/paytm"
   },
   "PhonePe": {
-   "detail": "120 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=10479149&location=India"
   },
   "Pine Labs": {
-   "detail": "22 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=554421&location=India"
   },
   "Plivo": {
@@ -1051,17 +1051,17 @@
    "url": "https://postman.wd108.myworkdayjobs.com/careers"
   },
   "Providence": {
-   "detail": "78 postings",
+   "detail": "79 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=68518009&location=India"
   },
   "Publicis Sapient": {
-   "detail": "78 postings",
+   "detail": "79 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=10801655&location=India"
   },
   "Pure Storage (Everpure)": {
-   "detail": "383 postings",
+   "detail": "393 postings",
    "status": "ok",
    "url": "https://job-boards.greenhouse.io/purestorage"
   },
@@ -1071,7 +1071,7 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=10167707&location=India"
   },
   "Qualcomm": {
-   "detail": "543 postings",
+   "detail": "547 postings",
    "status": "ok",
    "url": "https://careers.qualcomm.com/careers?domain=qualcomm.com"
   },
@@ -1086,12 +1086,12 @@
    "url": "https://redhealth.darwinbox.in/ms/candidate/careers"
   },
   "Rapido": {
-   "detail": "6 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=10449749&location=India"
   },
   "Razorpay": {
-   "detail": "28 postings",
+   "detail": "30 postings",
    "status": "ok",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited"
   },
@@ -1101,22 +1101,22 @@
    "url": "https://remotive.com/remote-jobs/software-dev"
   },
   "Revefi": {
-   "detail": "4 postings",
+   "detail": "5 postings",
    "status": "ok",
    "url": "https://jobs.lever.co/revefi"
   },
   "Richpanel": {
-   "detail": "4 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=13686962&location=India"
   },
   "Rippling": {
-   "detail": "102 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=17988315&location=India"
   },
   "Rubrik": {
-   "detail": "200 postings",
+   "detail": "202 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/rubrik"
   },
@@ -1126,7 +1126,7 @@
    "url": "https://jobs.lever.co/safe"
   },
   "SAP Labs": {
-   "detail": "66 postings",
+   "detail": "67 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=1115&location=India"
   },
@@ -1136,12 +1136,12 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=3116089&location=India"
   },
   "Sabre": {
-   "detail": "32 postings",
+   "detail": "30 postings",
    "status": "ok",
    "url": "https://sabre.wd1.myworkdayjobs.com/SabreJobs"
   },
   "Salesforce": {
-   "detail": "97 postings",
+   "detail": "104 postings",
    "status": "ok",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
   },
@@ -1151,7 +1151,7 @@
    "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers"
   },
   "Sarvam AI": {
-   "detail": "48 postings",
+   "detail": "43 postings",
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/sarvam"
   },
@@ -1176,8 +1176,8 @@
    "url": "https://careers.smartrecruiters.com/servicenow"
   },
   "Setu": {
-   "detail": "4 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=14601155&location=India"
   },
   "ShareChat": {
@@ -1196,7 +1196,7 @@
    "url": "https://jobs.ashbyhq.com/signoz"
   },
   "Sigmoid": {
-   "detail": "43 postings",
+   "detail": "45 postings",
    "status": "ok",
    "url": "https://job-boards.greenhouse.io/sigmoid"
   },
@@ -1221,7 +1221,7 @@
    "url": "https://jobs.lever.co/smarsh"
   },
   "Snowflake": {
-   "detail": "376 postings",
+   "detail": "377 postings",
    "status": "ok",
    "url": "https://jobs.ashbyhq.com/snowflake"
   },
@@ -1246,8 +1246,8 @@
    "url": "https://sprinklr.wd1.myworkdayjobs.com/careers"
   },
   "Sprinto": {
-   "detail": "25 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=31215334&location=India"
   },
   "SquadStack": {
@@ -1271,7 +1271,7 @@
    "url": "https://boards.greenhouse.io/stratainformationgroup"
   },
   "Stripe": {
-   "detail": "785 postings",
+   "detail": "780 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/stripe"
   },
@@ -1286,7 +1286,7 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=214840&location=India"
   },
   "Swiggy": {
-   "detail": "178 postings",
+   "detail": "179 postings",
    "status": "ok",
    "url": "https://careers.smartrecruiters.com/swiggy"
   },
@@ -1301,18 +1301,18 @@
    "url": "https://jobs.ashbyhq.com/tekion"
   },
   "Tether": {
-   "detail": "222 postings",
+   "detail": "223 postings",
    "status": "ok",
    "url": "https://tether.recruitee.com/api/offers"
   },
   "Texas Instruments": {
-   "detail": "115 postings",
+   "detail": "118 postings",
    "status": "ok",
    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX"
   },
   "ThoughtSpot": {
-   "detail": "13 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=2647843&location=India"
   },
   "Tower Research": {
@@ -1326,17 +1326,17 @@
    "url": "https://careers.transak.com"
   },
   "Trellix": {
-   "detail": "10 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=80443373&location=India"
   },
   "Trilogy Innovations / CodeNation": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=3855736&location=India"
   },
   "Twilio": {
-   "detail": "110 postings",
+   "detail": "109 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/twilio"
   },
@@ -1346,18 +1346,18 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=27915&location=India"
   },
   "UBS": {
-   "detail": "30 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=1214&location=India"
   },
   "Uber": {
-   "detail": "30 postings",
+   "detail": "38 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=1815218&location=India"
   },
   "Udaan": {
-   "detail": "21 postings",
-   "status": "ok",
+   "detail": "HTTPError: HTTP Error 403: Forbidden",
+   "status": "error",
    "url": "https://udaan.darwinbox.in/ms/candidate/careers"
   },
   "Uniphore": {
@@ -1366,13 +1366,13 @@
    "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore"
   },
   "Upstart": {
-   "detail": "76 postings",
+   "detail": "77 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/upstart"
   },
   "Upstox": {
-   "detail": "9 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=15091079&location=India"
   },
   "Upwork": {
@@ -1381,8 +1381,8 @@
    "url": "https://boards.greenhouse.io/upwork"
   },
   "Urban Company": {
-   "detail": "68 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=31274049&location=India"
   },
   "UserGems": {
@@ -1426,7 +1426,7 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=82295043&location=India"
   },
   "Walmart Global Tech India": {
-   "detail": "216 postings",
+   "detail": "203 postings",
    "status": "ok",
    "url": "https://www.linkedin.com/jobs/search?f_C=9390173&location=India"
   },
@@ -1441,7 +1441,7 @@
    "url": "https://www.linkedin.com/jobs/search?f_C=19857&location=India"
   },
   "Wells Fargo": {
-   "detail": "72 postings",
+   "detail": "87 postings",
    "status": "ok",
    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs"
   },
@@ -1456,7 +1456,7 @@
    "url": "https://whatfix101.recruiterbox.com"
   },
   "Wingify": {
-   "detail": "28 postings",
+   "detail": "27 postings",
    "status": "ok",
    "url": "https://wingify.keka.com/careers"
   },
@@ -1471,8 +1471,8 @@
    "url": "https://boards.greenhouse.io/worldquant"
   },
   "Yellow.ai": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=3882691&location=India"
   },
   "YipitData": {
@@ -1481,17 +1481,17 @@
    "url": "https://job-boards.greenhouse.io/yipitdata"
   },
   "Zepto": {
-   "detail": "16 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=76108196&location=India"
   },
   "Zerodha": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=2160857&location=India"
   },
   "Zeta": {
-   "detail": "30 postings",
+   "detail": "31 postings",
    "status": "ok",
    "url": "https://jobs.lever.co/zeta"
   },
@@ -1501,22 +1501,22 @@
    "url": "https://jobs.lever.co/zimperium"
   },
   "Zomato": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=422813&location=India"
   },
   "Zoom": {
-   "detail": "3 postings",
+   "detail": "4 postings",
    "status": "ok",
    "url": "https://zoom.wd5.myworkdayjobs.com/Zoom"
   },
   "Zscaler": {
-   "detail": "384 postings",
+   "detail": "379 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/zscaler"
   },
   "Zynga": {
-   "detail": "38 postings",
+   "detail": "41 postings",
    "status": "ok",
    "url": "https://boards.greenhouse.io/zyngacareers"
   },
@@ -1526,13 +1526,13 @@
    "url": "https://jobs.ashbyhq.com/hims-and-hers"
   },
   "nurture.farm": {
-   "detail": "0 postings",
-   "status": "empty",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=35932757&location=India"
   },
   "smallcase": {
-   "detail": "7 postings",
-   "status": "ok",
+   "detail": "RuntimeError: LinkedIn rate limit: skipped (refetch later with `fetch --only-linkedin`)",
+   "status": "error",
    "url": "https://www.linkedin.com/jobs/search?f_C=10045202&location=India"
   }
  },
@@ -1621,20 +1621,6 @@
    "title": "Software Dev Engineer I, L4 FTC, IESP Merchant Tech",
    "url": "https://www.amazon.jobs/en/jobs/10531567/software-dev-engineer-i-l4-ftc-iesp-merchant-tech",
    "why": "Amazon SDE-1, fixed-term contract (FTC); Java/backend, DSA-heavy interviews suit your CP record"
-  },
-  "amazon:amazon:10535923": {
-   "board": "amazon:amazon",
-   "company": "Amazon",
-   "exp": "",
-   "first_seen": "2026-10-02",
-   "last_seen": "2026-11-19",
-   "loc": "Bengaluru, Karnataka, IND",
-   "notes": "not relevant: level/stack/domain",
-   "status": "skip",
-   "tier": "",
-   "title": "Network Development Engineer, Corporate Network Engineering - Core",
-   "url": "https://www.amazon.jobs/en/jobs/10535923/network-development-engineer-corporate-network-engineering-core",
-   "why": ""
   },
   "amazon:amazon:10551515": {
    "board": "amazon:amazon",
@@ -1809,7 +1795,7 @@
    "exp": "1+ yrs",
    "expired_on": "2026-11-11",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-01",
+   "last_seen": "2026-11-19",
    "loc": "Hyderabad, Telangana, IND",
    "notes": "applied 2026-10-16",
    "referral": "High: huge applicant volume for SDE-1; a referral flags you for a recruiter screen",
@@ -3474,6 +3460,19 @@
    "url": "https://jobs.ericsson.com/careers/job/563121777555312",
    "why": ""
   },
+  "eightfold:jobs.ericsson.com|ericsson.com:563121777557457": {
+   "board": "eightfold:jobs.ericsson.com|ericsson.com",
+   "company": "Cradlepoint",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Bangalore,Karnataka,India",
+   "status": "skip",
+   "tier": "",
+   "title": "DevOps Engineer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777557457",
+   "why": ""
+  },
   "eightfold:jobs.ericsson.com|ericsson.com:563121777587353": {
    "board": "eightfold:jobs.ericsson.com|ericsson.com",
    "company": "Cradlepoint",
@@ -3485,6 +3484,19 @@
    "tier": "",
    "title": "Assistant Engineer",
    "url": "https://jobs.ericsson.com/careers/job/563121777587353",
+   "why": ""
+  },
+  "eightfold:jobs.ericsson.com|ericsson.com:563121777628981": {
+   "board": "eightfold:jobs.ericsson.com|ericsson.com",
+   "company": "Cradlepoint",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Noida,Uttar Pradesh,India",
+   "status": "skip",
+   "tier": "",
+   "title": "Service Monitoring Engineer",
+   "url": "https://jobs.ericsson.com/careers/job/563121777628981",
    "why": ""
   },
   "eightfold:micron.eightfold.ai|micron.com:41564220": {
@@ -4678,20 +4690,6 @@
    "url": "https://job-boards.greenhouse.io/commvault/jobs/5425593008",
    "why": "Gen-AI/NLP features and chatbots (Provena relevant) but mostly ML-model work; Bangalore/Hyderabad/Pune"
   },
-  "greenhouse:elastic:8237463": {
-   "board": "greenhouse:elastic",
-   "company": "Elastic",
-   "exp": "",
-   "first_seen": "2026-10-07",
-   "last_seen": "2026-11-19",
-   "loc": "Bangalore, India; India",
-   "notes": "intern / frontend / below pay floor",
-   "status": "skip",
-   "tier": "",
-   "title": "UX Engineer",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8237463&gh_jid=8237463",
-   "why": ""
-  },
   "greenhouse:emergentlabsinc:4145646009": {
    "board": "greenhouse:emergentlabsinc",
    "company": "Emergent",
@@ -5131,6 +5129,21 @@
    "title": "Software Engineer, Intern",
    "url": "https://stripe.com/jobs/search?gh_jid=8031833",
    "why": ""
+  },
+  "greenhouse:stripe:8130876": {
+   "board": "greenhouse:stripe",
+   "company": "Stripe",
+   "exp": "New grad: \u226418 months professional experience",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Bangalore; IN-Bengaluru",
+   "referral": "High: big tech, very competitive new-grad pool",
+   "salary": "35\u201348 (AmbitionBox Stripe SE \u20b935.6\u201348L)",
+   "status": "active",
+   "tier": "Strong",
+   "title": "Software Engineer, New Grad",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+   "why": "Stripe new-grad SWE in Bengaluru; you have ~1 yr FT, inside the 18-month cap; Java/Ruby/Go backend work"
   },
   "greenhouse:towerresearchcapital:8184771": {
    "board": "greenhouse:towerresearchcapital",
@@ -5657,19 +5670,6 @@
    "tier": "",
    "title": "Quantum Strides LLC: AI Chatbot Developer Intern",
    "url": "https://himalayas.app/companies/quantum-strides-llc/jobs/ai-chatbot-developer-intern?utm_source=api",
-   "why": ""
-  },
-  "himalayas:india-entry:quantum-strides-llc:genai-engineer-intern-part-time-remote": {
-   "board": "himalayas:india-entry",
-   "company": "Himalayas (remote, India, entry-level)",
-   "exp": "",
-   "first_seen": "2026-10-11",
-   "last_seen": "2026-11-19",
-   "loc": "remote (India)",
-   "status": "skip",
-   "tier": "",
-   "title": "Quantum Strides LLC: GenAI Engineer Intern (Part time, Remote)",
-   "url": "https://himalayas.app/companies/quantum-strides-llc/jobs/genai-engineer-intern-part-time-remote?utm_source=api",
    "why": ""
   },
   "himalayas:india-entry:rackspace-us-inc:cloud-engineer-i-azure-in": {
@@ -6294,6 +6294,19 @@
    "title": "Security and Automation Engineer",
    "url": "https://jobs.lever.co/mindtickle/d62b36db-b088-48c7-a606-4ed458e30208",
    "why": "Security & compliance automation, Python, MCP/agents a plus; Pune (hybrid)"
+  },
+  "lever:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
+   "board": "lever:paytm",
+   "company": "Paytm",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Noida, Uttar Pradesh (remote)",
+   "status": "skip",
+   "tier": "",
+   "title": "Backend - Intern ( SEA & Europe)",
+   "url": "https://jobs.lever.co/paytm/0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8",
+   "why": ""
   },
   "lever:paytm:426a6834-1397-4e65-94af-69874c790805": {
    "board": "lever:paytm",
@@ -7124,6 +7137,34 @@
    "url": "https://www.linkedin.com/jobs/view/4483629137",
    "why": ""
   },
+  "linkedin-search:linkedin-search-associate-software-engineer:4483881228": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "1\u20132 years",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India",
+   "referral": "Medium: mid-size software company",
+   "salary": "20\u201323 (AmbitionBox Flexera Software SE \u20b919.7\u201323L)",
+   "status": "active",
+   "tier": "Good",
+   "title": "Flexera: AI-Augmented Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4483881228",
+   "why": "Flexera AI-Augmented Software Engineer, India; 1\u20132 yrs, AI-assisted backend development"
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4484173395": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Pune Division, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Siemens: Software Developer - Train IT",
+   "url": "https://www.linkedin.com/jobs/view/4484173395",
+   "why": ""
+  },
   "linkedin-search:linkedin-search-associate-software-engineer:4484219919": {
    "board": "linkedin-search:linkedin-search-associate-software-engineer",
    "company": "LinkedIn search: associate software engineer",
@@ -7135,6 +7176,19 @@
    "tier": "",
    "title": "Flowserve Corporation: Software Design Engineer - LabVIEW",
    "url": "https://www.linkedin.com/jobs/view/4484219919",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4484440923": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Gurugram, Haryana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "NatWest Group: Avaloq Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4484440923",
    "why": ""
   },
   "linkedin-search:linkedin-search-associate-software-engineer:4484458383": {
@@ -9308,6 +9362,19 @@
    "url": "https://www.linkedin.com/jobs/view/4490795130",
    "why": ""
   },
+  "linkedin-search:linkedin-search-associate-software-engineer:4490865570": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "New Delhi, Delhi, India",
+   "status": "skip",
+   "tier": "",
+   "title": "MergerDomo: Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4490865570",
+   "why": ""
+  },
   "linkedin-search:linkedin-search-associate-software-engineer:4490870570": {
    "board": "linkedin-search:linkedin-search-associate-software-engineer",
    "company": "LinkedIn search: associate software engineer",
@@ -9603,6 +9670,19 @@
    "url": "https://www.linkedin.com/jobs/view/4491197174",
    "why": ""
   },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491241356": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Jaipur, Rajasthan, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Electro Global: Associate AI & LLM Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4491241356",
+   "why": ""
+  },
   "linkedin-search:linkedin-search-associate-software-engineer:4491241357": {
    "board": "linkedin-search:linkedin-search-associate-software-engineer",
    "company": "LinkedIn search: associate software engineer",
@@ -9615,6 +9695,99 @@
    "title": "Electro Global: Associate Robotics & IoT Engineer",
    "url": "https://www.linkedin.com/jobs/view/4491241357",
    "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491358764": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India",
+   "status": "skip",
+   "tier": "",
+   "title": "OWOW: Junior AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4491358764",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491360824": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Mumbai Metropolitan Region",
+   "status": "skip",
+   "tier": "",
+   "title": "IBM: Application Developer-Microsoft .NET Stack",
+   "url": "https://www.linkedin.com/jobs/view/4491360824",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491364868": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Mumbai Metropolitan Region",
+   "status": "skip",
+   "tier": "",
+   "title": "MUFG Pension & Market Services: .NET Developer",
+   "url": "https://www.linkedin.com/jobs/view/4491364868",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491364869": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Mumbai Metropolitan Region",
+   "status": "skip",
+   "tier": "",
+   "title": "MUFG Pension & Market Services: Associate Developer, JAVA",
+   "url": "https://www.linkedin.com/jobs/view/4491364869",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491375352": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Hyderabad, Telangana, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Tecdatum: .NET Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4491375352",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491377928": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Mohali district, India",
+   "status": "skip",
+   "tier": "",
+   "title": "iThink Digital: Junior Backend Developer",
+   "url": "https://www.linkedin.com/jobs/view/4491377928",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491386801": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "1\u20132 years",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Noida, Uttar Pradesh, India",
+   "referral": "Medium: mid-size US SaaS with an India office",
+   "salary": "unknown (no AmbitionBox data for myKaarma)",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "myKaarma: Software Developer I",
+   "url": "https://www.linkedin.com/jobs/view/4491386801",
+   "why": "Noida; cloud backend services, 1\u20132 yrs"
   },
   "linkedin-search:linkedin-search-associate-software-engineer:4491420523": {
    "board": "linkedin-search:linkedin-search-associate-software-engineer",
@@ -9708,7 +9881,7 @@
    "loc": "Madurai, Tamil Nadu, India",
    "status": "skip",
    "tier": "",
-   "title": "Honeywell Technologies: Software Engr I - C++, C#",
+   "title": "Honeywell Technologies: Software Engr I - C++",
    "url": "https://www.linkedin.com/jobs/view/4491584223",
    "why": ""
   },
@@ -9724,6 +9897,34 @@
    "title": "Vanguard: Application Engineer - I",
    "url": "https://www.linkedin.com/jobs/view/4491584921",
    "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491601522": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Bengaluru East, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Dover India: Associate Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4491601522",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4491611372": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "Entry level (early-career backend engineer)",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Bengaluru, Karnataka, India",
+   "referral": "Low: small startup, founders read applications",
+   "salary": "unknown (early-stage IoT startup; ask)",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "Bytebeam: Backend Engineer (SDE 1)",
+   "url": "https://www.linkedin.com/jobs/view/4491611372",
+   "why": "Bengaluru on-site; backend APIs in Rust + PostgreSQL for vehicle telemetry; Rust is the stretch"
   },
   "linkedin-search:linkedin-search-associate-software-engineer:4491705669": {
    "board": "linkedin-search:linkedin-search-associate-software-engineer",
@@ -9940,21 +10141,6 @@
    "url": "https://www.linkedin.com/jobs/view/4491862392",
    "why": "Associate full stack, Python/TS/AWS at AI non-profit"
   },
-  "linkedin-search:linkedin-search-associate-software-engineer:4491887222": {
-   "board": "linkedin-search:linkedin-search-associate-software-engineer",
-   "company": "LinkedIn search: associate software engineer",
-   "exp": "0\u20135 yrs",
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-11-19",
-   "loc": "India",
-   "referral": "Low: small startup, founders read applications",
-   "salary": "$120\u2013160k base (posting), check India eligibility",
-   "status": "active",
-   "tier": "Stretch",
-   "title": "Joblet-AI: Fullstack Software Engineer (Remote)",
-   "url": "https://www.linkedin.com/jobs/view/4491887222",
-   "why": "Remote fullstack Python/TS"
-  },
   "linkedin-search:linkedin-search-associate-software-engineer:4491887254": {
    "board": "linkedin-search:linkedin-search-associate-software-engineer",
    "company": "LinkedIn search: associate software engineer",
@@ -10012,6 +10198,114 @@
    "url": "https://www.linkedin.com/jobs/view/4492031108",
    "why": ""
   },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492104887": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India",
+   "status": "skip",
+   "tier": "",
+   "title": "Joblet-AI: Fullstack Software Engineer (Remote)",
+   "url": "https://www.linkedin.com/jobs/view/4492104887",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492110798": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "0\u20135 years, or shipped projects as a recent grad",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India",
+   "referral": "Low: small startup, founders read applications",
+   "salary": "unknown (small startup)",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "Joblet-AI: Fullstack Software Engineer (Remote)",
+   "url": "https://www.linkedin.com/jobs/view/4492110798",
+   "why": "Remote India; full-stack at an AI job-search startup"
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492114895": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India",
+   "status": "skip",
+   "tier": "",
+   "title": "StatusNeo: Junior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492114895",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492114955": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India",
+   "status": "skip",
+   "tier": "",
+   "title": "StatusNeo: Junior Frontend Developer",
+   "url": "https://www.linkedin.com/jobs/view/4492114955",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492131589": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India",
+   "status": "skip",
+   "tier": "",
+   "title": "Evangelist Apps: Junior AI Developer / Vibe Coder",
+   "url": "https://www.linkedin.com/jobs/view/4492131589",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492143517": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Bengaluru, Karnataka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "TransUnion: Associate Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492143517",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492150433": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Chennai, Tamil Nadu, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Husky Technologies: IoT Software Developer - Device Engineering Team-Husky(India) Guindy, Chennai",
+   "url": "https://www.linkedin.com/jobs/view/4492150433",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492151204": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "1\u20132 years",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Bengaluru, Karnataka, India",
+   "referral": "Medium: large company, but India hiring runs through the ATS",
+   "salary": "15\u201316 (AmbitionBox TransUnion Software Developer \u20b914.8\u201316L)",
+   "status": "active",
+   "tier": "Good",
+   "title": "TransUnion: Assoc Developer,Software Development",
+   "url": "https://www.linkedin.com/jobs/view/4492151204",
+   "why": "Bengaluru; Java, Spring microservices, REST, Hibernate; 1\u20132 yrs"
+  },
   "linkedin-search:linkedin-search-associate-software-engineer:4492210585": {
    "board": "linkedin-search:linkedin-search-associate-software-engineer",
    "company": "LinkedIn search: associate software engineer",
@@ -10023,6 +10317,110 @@
    "tier": "",
    "title": "PACCAR: Associate Software Engineer (ASW)",
    "url": "https://www.linkedin.com/jobs/view/4492210585",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492272926": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Noida, Uttar Pradesh, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Optum India: Associate AI or ML Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492272926",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492295117": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Ahmedabad, Gujarat, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Prudent Corporate Advisory Services Ltd.: Dotnet Developer",
+   "url": "https://www.linkedin.com/jobs/view/4492295117",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492295993": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Pune Division, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Bajaj Finserv: Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492295993",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492297961": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Pune Division, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Bajaj Finserv: Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492297961",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492401843": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Pune Division, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Bajaj Finserv: Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492401843",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492407644": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Pune Division, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Bajaj Finserv: Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492407644",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492410614": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India",
+   "status": "skip",
+   "tier": "",
+   "title": "CodeRound AI: Mobile Engineer (React Native)",
+   "url": "https://www.linkedin.com/jobs/view/4492410614",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-associate-software-engineer:4492415060": {
+   "board": "linkedin-search:linkedin-search-associate-software-engineer",
+   "company": "LinkedIn search: associate software engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Pune Division, Maharashtra, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Bajaj Finserv: Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492415060",
    "why": ""
   },
   "linkedin-search:linkedin-search-backend-engineer:4089379998": {
@@ -12043,6 +12441,19 @@
    "tier": "",
    "title": "Capco: Java Developer",
    "url": "https://www.linkedin.com/jobs/view/4475844337",
+   "why": ""
+  },
+  "linkedin-search:linkedin-search-software-development-engineer:4476204074": {
+   "board": "linkedin-search:linkedin-search-software-development-engineer",
+   "company": "LinkedIn search: software development engineer",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Chennai, Tamil Nadu, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Glencore: Python Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4476204074",
    "why": ""
   },
   "linkedin-search:linkedin-search-software-development-engineer:4478266287": {
@@ -15128,6 +15539,19 @@
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340730",
    "why": "Core Java on distributed systems: scalability, retries/circuit breakers, telemetry; matches your Java/Spring/Kafka backend work"
   },
+  "oracle:eeho.fa.us2.oraclecloud.com|CX_45001:346484": {
+   "board": "oracle:eeho.fa.us2.oraclecloud.com|CX_45001",
+   "company": "Oracle",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "BENGALURU, KARNATAKA, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Software Developer 4",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346484",
+   "why": ""
+  },
   "oracle:eeho.fa.us2.oraclecloud.com|CX_45001:348661": {
    "board": "oracle:eeho.fa.us2.oraclecloud.com|CX_45001",
    "company": "Oracle",
@@ -17478,6 +17902,58 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162219989",
    "why": ""
   },
+  "smartrecruiters:BoschGroup:744000162442999": {
+   "board": "smartrecruiters:BoschGroup",
+   "company": "Bosch Global Software Technologies",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "coimbatore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "VM Brakes BSW CAN Developer [Indian OEM]",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162442999",
+   "why": ""
+  },
+  "smartrecruiters:BoschGroup:744000162443126": {
+   "board": "smartrecruiters:BoschGroup",
+   "company": "Bosch Global Software Technologies",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "coimbatore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "VM Brakes -  Algorithm Software Developer [ Indian OEM]",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162443126",
+   "why": ""
+  },
+  "smartrecruiters:BoschGroup:744000162443199": {
+   "board": "smartrecruiters:BoschGroup",
+   "company": "Bosch Global Software Technologies",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "coimbatore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "VM Brakes -  Algorithm Software Developer [ Indian OEM]",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162443199",
+   "why": ""
+  },
+  "smartrecruiters:BoschGroup:744000162443389": {
+   "board": "smartrecruiters:BoschGroup",
+   "company": "Bosch Global Software Technologies",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "coimbatore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "VM Brakes BSW CAN Developer [Indian OEM]",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162443389",
+   "why": ""
+  },
   "smartrecruiters:RenesasElectronics:744000147220889": {
    "board": "smartrecruiters:RenesasElectronics",
    "company": "Steradian Semiconductors (Renesas)",
@@ -18580,6 +19056,19 @@
    "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/IC-Design-Engineer_R026552",
    "why": ""
   },
+  "workday:broadcom.wd1.myworkdayjobs.com|broadcom|External_Career:R026862": {
+   "board": "workday:broadcom.wd1.myworkdayjobs.com|broadcom|External_Career",
+   "company": "VMware (Broadcom)",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "IND-Bangalore Electronic City - S1",
+   "status": "skip",
+   "tier": "",
+   "title": "IO and Mixed Signal Circuit Design Engineer",
+   "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/IO-and-Mixed-Signal-Circuit-Design-Engineer_R026862",
+   "why": ""
+  },
   "workday:broadcom.wd1.myworkdayjobs.com|broadcom|External_Career:R027064": {
    "board": "workday:broadcom.wd1.myworkdayjobs.com|broadcom|External_Career",
    "company": "VMware (Broadcom)",
@@ -18594,20 +19083,18 @@
    "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/Memory-Design-Engineer_R027064",
    "why": ""
   },
-  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2015025": {
-   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
-   "company": "Cisco",
-   "exp": "0\u20131 yr",
-   "first_seen": "2026-10-31",
+  "workday:broadcom.wd1.myworkdayjobs.com|broadcom|External_Career:R027120": {
+   "board": "workday:broadcom.wd1.myworkdayjobs.com|broadcom|External_Career",
+   "company": "VMware (Broadcom)",
+   "exp": "",
+   "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
-   "loc": "Bangalore, India",
-   "referral": "High: large MNC; referrals get a recruiter screen",
-   "salary": "15\u201320 (Levels.fyi Cisco Bengaluru Grade 4 \u20b918L)",
-   "status": "active",
-   "tier": "Stretch",
-   "title": "Software Engineer",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2015025",
-   "why": "Entry SWE on networking products; Python, but networking/systems focus"
+   "loc": "IND-Hyderabad 115 IT Park Area",
+   "status": "skip",
+   "tier": "",
+   "title": "R&D Engineer Software 5",
+   "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Hyderabad-115-IT-Park-Area/R-D-Engineer-Software-5_R027120",
+   "why": ""
   },
   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2019628-1": {
    "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
@@ -18637,19 +19124,6 @@
    "tier": "",
    "title": "Global Partner Solution Engineer \u2013 Cisco & Splunk",
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Global-Partner-Solution-Engineer---Cisco---Splunk_2019865",
-   "why": ""
-  },
-  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2020675": {
-   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
-   "company": "Cisco",
-   "exp": "",
-   "first_seen": "2026-10-11",
-   "last_seen": "2026-11-19",
-   "loc": "Bangalore, India",
-   "status": "skip",
-   "tier": "",
-   "title": "Technical Projects Systems Engineer",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Technical-Projects-Systems-Engineer_2020675",
    "why": ""
   },
   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2022199-1": {
@@ -18833,21 +19307,6 @@
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026331-1",
    "why": "Cisco wireless software in C/C++ and Python, with lab testing; you have ICPC C++ but no wireless/embedded background"
   },
-  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2026386-1": {
-   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
-   "company": "Cisco",
-   "exp": "1\u20133 yrs",
-   "first_seen": "2026-10-25",
-   "last_seen": "2026-11-19",
-   "loc": "Bangalore, India",
-   "referral": "High: large MNC; referrals get a recruiter screen",
-   "salary": "15\u201320 (Levels.fyi Cisco Bengaluru Grade 4 \u20b918L)",
-   "status": "active",
-   "tier": "Strong",
-   "title": "Software Engineer",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026386-1",
-   "why": "Core Java software engineer at Cisco Bangalore; your Java/Spring experience fits directly"
-  },
   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2026640-2": {
    "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
    "company": "Cisco",
@@ -18908,6 +19367,32 @@
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2028048-1",
    "why": "Early-career infra software role building internet-scale networking software; explicitly open to 0 years"
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2028213": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "3 Locations; India",
+   "status": "skip",
+   "tier": "",
+   "title": "ASIC DFT Engineer || ATPG, MBIST, SCAN ,JTAG || Synopsys tools || Exp 8+ years",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/ASIC-DFT-Engineer----ATPG--MBIST--SCAN--JTAG----Synopsys-tools----Exp-8--years_2028213",
+   "why": ""
+  },
+  "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2029275-1": {
+   "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
+   "company": "Cisco",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Bangalore, India",
+   "status": "skip",
+   "tier": "",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2029275-1",
+   "why": ""
   },
   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2029300": {
    "board": "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers",
@@ -18981,6 +19466,21 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Mainframe-Developer---C10_25845547",
    "why": ""
   },
+  "workday:citi.wd5.myworkdayjobs.com|citi|2:261000598": {
+   "board": "workday:citi.wd5.myworkdayjobs.com|citi|2",
+   "company": "Citi (CISPL)",
+   "exp": "Not stated (no years; full-stack Java role)",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Chennai Tamil Nadu India",
+   "referral": "High: large company, referral routes past the ATS",
+   "salary": "~18 (companies.md: Citi \u20b918L)",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "Java Full Stack Developer",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Chennai-Tamil-Nadu-India/Java-Full-Stack-Developer_261000598",
+   "why": "Chennai; Java/Spring Boot microservices + Angular/React; same family as the Pune 0\u20132 yr role"
+  },
   "workday:citi.wd5.myworkdayjobs.com|citi|2:261002577": {
    "board": "workday:citi.wd5.myworkdayjobs.com|citi|2",
    "company": "Citi (CISPL)",
@@ -18993,6 +19493,21 @@
    "title": "Java React Full stack Developer",
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/1124-SHIVAJI-GARDENS-MOONLI/Java-React-Full-stack-Developer_261002577",
    "why": ""
+  },
+  "workday:citi.wd5.myworkdayjobs.com|citi|2:261005495-1": {
+   "board": "workday:citi.wd5.myworkdayjobs.com|citi|2",
+   "company": "Citi (CISPL)",
+   "exp": "0\u20132 years",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Pune Maharashtra India",
+   "referral": "High: large company, referral routes past the ATS",
+   "salary": "~18 (companies.md: Citi \u20b918L)",
+   "status": "active",
+   "tier": "Strong",
+   "title": "Full Stack Java and Angular Developer",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Full-Stack-Java-and-Angular-Developer_261005495-1",
+   "why": "Pune, Java + Spring Boot microservices + Angular, 0\u20132 yrs"
   },
   "workday:citi.wd5.myworkdayjobs.com|citi|2:261006016": {
    "board": "workday:citi.wd5.myworkdayjobs.com|citi|2",
@@ -19079,20 +19594,6 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Gurgaon-Haryana-India/Performance-Reporting-Analyst_26965522",
    "why": ""
   },
-  "workday:citi.wd5.myworkdayjobs.com|citi|2:26997878": {
-   "board": "workday:citi.wd5.myworkdayjobs.com|citi|2",
-   "company": "Citi (CISPL)",
-   "exp": "",
-   "first_seen": "2026-10-02",
-   "last_seen": "2026-11-19",
-   "loc": "Pune Maharashtra India",
-   "notes": "not relevant: level/stack/domain",
-   "status": "skip",
-   "tier": "",
-   "title": "Assistant Vice President Automation Engineer with Java and  Selenium",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Assistant-Vice-President-Automation-Engineer-with-Java-and--Selenium_26997878",
-   "why": ""
-  },
   "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1191423": {
    "board": "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe",
    "company": "Hewlett Packard Enterprise",
@@ -19161,20 +19662,6 @@
    "title": "Fullstack Developer",
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Fullstack-Developer_1210369-2",
    "why": "Full stack but UI-heavy"
-  },
-  "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1211072-2": {
-   "board": "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe",
-   "company": "Hewlett Packard Enterprise",
-   "exp": "",
-   "first_seen": "2026-10-07",
-   "last_seen": "2026-11-19",
-   "loc": "Bengaluru, Karn\u0101taka, India",
-   "notes": "intern / frontend / below pay floor",
-   "status": "skip",
-   "tier": "",
-   "title": "Cloud Developer",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Cloud-Developer--Virtualization_1211072-2",
-   "why": ""
   },
   "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1211843-2": {
    "board": "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe",
@@ -19257,6 +19744,19 @@
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215491-3",
    "why": ""
   },
+  "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1215608-1": {
+   "board": "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe",
+   "company": "Hewlett Packard Enterprise",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Bengaluru, Karn\u0101taka, India",
+   "status": "skip",
+   "tier": "",
+   "title": "External Intern",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215608-1",
+   "why": ""
+  },
   "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1216124-1": {
    "board": "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe",
    "company": "Hewlett Packard Enterprise",
@@ -19320,6 +19820,45 @@
    "tier": "",
    "title": "LLM & Agentic AI Performance Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/LLM---Agentic-AI-Performance-Engineer_JR0287957",
+   "why": ""
+  },
+  "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0288180-1": {
+   "board": "workday:intel.wd1.myworkdayjobs.com|intel|External",
+   "company": "Intel",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India, Bangalore",
+   "status": "skip",
+   "tier": "",
+   "title": "Lab Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Lab-Engineer_JR0288180-1",
+   "why": ""
+  },
+  "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0288181": {
+   "board": "workday:intel.wd1.myworkdayjobs.com|intel|External",
+   "company": "Intel",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India, Bangalore",
+   "status": "skip",
+   "tier": "",
+   "title": "Lab Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Lab-Engineer_JR0288181",
+   "why": ""
+  },
+  "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0288182-1": {
+   "board": "workday:intel.wd1.myworkdayjobs.com|intel|External",
+   "company": "Intel",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "India, Bangalore",
+   "status": "skip",
+   "tier": "",
+   "title": "Lab Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Lab-Engineer_JR0288182-1",
    "why": ""
   },
   "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0288534": {
@@ -19500,6 +20039,34 @@
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Transformation-Success-Engineer_JR-020783",
    "why": ""
   },
+  "workday:paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers:JR-024186-1": {
+   "board": "workday:paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers",
+   "company": "Palo Alto Networks",
+   "exp": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Office - India - Pune",
+   "status": "skip",
+   "tier": "",
+   "title": "Mgr, SW Engineering",
+   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Pune/Mgr--SW-Engineering_JR-024186-1",
+   "why": ""
+  },
+  "workday:paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers:JR-024190": {
+   "board": "workday:paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers",
+   "company": "Palo Alto Networks",
+   "exp": "Not stated; entry-level \"Engineer Software\" grade, eagerness-to-learn wording",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "Office - India - Pune",
+   "referral": "High: big tech security company",
+   "salary": "26\u201335 (AmbitionBox Palo Alto Networks SE \u20b926.4\u201335L)",
+   "status": "active",
+   "tier": "Good",
+   "title": "Engineer Software",
+   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Pune/Engineer-Software_JR-024190",
+   "why": "Pune; Node.js/TypeScript identity-governance (IGA) services, REST APIs, Kafka/SQS a plus"
+  },
   "workday:sabre.wd1.myworkdayjobs.com|sabre|SabreJobs:JR108797-1": {
    "board": "workday:sabre.wd1.myworkdayjobs.com|sabre|SabreJobs",
    "company": "Sabre",
@@ -19513,6 +20080,21 @@
    "title": "Payments Delivery Engineer",
    "url": "https://sabre.wd1.myworkdayjobs.com/SabreJobs/job/Bengaluru-Karnataka-India/Payments-Delivery-Engineer_JR108797-1",
    "why": ""
+  },
+  "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site:JR307116": {
+   "board": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
+   "company": "Salesforce",
+   "exp": "B.E./B.Tech graduating 2025 or 2026",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "loc": "2 Locations; India",
+   "referral": "High: big tech; Salesforce caps you at 3 applications a year, so a referral matters",
+   "salary": "20\u201326 (AmbitionBox Salesforce AMTS \u20b920\u201325.9L)",
+   "status": "active",
+   "tier": "Strong",
+   "title": "Software Engineering AMTS",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116",
+   "why": "Salesforce AMTS (new-grad program), Hyderabad; your 2025 batch is eligible"
   },
   "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site:JR356834": {
    "board": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
@@ -19546,215 +20128,72 @@
   }
  },
  "last_changes": {
-  "archived": [
-   "amazon:amazon:10511883",
-   "amazon:amazon:10580009",
-   "amazon:amazon:10580014",
-   "google:google:138674961899233990",
-   "greenhouse:observeai:5432596008",
-   "greenhouse:singlestore:8000966",
-   "greenhouse:singlestore:8212128"
-  ],
+  "archived": [],
   "expired": [
-   "Himalayas (remote, India, entry-level) | Black Coffee Robotics: Robotics Engineering Intern",
-   "Himalayas (remote, India, entry-level) | Clera: ML Intern",
-   "Himalayas (remote, India, entry-level) | Gruve: L1 PAM Operations Engineer | Privileged Access Management (PAM) Operations",
-   "Himalayas (remote, India, entry-level) | Vulcury: DFM Engineer Intern (Mechanical Engineering) \u2013 Remote",
-   "Google | Cloud AI Engineer (English) [Early]",
-   "Salesforce | Summer Intern 2027 - Content Writer",
-   "PayPal | Software Engineer Intern",
-   "American Express | Cybersecurity Engineer I",
-   "JPMorgan Chase | Research Modernization - Business Intelligence Developer",
-   "Cradlepoint | Software Security Master",
-   "Elastic | Agentic AI Engineer",
-   "Sarvam AI | Design Engineer",
-   "Pure Storage (Everpure) | Member of Technical Staff 3 - Backend (EXA)",
-   "Bosch Global Software Technologies | C# & WPF,  Autofac developer",
+   "Himalayas (remote, India, entry-level) | Quantum Strides LLC: GenAI Engineer Intern (Part time, Remote)",
+   "Amazon | Network Development Engineer, Corporate Network Engineering - Core",
+   "Elastic | UX Engineer",
    "Cisco | Software Engineer",
-   "UBS | CA Intern",
-   "Sprinto | MRE Intern",
-   "ByteDance | HRBP Intern (Trust & Safety) - 2027 Start"
+   "Cisco | Technical Projects Systems Engineer",
+   "Cisco | Software Engineer",
+   "LinkedIn search: associate software engineer | Joblet-AI: Fullstack Software Engineer (Remote)",
+   "Hewlett Packard Enterprise | Cloud Developer",
+   "Citi (CISPL) | Assistant Vice President Automation Engineer with Java and  Selenium"
   ],
   "new": [
-   "amazon:amazon:10594150",
-   "amazon:amazon:10605737",
-   "apple:apple:200687173",
-   "apple:apple:200689026",
-   "apple:apple:200694892",
-   "darwinbox:redhealth.darwinbox.in:a66953fa58858a",
-   "eightfold:careers.qualcomm.com|qualcomm.com:446720779608",
-   "eightfold:careers.qualcomm.com|qualcomm.com:446720848928",
-   "eightfold:careers.qualcomm.com|qualcomm.com:446721332822",
-   "eightfold:careers.qualcomm.com|qualcomm.com:446721694152",
-   "eightfold:careers.qualcomm.com|qualcomm.com:446722089739",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121774933254",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121777394706",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121777494448",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121777496357",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121777507396",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121777514471",
-   "eightfold:jobs.ericsson.com|ericsson.com:563121777587353",
-   "eightfold:micron.eightfold.ai|micron.com:44982864",
-   "eightfold:micron.eightfold.ai|micron.com:45453818",
-   "eightfold:micron.eightfold.ai|micron.com:45584722",
-   "eightfold:mlp.eightfold.ai|mlp.com:755959103944",
-   "eightfold:paypal.eightfold.ai|paypal.com:274922789363",
-   "google:google:96475915810153158",
-   "greenhouse:razorpaysoftwareprivatelimited:4731054005",
-   "greenhouse:rubrik:8349847",
-   "himalayas:india-entry:xperteez-technology:junior-machine-learning-engineer-remote-contract",
-   "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "linkedin-search:linkedin-search-associate-software-engineer:4388903725",
-   "linkedin-search:linkedin-search-associate-software-engineer:4418807778",
-   "linkedin-search:linkedin-search-associate-software-engineer:4437070006",
-   "linkedin-search:linkedin-search-associate-software-engineer:4476585333",
-   "linkedin-search:linkedin-search-associate-software-engineer:4480479073",
-   "linkedin-search:linkedin-search-associate-software-engineer:4481461633",
-   "linkedin-search:linkedin-search-associate-software-engineer:4482221041",
-   "linkedin-search:linkedin-search-associate-software-engineer:4483210600",
-   "linkedin-search:linkedin-search-associate-software-engineer:4483629137",
-   "linkedin-search:linkedin-search-associate-software-engineer:4484867037",
-   "linkedin-search:linkedin-search-associate-software-engineer:4488901648",
-   "linkedin-search:linkedin-search-associate-software-engineer:4489707026",
-   "linkedin-search:linkedin-search-associate-software-engineer:4489726698",
-   "linkedin-search:linkedin-search-associate-software-engineer:4489752562",
-   "linkedin-search:linkedin-search-associate-software-engineer:4489753076",
-   "linkedin-search:linkedin-search-associate-software-engineer:4489790468",
-   "linkedin-search:linkedin-search-associate-software-engineer:4489797288",
-   "linkedin-search:linkedin-search-associate-software-engineer:4489852491",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490192976",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490199339",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490256883",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490272400",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490422198",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490422480",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490422595",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490437898",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490442424",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490444289",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490464307",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490477587",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490604584",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490605357",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490616145",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490634649",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490645746",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490870570",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490878636",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490883666",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490898706",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490919243",
-   "linkedin-search:linkedin-search-associate-software-engineer:4490994059",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491109302",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491111745",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491114803",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491115218",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491121002",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491147111",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491158274",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491162784",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491197174",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491241357",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491420523",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491436776",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491500043",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491500085",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491500535",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491513138",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491584223",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491584921",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491705669",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491726469",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491745275",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491747620",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491772229",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491793800",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491808165",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491813155",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491816896",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491821314",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491823362",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491834601",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491851805",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491854412",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491857850",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491862392",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491887222",
-   "linkedin-search:linkedin-search-associate-software-engineer:4491887254",
-   "linkedin-search:linkedin-search-associate-software-engineer:4492007079",
-   "linkedin-search:linkedin-search-associate-software-engineer:4492007222",
-   "linkedin-search:linkedin-search-associate-software-engineer:4492031108",
-   "linkedin-search:linkedin-search-associate-software-engineer:4492210585",
-   "linkedin-search:linkedin-search-backend-engineer:4220088070",
-   "linkedin-search:linkedin-search-backend-engineer:4475844337",
-   "linkedin-search:linkedin-search-backend-engineer:4489852491",
-   "linkedin-search:linkedin-search-backend-engineer:4490204455",
-   "linkedin-search:linkedin-search-backend-engineer:4490994059",
-   "linkedin-search:linkedin-search-backend-engineer:4491121787",
-   "linkedin-search:linkedin-search-backend-engineer:4491165697",
-   "linkedin-search:linkedin-search-backend-engineer:4491238090",
-   "linkedin-search:linkedin-search-backend-engineer:4491436776",
-   "linkedin-search:linkedin-search-backend-engineer:4491500085",
-   "linkedin-search:linkedin-search-backend-engineer:4491501243",
-   "linkedin-search:linkedin-search-backend-engineer:4491702018",
-   "linkedin-search:linkedin-search-backend-engineer:4491793800",
-   "linkedin-search:linkedin-search-backend-engineer:4491854412",
-   "linkedin-search:linkedin-search-backend-engineer:4492007079",
-   "linkedin-search:linkedin-search-java-developer:4465950476",
-   "linkedin-search:linkedin-search-java-developer:4475844337",
-   "linkedin-search:linkedin-search-java-developer:4476585333",
-   "linkedin-search:linkedin-search-java-developer:4483629137",
-   "linkedin-search:linkedin-search-java-developer:4484098369",
-   "linkedin-search:linkedin-search-java-developer:4489852491",
-   "linkedin-search:linkedin-search-java-developer:4491121787",
-   "linkedin-search:linkedin-search-java-developer:4491165697",
-   "linkedin-search:linkedin-search-java-developer:4491436776",
-   "linkedin-search:linkedin-search-java-developer:4491501243",
-   "linkedin-search:linkedin-search-java-developer:4491877105",
-   "linkedin-search:linkedin-search-software-development-engineer:4475844337",
-   "linkedin-search:linkedin-search-software-development-engineer:4483629137",
-   "linkedin-search:linkedin-search-software-development-engineer:4490421180",
-   "linkedin-search:linkedin-search-software-development-engineer:4490477587",
-   "linkedin-search:linkedin-search-software-development-engineer:4491147111",
-   "linkedin-search:linkedin-search-software-development-engineer:4491436776",
-   "linkedin-search:linkedin-search-software-development-engineer:4491862392",
-   "linkedin-search:linkedin-search-software-engineer:4475844337",
-   "linkedin-search:linkedin-search-software-engineer:4489852491",
-   "linkedin-search:linkedin-search-software-engineer:4490421180",
-   "linkedin-search:linkedin-search-software-engineer:4490477587",
-   "linkedin-search:linkedin-search-software-engineer:4491147111",
-   "linkedin-search:linkedin-search-software-engineer:4491436776",
-   "linkedin-search:linkedin-search-software-engineer:4491584223",
-   "linkedin-search:linkedin-search-software-engineer:4491862392",
-   "linkedin:10479149:4463008081",
-   "linkedin:10479149:4475286970",
-   "linkedin:10479149:4477053792",
-   "linkedin:10479149:4480008091",
-   "linkedin:10479149:4485816161",
-   "linkedin:1115:4482216267",
-   "linkedin:1115:4490878636",
-   "linkedin:2190:4490919243",
-   "linkedin:3590874:4490656415",
-   "linkedin:6605974:4489793809",
-   "linkedin:6605974:4490110428",
-   "recruitee:careers.aftershoot.com:2584084",
-   "recruitee:careers.aftershoot.com:2584087",
-   "recruitee:careers.aftershoot.com:2750546",
-   "recruitee:tether.recruitee.com:2635563",
-   "smartrecruiters:BoschGroup:744000161787824",
-   "smartrecruiters:BoschGroup:744000162039884",
-   "smartrecruiters:BoschGroup:744000162219989",
-   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2025113-1",
-   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2031617",
-   "workday:citi.wd5.myworkdayjobs.com|citi|2:261006016",
-   "workday:citi.wd5.myworkdayjobs.com|citi|2:261006954",
-   "workday:citi.wd5.myworkdayjobs.com|citi|2:261007111",
-   "workday:citi.wd5.myworkdayjobs.com|citi|2:261007456",
-   "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1211844",
-   "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1215491-3",
-   "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1217587-2",
-   "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1218507",
-   "linkedin:76108196:4490883666"
+   "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site:JR307116",
+   "workday:paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers:JR-024186-1",
+   "workday:paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers:JR-024190",
+   "oracle:eeho.fa.us2.oraclecloud.com|CX_45001:346484",
+   "workday:broadcom.wd1.myworkdayjobs.com|broadcom|External_Career:R027120",
+   "workday:broadcom.wd1.myworkdayjobs.com|broadcom|External_Career:R026862",
+   "lever:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8",
+   "greenhouse:stripe:8130876",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2028213",
+   "workday:cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers:2029275-1",
+   "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0288182-1",
+   "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0288181",
+   "workday:intel.wd1.myworkdayjobs.com|intel|External:JR0288180-1",
+   "linkedin-search:linkedin-search-software-development-engineer:4476204074",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491601522",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492143517",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491364869",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492295117",
+   "linkedin-search:linkedin-search-associate-software-engineer:4490865570",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491386801",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491611372",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491377928",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492114895",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491364868",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492104887",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492131589",
+   "linkedin-search:linkedin-search-associate-software-engineer:4484173395",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492151204",
+   "linkedin-search:linkedin-search-associate-software-engineer:4483881228",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492295993",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491358764",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492114955",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492272926",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492150433",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492410614",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491375352",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492110798",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492407644",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492415060",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492297961",
+   "linkedin-search:linkedin-search-associate-software-engineer:4492401843",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491241356",
+   "linkedin-search:linkedin-search-associate-software-engineer:4484440923",
+   "linkedin-search:linkedin-search-associate-software-engineer:4491360824",
+   "eightfold:jobs.ericsson.com|ericsson.com:563121777557457",
+   "eightfold:jobs.ericsson.com|ericsson.com:563121777628981",
+   "smartrecruiters:BoschGroup:744000162443389",
+   "smartrecruiters:BoschGroup:744000162443126",
+   "smartrecruiters:BoschGroup:744000162443199",
+   "smartrecruiters:BoschGroup:744000162442999",
+   "workday:hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe:1215608-1",
+   "workday:citi.wd5.myworkdayjobs.com|citi|2:261005495-1",
+   "workday:citi.wd5.myworkdayjobs.com|citi|2:261000598"
   ]
  },
  "last_run": "2026-11-19"
