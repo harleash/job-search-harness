@@ -11,7 +11,7 @@ The user (Aniket) runs this manually from Claude CLI. There is no cron, no headl
 - `apis.md`: append-only log of every API, endpoint, tool or technique used for fetching or detecting jobs. **Whenever anything new is used (new platform adapter, endpoint, WebFetch of a manual site, probing trick), append it there: to the relevant table and as a dated row in the Log.**
 - `jobs.json`: state. Never hand-edit job records when a `jobs.py set` will do.
 - `.jobs_cache/`: job descriptions for review.
-- `output.md`: generated. Never edit by hand; run `python3 jobs.py render`.
+- `output/`: generated. Never edit by hand; run `python3 jobs.py render`. `active_jobs_big_tech.md` (big tech, large MNCs, banks), `active_jobs_startups.md` (startups and mid-size), `other.md` (applied/interviewing, archive, boards needing attention). The split is guessed from the `referral` text; override a job with `jobs.py set <id> size=big|startup` (user, 2026-11-20).
 
 Statuses: `new` (needs review), `active`, `skip`, `applied`, `interviewing`, `offer`, `rejected`, `archived` (applied, posting closed).
 
@@ -23,7 +23,7 @@ Statuses: `new` (needs review), `active`, `skip`, `applied`, `interviewing`, `of
      Also set `referral="High|Medium|Low|Very high: <one-line reason>"`: how much a referral helps at that company (big tech / large MNC → High; mid-size → Medium; small startup where founders read applications → Low).
    - Not relevant: `python3 jobs.py set <id> status=skip`
    - IDs can be the numeric/uuid suffix only.
-3. Boards with status `manual` (no supported platform, about 45 of them; see `output.md` → Boards needing attention): read the page in Chrome (Claude in Chrome) only when the user asks, since many are JavaScript apps or block scripts (see `steps.md`). Before treating a new URL as manual, curl it and grep for an embedded supported platform; if one is found, rewrite the URL in `companies.md`.
+3. Boards with status `manual` (no supported platform, about 45 of them; see `output/other.md` → Boards needing attention): read the page in Chrome (Claude in Chrome) only when the user asks, since many are JavaScript apps or block scripts (see `steps.md`). Before treating a new URL as manual, curl it and grep for an embedded supported platform; if one is found, rewrite the URL in `companies.md`.
    - Add relevant jobs: `python3 jobs.py add company=.. title=.. loc=.. url=.. tier=.. exp=.. why=..`
    - Re-check existing `manual:` jobs' URLs; if a posting is gone, set `status=skip` (or `archived` if applied).
 4. Boards with status `error`/`empty`: if it's a 404, look for the company's new board URL and fix `companies.md`.

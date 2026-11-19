@@ -18,7 +18,7 @@ See `apis.md` for every endpoint and tool used (append-only).
 5. **Cache** descriptions of jobs that pass into `.jobs_cache/` and mark them `new`.
 6. **Claude reviews** each `new` job (`python3 jobs.py review`) against `criteria.md`: reads the description for seniority signals (mentoring, "proven track record", AVP/VP, Barclays grade sections) and stack fit, then marks it `active` (tier, experience, why it fits) or `skip` (with a reason).
 7. **Social posts (Claude, every run)**: X and LinkedIn posts can't be fetched by `jobs.py` (search needs a login; X's API is paid). **X (since 2026-11-15)**: open `https://twitterviewer.net/twitter-advanced-search?q=<query> within_time:14d` in the user's Google Chrome (Claude in Chrome extension; pick Chrome, not Brave), about 5 queries (e.g. "hiring backend engineer india", "hiring SDE 1 freshers", "\"founding engineer\" india hiring", "hiring java developer freshers", "new grad software engineer india hiring"; no `OR`, it disables `within_time`), extract posts with page JS and read them (see `apis.md`). Resolve aggregator links (skillcareerhub, jobfound, tinyurl) to the real posting; if the company has a supported board, add the board to `companies.md` instead of a manual job. Always Chrome (user, 2026-11-15); if it isn't connected, ask the user to connect it. **LinkedIn posts (since 2026-11-15)**: in the same Chrome (user is logged in), open `https://www.linkedin.com/search/results/content/?keywords=<query>&datePosted="past-week"&sortBy="date_posted"` for ~5 queries (e.g. "hiring backend engineer freshers india", "hiring SDE 1 0-1 years", "\"founding engineer\" hiring india", "hiring java backend developer freshers 2025 batch"), scroll, extract post text (see `apis.md`), then find each lead's real posting on the company's board. Read-only: never comment, react, connect or message. Old WebSearch method (no longer used; user wants Chrome always): Claude ran about 4 WebSearch queries with `allowed_domains` (`x.com`/`twitter.com`, `linkedin.com`), e.g. "hiring backend engineer India freshers", "SDE 1 hiring 0-1 years India", "hiring java developer India DM resume", "new grad software engineer hiring India". It runs `python3 jobs.py postdate URL ...` on the hits, keeps posts from the last 14 days, checks them against `criteria.md`, and adds relevant ones with `python3 jobs.py add company=.. title=.. loc=.. url=<post url> tier=.. exp=.. salary=.. referral=.. why=..`. A post that only says "DM me" or asks for a fee is skipped as unverifiable.
-8. **Render** `output.md` from `jobs.json`.
+8. **Render** `output/` from `jobs.json`: `active_jobs_big_tech.md`, `active_jobs_startups.md`, `other.md`.
 
 ## Files
 
@@ -29,7 +29,7 @@ See `apis.md` for every endpoint and tool used (append-only).
 | `jobs.py` | Fetcher, filters, state, renderer |
 | `jobs.json` | State of every tracked job |
 | `.jobs_cache/` | Cached descriptions for review |
-| `output.md` | Generated job list |
+| `output/` | Generated job lists (big tech, startups, other) |
 | `CLAUDE.md` | Run instructions for Claude CLI |
 | `steps.md` | This file |
 | `apis.md` | Append-only log of every API/tool used for fetching |
