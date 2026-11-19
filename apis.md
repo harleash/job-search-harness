@@ -141,3 +141,4 @@ Notes:
 | 2026-11-19 | Breezy HR career site (`careers.transak.com/p/<id>-<slug>`, "Powered by breezy"): no JSON feed at `/json`, so read in Chrome (manual board) | Transak SDE 1 (from a LinkedIn post) |
 | 2026-11-19 | Darwinbox fix: some tenants return `officelocation_show_arr` as a string, not a list | RED Health location had been split into letters |
 | 2026-11-19 | AmbitionBox salary lookups for ~25 companies in one Chrome page: `fetch('/salaries/<co>-salaries/<role>')` + DOMParser, results kept in localStorage and read back | Faster than one page visit per company |
+| 2026-11-19 | Outreach research (`outreach.md`): Entrackr weekly funding reports (entrackr.com/report, Oct 5 – Nov 14) read in Chrome for freshly funded startups; careers pages checked in Chrome; Ashby API for Clueso | User asked for companies that hire on outreach without a posted role |
