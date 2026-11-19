@@ -1,6 +1,6 @@
 # Outreach targets: companies likely to hire without a matching posted role
 
-Companies where a backend engineer with about 1 year of experience has a real chance by reaching out directly. They fall into three groups: freshly funded startups (they hire right after a raise, often before posting), companies that hire at the levels around yours but have no 1–2 year role posted, and companies whose careers page explicitly invites applications without a listed role. Checked in Chrome on 2026-11-19; funding from Entrackr weekly reports (Oct 5 – Nov 14, 2026). Re-check before writing: a role may have been posted since.
+Companies where a backend engineer with about 1 year of experience has a real chance by reaching out directly. They fall into three groups: freshly funded startups (they hire right after a raise, often before posting), companies that hire at the levels around yours but have no 1–2 year role posted, and companies whose careers page explicitly invites applications without a listed role. Checked in Chrome on 2026-11-19 (all 13); funding from Entrackr weekly reports (Oct 5 – Nov 14, 2026). Re-check before writing: a role may have been posted since.
 
 Do not contact companies whose postings forbid it (e.g. Secfix: applications only through the form).
 
@@ -14,11 +14,11 @@ Do not contact companies whose postings forbid it (e.g. Secfix: applications onl
 | Clinics On Cloud | Pune (local) | Health-tech, $12.5M Series A (Nov 2026), builds clinic software; careers page lists only ops/sales | non-tech roles | clinicsoncloud.com/careers |
 | PowerUp Money | Bengaluru | Wealthtech, $10M (Flourish, Peak XV, Accel; Nov 2026); posted Backend SDE-1 (1–2 yrs) in Sept on NextLeap | check Instahyre/NextLeap | careers via Instahyre; founders on LinkedIn |
 | Simplismart | Bengaluru | ML inference infra, raised $14M (Oct 2026) | 17 roles on Wellfound | wellfound.com/company/simplismart/jobs |
-| Parallel Loop | not checked | AI startup, $6.6M seed (3one4 Capital, Oct 2026) | not checked | founders on LinkedIn |
-| Shamrock AI | not checked | AI startup, $5M seed (Endiya, Oct 2026) | not checked | founders on LinkedIn |
-| Cent | not checked | Health-tech, $15M Series A (Blume, South Park Commons, Oct 2026) | not checked | founders on LinkedIn |
-| EloElo Group | Bengaluru | Consumer AI/entertainment, $80M Series C (Nov 2026) | not checked | careers page / LinkedIn |
-| Peppermint Robotics | Pune (local) | Robotics, ₹100 Cr pre-Series B (Nov 2026); software for robot fleets | not checked | careers page / LinkedIn |
+| Parallel Loop | not stated | Enterprise-AI "operating partner" founded June 2026, $6.6M seed (3one4, Picus, Flourish; Oct 2026); delivery is done by forward-deployed engineers, so it needs engineers | no careers page (parallelloop.ai/careers is a 404) | founders Prateek Jogani / Yujun Chean on LinkedIn |
+| Shamrock AI | Hyderabad | Enterprise AI-agent testing/assurance, $5M seed (Endiya, Oct 2026); plans 70–80% of staff in India | Senior Backend + AI Engineer (3–7 yrs; one listing shows 12–18 LPA), Senior Backend Engineer/Architect, AI Engineer | shamrockus.ai/careers → Apply Now; Instahyre; founder Sarat Addanki on LinkedIn |
+| Cent | Bengaluru | Preventive health (AI-led full-body scans) by Practo co-founder Shashank ND, $15M Series A (Blume, SPC; Oct 2026), just acquired an AI radiology platform | no engineering roles found | Shashank ND / Anshul Khandelwal / Arpit Garg on LinkedIn or X (@shashanknd) |
+| EloElo Group | Bengaluru | Consumer AI/entertainment, $80M Series C (Nov 2026) | Mobile Developer SDE 1 & SDE 2 (Jobaaj, last week); backend roles were 2–5 yrs and are closed | Instahyre / NextLeap; Glassdoor SE median ₹12L |
+| Peppermint Robotics | Pune (local, on-site) | Robotics, ₹100 Cr pre-Series B (pi Ventures, Crane; Nov 2026); scaling fleet orchestration from 20 to 100 robots per site, field tooling | no live openings listed; page says "Don't see a matching role? Send your resume" | hr@peppermintrobotics.com (on the careers page) |
 
 ## Where to find more remote ones
 - Hacker News "Who wants to be hired?" (monthly): post there, and read "Who is hiring?" for "Remote (worldwide)" startups (already fetched by `jobs.py`).
