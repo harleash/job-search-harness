@@ -406,7 +406,7 @@ def fetch_recruitee(host):
 
 LINKEDIN_LOCK = threading.Lock()
 LINKEDIN_DOWN = threading.Event()  # set once LinkedIn keeps rate-limiting: later requests fail fast instead of backing off
-LINKEDIN_CAP = 300  # results paged per LinkedIn query (10 per request); see fetch_linkedin
+LINKEDIN_CAP = 150  # results paged per LinkedIn query (10 per request; 300 until 2026-11-23); see fetch_linkedin
 LINKEDIN_TRUNCATED = set()  # queries that hit LINKEDIN_CAP: their unseen jobs are checked before expiring
 
 
@@ -887,6 +887,9 @@ def cmd_fetch(only=None, linkedin=None):
     known = set(st["jobs"])
     # LinkedIn job IDs already tracked from any LinkedIn board, so keyword searches don't re-add company-board jobs
     linkedin_ids = {k.rsplit(":", 1)[1] for k in known if k.startswith("linkedin")}
+    # ...and jobs Claude added from LinkedIn job searches in Chrome (manual records whose url is a LinkedIn job)
+    linkedin_ids |= {m.group(1) for r in st["jobs"].values()
+                     if (m := re.search(r"linkedin\.com/jobs/view/(\d+)", r.get("url", "")))}
     is_li = lambda b: b[1] in ("linkedin", "linkedin-search")
 
     def run(b):
@@ -901,6 +904,8 @@ def cmd_fetch(only=None, linkedin=None):
             fn = j.pop("desc_fn", None)
             j["keep"] = False
             if f"{key}:{j['id']}" in known or not passes_basic(cfg, j["title"], j["loc"]):
+                continue
+            if is_li(b) and j["id"] in linkedin_ids:  # already tracked under another board or added from Chrome
                 continue
             if b[1] == "linkedin-search" and (j["id"] in linkedin_ids or (
                     "search_company_exclude" in cfg and cfg["search_company_exclude"].search(j["title"].split(":")[0]))):
@@ -993,6 +998,9 @@ def cmd_fetch(only=None, linkedin=None):
         for e in (li_ex, ex):
             e.shutdown(wait=False, cancel_futures=True)
 
+    if only is None and linkedin is not False:
+        check_orphan_linkedin(st, boards, expired, archived)
+
     for name, ats, _, url in boards:
         if ats == "manual":
             board_status[name] = {"url": url, "status": "manual", "detail": "read by Claude"}
@@ -1022,6 +1030,42 @@ def cmd_fetch(only=None, linkedin=None):
     if len(expired) > 15:
         print(f"  ... and {len(expired) - 15} more")
     print(f"Archived (applied but closed): {len(archived)}")
+
+
+def check_orphan_linkedin(st, boards, expired, archived):
+    # LinkedIn jobs no board lists any more: the keyword-search boards moved to Claude's Chrome job searches on
+    # 2026-11-23, and jobs found there are added as manual records with the LinkedIn url. Nothing refetches them, so
+    # ask LinkedIn whether each open one is closed (one request per job, in the LinkedIn queue's pace).
+    keys = {f"{b[1]}:{b[2]}" for b in boards}
+    checked = closed = 0
+    for jid, rec in list(st["jobs"].items()):
+        m = re.search(r"linkedin\.com/jobs/view/(\d+)", rec.get("url", ""))
+        if not m or rec.get("board") in keys:
+            continue
+        if rec["status"] == "skip":
+            if (date.today() - date.fromisoformat(rec.get("last_seen", TODAY))).days > 21:
+                del st["jobs"][jid]
+                (CACHE / f"{safe(jid)}.txt").unlink(missing_ok=True)
+            continue
+        if rec["status"] in ("archived", "rejected") or LINKEDIN_DOWN.is_set():
+            continue
+        try:
+            checked += 1
+            if not linkedin_closed(m.group(1)):
+                rec["last_seen"] = TODAY
+                continue
+        except Exception:
+            continue
+        closed += 1
+        if rec["status"] in TRACKED:
+            rec["status"], rec["expired_on"] = "archived", TODAY
+            archived.append(jid)
+        else:
+            expired.append(f"{rec['company']} | {rec['title']}")
+            del st["jobs"][jid]
+            (CACHE / f"{safe(jid)}.txt").unlink(missing_ok=True)
+    save(st)
+    print(f"LinkedIn jobs outside any board: {checked} checked, {closed} closed", flush=True)
 
 
 def safe(jid):

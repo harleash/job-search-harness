@@ -33,13 +33,15 @@
 - Himalayas (remote, India, entry-level): https://himalayas.app/jobs/countries/india
 - Remotive (remote software-dev): https://remotive.com/remote-jobs/software-dev
 
-## LinkedIn keyword searches (all companies, India incl. remote-India, posted in the past week; added 2026-11-14)
+## LinkedIn keyword searches: moved to Chrome on 2026-11-23 (not fetched by jobs.py)
 
-- LinkedIn search: software engineer: https://www.linkedin.com/jobs/search?keywords=software%20engineer&location=India&f_TPR=r604800
-- LinkedIn search: backend engineer: https://www.linkedin.com/jobs/search?keywords=backend%20engineer&location=India&f_TPR=r604800
-- LinkedIn search: java developer: https://www.linkedin.com/jobs/search?keywords=java%20developer&location=India&f_TPR=r604800
-- LinkedIn search: software development engineer: https://www.linkedin.com/jobs/search?keywords=software%20development%20engineer&location=India&f_TPR=r604800
-- LinkedIn search: associate software engineer: https://www.linkedin.com/jobs/search?keywords=associate%20software%20engineer&location=India&f_TPR=r604800
+These used to be `jobs.py` boards (added 2026-11-14). They paged ~30 guest-API requests each plus a description request per new job, used up LinkedIn's rate limit and made it skip ~110 company boards on 2026-11-19 and 2026-11-22. Claude now runs filtered LinkedIn job searches in the user's logged-in Chrome instead (steps.md step 7b). The lines below are kept for reference only; they start with a number, not "- ", so the parser ignores them. `jobs.py fetch` still checks whether jobs found by these searches have closed.
+
+1. software engineer: https://www.linkedin.com/jobs/search?keywords=software%20engineer&location=India&f_TPR=r604800
+2. backend engineer: https://www.linkedin.com/jobs/search?keywords=backend%20engineer&location=India&f_TPR=r604800
+3. java developer: https://www.linkedin.com/jobs/search?keywords=java%20developer&location=India&f_TPR=r604800
+4. software development engineer: https://www.linkedin.com/jobs/search?keywords=software%20development%20engineer&location=India&f_TPR=r604800
+5. associate software engineer: https://www.linkedin.com/jobs/search?keywords=associate%20software%20engineer&location=India&f_TPR=r604800
 
 ## India product / big-tech list (role, CTC in LPA)
 
