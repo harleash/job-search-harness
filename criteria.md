@@ -17,7 +17,8 @@ location_include: india|bengal|bangalore|pune|mumbai|hyderabad|delhi|gurgaon|gur
 
 ## Profile
 - Based in Pune, India. 2025 B.E. Computer Engineering grad.
-- ~1 yr full-time backend (Java, Spring WebFlux, Kafka, Liquibase, microservices) + ~1 yr internships (Spring Boot, Kubernetes, AWS, Redis, Node.js).
+- Associate Software Developer at Finarkein (fintech, Account Aggregator data platform) since Sep 2025 (~14 months full-time): Spring WebFlux APIs, Kafka event-driven microservices, Doc Parser service (3 vendors behind one API), UUIDv7 partitioning, Liquibase migrations.
+- Internships: PayU (Jul–Aug 2025, PHP→Spring Boot migration), Harmony (Feb–Jun 2025, Kubernetes/AWS/CI/CD, Redis), ZenStudy (Dec 2024–Jan 2025, REST APIs + DRM for video streaming).
 - Projects: Provena (MCP memory layer for AI agents: FastAPI, Postgres/pgvector, Docker), CollabBoard (WebRTC, WebSockets).
 - Competitive programming: ICPC regionalist x2, Codeforces Expert, CodeChef 5*.
 
