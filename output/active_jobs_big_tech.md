@@ -71,5 +71,3 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 | Stretch | Qualcomm | CPU Software Engineer | High: large company, referral routes past the ATS | Bangalore, India | 1+ yr preferred | 18–30 (earlier Qualcomm lookup) | Bengaluru; CPU software engineer, programming + APIs + DB; low-level CPU domain is the stretch | 2026-11-22 | [Apply](https://careers.qualcomm.com/careers/job/446722234783) |
 | Stretch | Qualcomm | Engineer | High: large company, referral routes past the ATS | Hyderabad, Telangāna, India | 1–3 yrs | 18–30 (earlier Qualcomm lookup) | Qualcomm engineer (Python), check team | 2026-11-19 | [Apply](https://careers.qualcomm.com/careers/job/446720779608) |
 | Stretch | Rubrik | Software Engineer  | High: large company, referral routes past the ATS | bangalore; Bangalore, India Office | not stated | 25–40 (incl. RSUs) | Go + deep OIDC/SAML/PKI identity work | 2026-11-19 | [Apply](https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847) |
-
-> 1 new jobs not yet reviewed by Claude.

@@ -15,5 +15,3 @@ _Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India
 |---|---|---|---|---|---|---|---|---|---|
 | Good | Cardboard | Backend Engineer | Low: 8-person YC startup, founders read applications | Bengaluru, India | Any (new grads ok) | unknown (YC W26, 8-person team; ask) | YC W26 AI video editor; backend for video pipelines, new grads OK; FFmpeg/GStreamer a bonus. Found via LinkedIn post (OG Jobs, 2026-11-19) | 2026-11-22 | [Apply](https://www.ycombinator.com/companies/cardboard/jobs/O0iuUEB-backend-engineer) |
 | Stretch | LinkedIn search: backend engineer | Onehook: Back End Developer | Low: small startup, founders read applications | Gurugram, Haryana, India | Entry level | unknown (small startup; ask) | Remote (listed Gurugram); backend services + web apps at onehook.club messaging platform; Java/Go/Python/TS | 2026-11-22 | [Apply](https://www.linkedin.com/jobs/view/4491931525) |
-
-> 1 new jobs not yet reviewed by Claude.
