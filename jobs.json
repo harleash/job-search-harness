@@ -15919,6 +15919,21 @@
    "url": "https://careers.transak.com/p/750b99be3a2101-software-engineer-backend-multiple-levels-sde-1-em",
    "why": "Node.js/MongoDB/Redis backend for crypto on/off-ramp APIs; one application, matched to level"
   },
+  "manual:https___www.linkedin.com_jobs_view_4414945851": {
+   "board": "manual",
+   "company": "Proofpoint",
+   "exp": "not stated (entry-level wording; Go or willingness to learn it)",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "loc": "Bengaluru",
+   "referral": "Medium: mid-size security company",
+   "salary": "unknown (not looked up)",
+   "status": "active",
+   "tier": "Good",
+   "title": "Backend Golang Developer",
+   "url": "https://www.linkedin.com/jobs/view/4414945851",
+   "why": "Go microservices, REST/messaging; open to people new to Go"
+  },
   "manual:https___www.linkedin.com_jobs_view_4450239176": {
    "board": "manual",
    "company": "Cognite",
@@ -15948,6 +15963,22 @@
    "title": "Software Development Engineer I - Fullstack",
    "url": "https://www.linkedin.com/jobs/view/4462145947",
    "why": "Pune; Go/Node, Kafka, Kubernetes; SDE1 asks 1\u20132 yrs of backend"
+  },
+  "manual:https___www.linkedin.com_jobs_view_4465987617": {
+   "board": "manual",
+   "company": "WisdomAI",
+   "exp": "not stated (large-scale data pipelines)",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "loc": "Bengaluru (On-site)",
+   "referral": "Low: startup",
+   "salary": "unknown (ask)",
+   "size": "startup",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "Software Engineer, Backend",
+   "url": "https://www.linkedin.com/jobs/view/4465987617",
+   "why": "AI startup backend; data-pipeline experience wanted"
   },
   "manual:https___www.linkedin.com_jobs_view_4476356155": {
    "board": "manual",
@@ -15980,6 +16011,21 @@
    "url": "https://www.linkedin.com/jobs/view/4492182379",
    "why": "Remote India; Python AI engineer; 1.5 yrs minimum is slightly above yours"
   },
+  "manual:https___www.linkedin.com_jobs_view_4492386985": {
+   "board": "manual",
+   "company": "MSCI",
+   "exp": "not stated (wants very strong core Java + Spring)",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "loc": "Mumbai (Hybrid)",
+   "referral": "High: large financial data company",
+   "salary": "19\u201325 (AmbitionBox MSCI SE \u20b918.6\u201323L, Associate \u20b923.2\u201325L)",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "Associate - Index Dividend Java developer",
+   "url": "https://www.linkedin.com/jobs/view/4492386985",
+   "why": "Core Java/Spring/SQL backend in Mumbai; likely expects more experience"
+  },
   "manual:https___www.linkedin.com_jobs_view_4492656640": {
    "board": "manual",
    "company": "Sysfort",
@@ -16010,6 +16056,22 @@
    "url": "https://www.linkedin.com/jobs/view/4492681984",
    "why": "1\u20133 yrs; posting mentions .NET/C# as well as Java, React, Kubernetes"
   },
+  "manual:https___www.linkedin.com_jobs_view_4492686285": {
+   "board": "manual",
+   "company": "Pocket FM",
+   "exp": "Entry level (Python/Go via coursework, projects or internships)",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "loc": "Bengaluru (Hybrid)",
+   "referral": "Medium: mid-size startup",
+   "salary": "18\u201320 (AmbitionBox Pocket FM SE \u20b917.6\u201320L)",
+   "size": "startup",
+   "status": "active",
+   "tier": "Strong",
+   "title": "Member of Technical Staff - Applied AI",
+   "url": "https://www.linkedin.com/jobs/view/4492686285",
+   "why": "Backend services for a Gen AI platform, Python/Go, Postgres, vector DBs a plus, wants Claude/Cursor use; Provena is a direct fit"
+  },
   "manual:https___www.linkedin.com_jobs_view_4493537404": {
    "board": "manual",
    "company": "Delta Technology Hub",
@@ -16024,6 +16086,68 @@
    "title": "Associate Software Developer",
    "url": "https://www.linkedin.com/jobs/view/4493537404",
    "why": "Java/Spring + React/Angular, 0\u20132 yrs incl. internships; pay may fall under 15"
+  },
+  "manual:https___www.linkedin.com_jobs_view_4493712168": {
+   "board": "manual",
+   "company": "PROCURIO",
+   "exp": "1\u20133 yrs",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "loc": "Bengaluru (On-site)",
+   "referral": "Low: small startup",
+   "salary": "unknown (ask)",
+   "size": "startup",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "Full Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4493712168",
+   "why": "React/Node/Python full stack, 1\u20133 yrs"
+  },
+  "manual:https___www.linkedin.com_jobs_view_4493988645": {
+   "board": "manual",
+   "company": "Visa",
+   "exp": "6 months \u2013 2 years",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "loc": "Bengaluru (On-site)",
+   "referral": "High: large company, referral routes past the ATS",
+   "salary": "22\u201323 (AmbitionBox Visa SE \u20b921.6\u201323L)",
+   "status": "active",
+   "tier": "Strong",
+   "title": "SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)",
+   "url": "https://www.linkedin.com/jobs/view/4493988645",
+   "why": "Asks exactly your experience; Python, Kafka, GenAI (RAG, LangChain, LangGraph). Posting mentions learning platform operations, so check how much is ops"
+  },
+  "manual:https___www.linkedin.com_jobs_view_4494117112": {
+   "board": "manual",
+   "company": "Publicis Production",
+   "exp": "1\u20133 yrs (1+ yr Java)",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "loc": "Bengaluru (On-site)",
+   "referral": "Medium: agency group, not a product company",
+   "salary": "unknown (no AmbitionBox page)",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "Junior Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494117112",
+   "why": "Java + React/Node, 1\u20133 yrs; pay may be under 15"
+  },
+  "manual:https___www.linkedin.com_jobs_view_4494148304": {
+   "board": "manual",
+   "company": "Weekday AI (YC W21)",
+   "exp": "Posting contradicts itself: 3+ years and 0\u20132 years",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "loc": "India (Remote)",
+   "referral": "Low: recruiter posting for a client",
+   "salary": "15\u201325 (posting)",
+   "size": "startup",
+   "status": "active",
+   "tier": "Stretch",
+   "title": "Backend Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494148304",
+   "why": "Remote Python backend; confirm the experience asked"
   },
   "manual:inator.com_companies_cardboard_jobs_O0iuUEB-backend-engineer": {
    "board": "manual",
