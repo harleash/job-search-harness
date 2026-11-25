@@ -351,6 +351,7 @@ These used to be `jobs.py` boards (added 2026-11-14). They paged ~30 guest-API r
 
 - Sembly (Data Scientist, 24): no URL given, LinkedIn page ambiguous
 - Aftershoot: https://careers.aftershoot.com/api/offers (Recruitee on custom domain; found via LinkedIn post 2026-11-19)
+- Toast: https://job-boards.greenhouse.io/toast (found via LinkedIn post 2026-11-25 advertising SE I Bengaluru, not on the board that day)
 - RED Health: https://redhealth.darwinbox.in/ms/candidate/careers (Darwinbox; found via LinkedIn post 2026-11-19)
 - Transak: https://careers.transak.com (Breezy HR, no JSON feed: read in Chrome; found via LinkedIn post 2026-11-19)
 - Vahan: https://www.vahan.ai/careers (custom site, read in Chrome; found via X post 2026-11-19)
