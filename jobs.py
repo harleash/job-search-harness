@@ -1160,7 +1160,7 @@ def table(rows, cols):
                           for r in rows)
 
 
-SALARY_NOTE = ("\n_Est. salary = rough total-comp range in lakh/year for ~1 yr experience in India, estimated by Claude from "
+SALARY_NOTE = ("\n_Est. salary = rough total-comp range in lakh/year for ~2–3 yrs experience in India, estimated by Claude from "
                "general market knowledge and the CTC figures in `companies.md` (older rows), or looked up on AmbitionBox / Glassdoor / "
                "Levels.fyi (rows that name a source, from 2026-10-09). Not from the postings; verify on "
                "Glassdoor/AmbitionBox/Levels.fyi before negotiating._\n")

@@ -1,10 +1,10 @@
 # Job Hunt Harness
 
-The user (Aniket) runs this manually from Claude CLI. There is no cron, no headless `claude -p`, and no API keys.
+The user (Naman) runs this manually from Claude CLI. There is no cron, no headless `claude -p`, and no API keys.
 
 ## Files
 - `companies.md`: career page URLs, one per line as `- Name: url`. The user adds these.
-- `Aniket_Kolte.pdf`: resume (current version from 2026-11-23, copied from the user's ~/Documents/Resume/Aniket_Kolte.pdf; recopy it when the user says they updated their resume). Judge fit against this file and the profile in `criteria.md`.
+- `NAMAN_RESUME_07_05_26.pdf`: resume (current version, added 2026-11-26; replace it when the user says they updated their resume). Judge fit against this file and the profile in `criteria.md`.
 - `criteria.md`: the `prefilter` block (used by the script) plus the profile, tiers and preferences (used for Claude's judgment).
 - `jobs.py`: fetches public job APIs (Greenhouse, Lever, Ashby, Workday, Oracle Cloud HCM, SmartRecruiters, Workable, Eightfold, Darwinbox, MyNextHire, Radancy, Amazon, Atlassian, IBM, JazzHR, Keka, Trakstar, Gem, Recruitee, Google Careers, LinkedIn guest search, Hacker News "Who is hiring?", Himalayas, Remotive), tracks state, renders the output. Run `python3 jobs.py` for usage. A full fetch takes about 30–40 minutes, almost all of it the LinkedIn queue (one request every ~2 s, LinkedIn paging capped at 150 results per board since 2026-11-23); it prints one line per finished board plus a `NEW` line per new job as it goes, and saves after every board, so run it in the background (`python3 -u jobs.py fetch > log`) and watch the log. Don't run `jobs.py set` while a fetch is running (the fetch rewrites `jobs.json` after each board and would overwrite it): prepare decisions and apply them after it exits. `python3 jobs.py fetch NAME ...` refetches only the named boards; `--skip-linkedin` runs every other board (~5 min); `--only-linkedin` re-runs the LinkedIn boards, e.g. after LinkedIn rate-limited a run (once a request still gets 429 after ~2.5 min of backoff, the remaining LinkedIn boards report an error and keep their jobs).
 - `steps.md`: how a run works, step by step.
@@ -19,7 +19,7 @@ Statuses: `new` (needs review), `active`, `skip`, `applied`, `interviewing`, `of
 1. `python3 jobs.py fetch`. It removes expired jobs, archives expired jobs the user applied to, and adds prefiltered new jobs as `new`. A board that errors keeps its jobs untouched.
 2. `python3 jobs.py review` (add `--all` for full descriptions, or read `.jobs_cache/<id>.txt`). Judge each `new` job against `criteria.md`:
    - Relevant: `python3 jobs.py set <id> status=active tier=Strong|Good|Stretch exp="..." salary="..." why="..."`
-     (`salary` = total comp in LPA for ~1 yr experience in India, e.g. `"12–18"`. Use the posting's figure if it states one; otherwise look it up with WebSearch on AmbitionBox / Glassdoor / Levels.fyi for that company + role (+ city) and put the source in the value, e.g. `"12–18 (AmbitionBox fresher ₹11.8L)"`. Never copy a crowdsourced company-wide band (e.g. systemcraft.in) without checking it: NETSCOUT was listed 18–30 but Glassdoor shows ₹5–10L.)
+     (`salary` = total comp in LPA for ~2–3 yrs experience in India, e.g. `"12–18"`. Use the posting's figure if it states one; otherwise look it up with WebSearch on AmbitionBox / Glassdoor / Levels.fyi for that company + role (+ city) and put the source in the value, e.g. `"12–18 (AmbitionBox fresher ₹11.8L)"`. Never copy a crowdsourced company-wide band (e.g. systemcraft.in) without checking it: NETSCOUT was listed 18–30 but Glassdoor shows ₹5–10L.)
      Also set `referral="High|Medium|Low|Very high: <one-line reason>"`: how much a referral helps at that company (big tech / large MNC → High; mid-size → Medium; small startup where founders read applications → Low).
    - Not relevant: `python3 jobs.py set <id> status=skip`
    - IDs can be the numeric/uuid suffix only.
