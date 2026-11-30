@@ -5,13 +5,15 @@ Startups and mid-size companies. Big tech and large companies are in `active_job
 
 _Est. salary = rough total-comp range in lakh/year for ~2–3 yrs experience in India, estimated by Claude from general market knowledge and the CTC figures in `companies.md` (older rows), or looked up on AmbitionBox / Glassdoor / Levels.fyi (rows that name a source, from 2026-10-09). Not from the postings; verify on Glassdoor/AmbitionBox/Levels.fyi before negotiating._
 
-## New since last run (2)
+## New since last run (4)
 | Tier | Company | Role | Referral importance | Location | Experience asked | Est. salary (LPA) | Why it fits | First seen | Link |
 |---|---|---|---|---|---|---|---|---|---|
+| Good | Bolna AI | Product Engineer, Backend | Low: small startup | Bengaluru | 2–3 yrs | 20–35 (est.) | Bolna Product Engineer Backend, 2-3 yrs; Python | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b) |
+| Good | Bolna AI | Product Engineer, Voice AI | Low: small startup | Bengaluru | 2–3 yrs | 20–35 (est.) | Bolna Product Engineer Voice AI, 2-3 yrs; backend on AWS/Azure/K8s | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac) |
 | Good | Kutumb | Backend - SDE - II | Low: startup | Bangalore, Bangalore, India | 2+ yrs | 25–40 (est.) | Kutumb Backend SDE-II; Go/Node | 2026-12-01 | [Apply](https://primetrace.keka.com/careers/jobdetails/98183) |
 | Good | New Relic | Software Engineer 2 | Medium: mid-size | Bangalore, India; Bangalore | not stated (SE2) | 30–45 (est.) | New Relic SE2; Go/Java/K8s/Terraform | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/newrelic/jobs/5395056008) |
 
-## Active jobs (49)
+## Active jobs (51)
 | Tier | Company | Role | Referral importance | Location | Experience asked | Est. salary (LPA) | Why it fits | First seen | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | Strong | AiPrise | Software Engineer II (Bangalore, India) | Low: small startup | Bengaluru | 2–4 yrs | 25–40 (est.) | AiPrise SE II, 2-4 yrs; Java/Go/K8s/Terraform | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/aiprise/02112df8-70fa-4133-a860-151b5f585ed9) |
@@ -34,6 +36,8 @@ _Est. salary = rough total-comp range in lakh/year for ~2–3 yrs experience in 
 | Strong | Zimperium | Java Engineer (Back-End & Microservices) - Bangalore, India | Low: small company | Bangalore, India (hybrid) | 2+ yrs | 20–30 (est.) | Zimperium Java backend microservices, 2+ yrs; Spring/Kafka/K8s | 2026-11-26 | [Apply](https://jobs.lever.co/zimperium/6b50bb8b-2a86-4e93-8c17-39b66f3e0789) |
 | Strong | project44 | Software Engineer 2 | Medium: mid-size | Bengaluru | 2+ yrs | 25–35 (est.) | SE2, 2+ yrs; Java/Kubernetes/Kafka | 2026-12-01 | [Apply](https://www.linkedin.com/jobs/view/4424839439) |
 | Good | AI Accountant | Software Development Engineer II - Backend | Low: startup | Bengaluru | 2–4 yrs | 20–35 (est.) | SDE II, 2-4 yrs; Python/AWS microservices | 2026-12-01 | [Apply](https://www.linkedin.com/jobs/view/4494122160) |
+| Good | Bolna AI | Product Engineer, Backend | Low: small startup | Bengaluru | 2–3 yrs | 20–35 (est.) | Bolna Product Engineer Backend, 2-3 yrs; Python | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b) |
+| Good | Bolna AI | Product Engineer, Voice AI | Low: small startup | Bengaluru | 2–3 yrs | 20–35 (est.) | Bolna Product Engineer Voice AI, 2-3 yrs; backend on AWS/Azure/K8s | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac) |
 | Good | Cardboard | Backend Engineer | Low: 8-person YC startup, founders read applications | Bengaluru, India | Any (new grads ok) | unknown (YC W26, 8-person team; ask) | YC W26 AI video editor; backend for video pipelines, new grads OK; FFmpeg/GStreamer a bonus. Found via LinkedIn post (OG Jobs, 2026-11-19) | 2026-11-22 | [Apply](https://www.ycombinator.com/companies/cardboard/jobs/O0iuUEB-backend-engineer) |
 | Good | CleverTap | DevSecOps Engineer | Medium: mid-size | Mumbai, Maharashtra, India | 2+ yrs | 20–30 (est.) | CleverTap DevSecOps, 2+ yrs; K8s/Terraform/Go/Java | 2026-11-26 | [Apply](https://www.linkedin.com/jobs/view/4491908696) |
 | Good | ConnectWise | Software Engineer II | Medium: mid-size SaaS | Bangalore | not stated | 18–28 (est.) | ConnectWise SE II; Go/Kafka/K8s/AWS | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/connectwise/jobs/4752770005) |

@@ -5746,28 +5746,32 @@
   "ashby:bolna:dae9d4f0-fcef-478d-a774-86e80eb437ac": {
    "board": "ashby:bolna",
    "company": "Bolna AI",
-   "exp": "",
+   "exp": "2\u20133 yrs",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "loc": "Bengaluru",
-   "status": "skip",
-   "tier": "",
+   "referral": "Low: small startup",
+   "salary": "20\u201335 (est.)",
+   "status": "active",
+   "tier": "Good",
    "title": "Product Engineer, Voice AI",
    "url": "https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac",
-   "why": ""
+   "why": "Bolna Product Engineer Voice AI, 2-3 yrs; backend on AWS/Azure/K8s"
   },
   "ashby:bolna:f7cc2d1d-5fae-494e-9c5f-06404f82f43b": {
    "board": "ashby:bolna",
    "company": "Bolna AI",
-   "exp": "",
+   "exp": "2\u20133 yrs",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "loc": "Bengaluru",
-   "status": "skip",
-   "tier": "",
+   "referral": "Low: small startup",
+   "salary": "20\u201335 (est.)",
+   "status": "active",
+   "tier": "Good",
    "title": "Product Engineer, Backend",
    "url": "https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b",
-   "why": ""
+   "why": "Bolna Product Engineer Backend, 2-3 yrs; Python"
   },
   "ashby:broccoli:1e7086fe-8396-454e-a97c-42ad8dc61d0e": {
    "board": "ashby:broccoli",
@@ -7752,15 +7756,17 @@
   "google:google:101733892083327686": {
    "board": "google:google",
    "company": "Google",
-   "exp": "",
+   "exp": "1+ yrs (Early)",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "loc": "Bengaluru, Karnataka, India",
-   "status": "skip",
-   "tier": "",
+   "referral": "High: big tech",
+   "salary": "30\u201345 (est.)",
+   "status": "active",
+   "tier": "Good",
    "title": "Software Engineer II, Full Stack [Early]",
    "url": "https://www.google.com/about/careers/applications/jobs/results/101733892083327686-software-engineer-ii-full-stack",
-   "why": ""
+   "why": "Google SWE II Full Stack, 1+ yr; Go/Java/TS"
   },
   "google:google:108715629858431686": {
    "board": "google:google",
@@ -7793,15 +7799,17 @@
   "google:google:121182603511243462": {
    "board": "google:google",
    "company": "Google",
-   "exp": "",
+   "exp": "1+ yrs (Early)",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "loc": "Bengaluru, Karnataka, India",
-   "status": "skip",
-   "tier": "",
+   "referral": "High: big tech",
+   "salary": "30\u201345 (est.)",
+   "status": "active",
+   "tier": "Strong",
    "title": "Software Engineer II, Google Cloud [Early]",
    "url": "https://www.google.com/about/careers/applications/jobs/results/121182603511243462-software-engineer-ii-google-cloud",
-   "why": ""
+   "why": "Google SWE II Google Cloud, 1+ yr; Java/Python"
   },
   "google:google:122710813273137862": {
    "board": "google:google",
