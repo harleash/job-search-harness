@@ -120,24 +120,19 @@ Active jobs are in `active_jobs_big_tech.md` and `active_jobs_startups.md`.
 ## Boards needing attention
 | Company | Status | Detail | Link |
 |---|---|---|---|
-| Adobe | error | HTTPError: HTTP Error 429: Too Many Requests | https://adobe.wd5.myworkdayjobs.com/external_experienced |
+| Abnormal Security | error | HTTPError: HTTP Error 404: Not Found | https://boards.greenhouse.io/abnormalsecurity |
 | Airoha Technology | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=110830&location=India |
 | Apollo247 | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=31175966&location=India |
-| Autodesk | error | HTTPError: HTTP Error 429: Too Many Requests | https://autodesk.wd1.myworkdayjobs.com/Ext |
 | BYJU'S | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=2395365&location=India |
 | BharatX | empty | 0 postings | https://apply.workable.com/bharatx |
 | Blinkit | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3497594&location=India |
-| BrowserStack | error | HTTPError: HTTP Error 429: Too Many Requests | https://browserstack.wd3.myworkdayjobs.com/External |
 | Canva | empty | 0 postings | https://careers.smartrecruiters.com/canva |
 | Cisco | error | HTTPError: HTTP Error 429: Too Many Requests | https://cisco.wd5.myworkdayjobs.com/Cisco_Careers |
 | Citadel | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=163056&location=India |
 | Citi (CISPL) | error | HTTPError: HTTP Error 429: Too Many Requests | https://citi.wd5.myworkdayjobs.com/2 |
-| Cloudera | error | HTTPError: HTTP Error 429: Too Many Requests | https://cloudera.wd5.myworkdayjobs.com/External_Career |
 | Codemantra | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=125472&location=India |
 | Cogoport | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=13184718&location=India |
-| Cohesity | error | HTTPError: HTTP Error 429: Too Many Requests | https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers |
 | Confluent | empty | 0 postings | https://jobs.ashbyhq.com/confluent |
-| CrowdStrike | error | HTTPError: HTTP Error 429: Too Many Requests | https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers |
 | Fastenal | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=111836107&location=India |
 | Fi Money | empty | 0 postings | https://jobs.lever.co/epifi |
 | Flexcar IDC | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=19632&location=India |
@@ -152,22 +147,19 @@ Active jobs are in `active_jobs_big_tech.md` and `active_jobs_startups.md`.
 | HyperVerge | empty | 0 postings | https://apply.workable.com/hyperverge |
 | IBM ISL | empty | 0 postings | https://www.ibm.com/careers/search |
 | Infra.Market | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=85663012&location=India |
-| Intel | error | HTTPError: HTTP Error 429: Too Many Requests | https://intel.wd1.myworkdayjobs.com/External |
 | Junglee Games | empty | 0 postings | https://apply.workable.com/junglee-games |
 | Kaleyra | empty | 0 postings | https://apply.workable.com/kaleyra |
 | Komprise | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=6407291&location=India |
-| Marvell | error | HTTPError: HTTP Error 429: Too Many Requests | https://marvell.wd1.myworkdayjobs.com/MarvellCareers |
+| Mastercard | error | IncompleteRead: IncompleteRead(0 bytes read) | https://mastercard.wd1.myworkdayjobs.com/CorporateCareers |
 | Microsoft India | error | HTTPError: HTTP Error 429: Too Many Requests | https://apply.careers.microsoft.com/careers?domain=microsoft.com |
 | OYO | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3716484&location=India |
 | OfBusiness | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=10485930&location=India |
 | Ola | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=101205678&location=India |
-| Palo Alto Networks | error | HTTPError: HTTP Error 429: Too Many Requests | https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers |
 | Plivo | error | HTTPError: HTTP Error 404: Not Found | https://jobs.lever.co/plivo |
 | Pluang | manual | read by Claude | https://pluanghrms.darwinbox.com/ms/candidate/careers |
 | Quadeye | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=10167707&location=India |
 | RED Health | error | HTTPError: HTTP Error 403: Forbidden | https://redhealth.darwinbox.in/ms/candidate/careers |
 | SWYM | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3116089&location=India |
-| Samsung Semiconductor India Research | error | HTTPError: HTTP Error 429: Too Many Requests | https://sec.wd3.myworkdayjobs.com/Samsung_Careers |
 | ServiceNow | empty | 0 postings | https://careers.smartrecruiters.com/servicenow |
 | Setu | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=14601155&location=India |
 | Slice | empty | 0 postings | https://careers.smartrecruiters.com/slice1 |
@@ -177,7 +169,6 @@ Active jobs are in `active_jobs_big_tech.md` and `active_jobs_startups.md`.
 | Trilogy Innovations / CodeNation | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3855736&location=India |
 | Two Sigma | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=27915&location=India |
 | Udaan | error | HTTPError: HTTP Error 403: Forbidden | https://udaan.darwinbox.in/ms/candidate/careers |
-| VMware (Broadcom) | error | HTTPError: HTTP Error 429: Too Many Requests | https://broadcom.wd1.myworkdayjobs.com/External_Career |
 | Vahan | manual | read by Claude | https://www.vahan.ai/careers |
 | Voxela | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=82295043&location=India |
 | Yellow.ai | empty | 0 postings | https://www.linkedin.com/jobs/search?f_C=3882691&location=India |
