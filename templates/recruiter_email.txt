@@ -1,0 +1,17 @@
+Subject: Application: {title} (Job ID {job_id}) – {my_name}
+Hi {recruiter},
+
+I'm {my_name}, a software engineer with {years}+ years of experience. I'd like to be considered for the {title} role at {company} (Job ID: {job_id}).
+{job_url}
+
+A few relevant highlights:
+- <highlight 1 from your resume>
+- <highlight 2 from your resume>
+- <highlight 3 from your resume>
+
+My resume is attached. Notice period: {notice}. I'd welcome a quick conversation if my profile fits.
+
+Thanks,
+{my_name}
+{phone} | {email}
+{linkedin}

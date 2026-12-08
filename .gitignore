@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+profile.json
+contacts.json
+.outreach/
+.browser_profile/
+.applications/

@@ -1,0 +1,1 @@
+Hi {first}, I'm a software engineer interested in the {title} role at {company} (Job ID {job_id}) and would love to be considered. Happy to share my resume. Thank you! - {my_first}
